@@ -1,0 +1,39 @@
+src/control-plane/node-upgrade/README.md
+  s_a3812cd013d54e::t_96a261f417bcde 102-113,117,131-133,139-143
+src/control-plane/node-upgrade/akernel_upgrade/protocol.py
+  s_a3812cd013d54e::t_ddba6d94363fa0 121,123
+  s_a3812cd013d54e::t_96a261f417bcde 60,62,79-82,95
+src/control-plane/node-upgrade/tests/test_upgrade.py
+  s_a3812cd013d54e::t_ddba6d94363fa0 514-540
+  s_a3812cd013d54e::t_600af3856b650e 279
+  s_a3812cd013d54e::t_96a261f417bcde 11,25,139,141,160,163,166,168-169,243-278,280-346,395-454,457,460,471-513,541-651,691-694
+src/control-plane/node-upgrade/akernel_upgrade/engine.py
+  s_a3812cd013d54e::t_ddba6d94363fa0 351,1011
+  s_a3812cd013d54e::t_600af3856b650e 12,37,40-41,115,120,137-138,148-149,157,160,175-176,180-184,193-194,268-269,588-596,598,613,617,621-622,673-676,683-688,693-701,718-721,739-747,750-759,772-812,817-818,820,822-825,833-834,843,847,853-862,865-868,871-872,881-886,892-893,921-945,950,955-964,972-975,989-993,1022-1047,1078,1093-1094,1111-1113,1115-1117,1128-1133,1138-1141,1143,1147,1149-1155,1163-1170,1172
+  s_a3812cd013d54e::t_b759f1896ca12d 748-749
+src/control-plane/node-upgrade/config.example.json
+  s_a3812cd013d54e::t_96a261f417bcde 8
+src/control-plane/node-upgrade/tests/test_migration_replay.py
+  s_a3812cd013d54e::t_0b62825c2073cd 2,10,75-87
+  s_a3812cd013d54e::t_702e884b30c9b3 88
+src/control-plane/node-upgrade/akernel_upgrade/clients.py
+  s_a3812cd013d54e::t_9cc755d36c96ea 17,75-77,83-84
+src/control-plane/node-upgrade/akernel_upgrade/errors.py
+  s_a3812cd013d54e::t_bc5110ccbc1c2c 15-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0ac0cac27226a7e183804a83fe49387f3040a296",
+  "prompts": {},
+  "sessions": {
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
