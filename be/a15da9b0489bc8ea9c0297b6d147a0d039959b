@@ -1,0 +1,23 @@
+src/control-plane/node-upgrade/akernel_upgrade/engine.py
+  s_a3812cd013d54e::t_977162c6b97bdd 594-595
+src/control-plane/node-upgrade/tests/test_upgrade.py
+  s_a3812cd013d54e::t_559fc95f561a52 709-742
+src/control-plane/node-upgrade/README.md
+  s_a3812cd013d54e::t_977162c6b97bdd 136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bea15da9b0489bc8ea9c0297b6d147a0d039959b",
+  "prompts": {},
+  "sessions": {
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
