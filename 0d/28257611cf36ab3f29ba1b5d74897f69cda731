@@ -1,0 +1,29 @@
+.aci.yml
+  s_12eb77bd9ec1bc::t_50be6f76e40931 17
+.github/workflows/ci.yml
+  s_12eb77bd9ec1bc::t_50be6f76e40931 180
+AGENTS.md
+  s_12eb77bd9ec1bc::t_50be6f76e40931 159
+builder/distill-fs-versions.env
+  s_12eb77bd9ec1bc::t_50be6f76e40931 6-8
+deploy/README.md
+  s_12eb77bd9ec1bc::t_50be6f76e40931 418
+src/sandboxd
+  s_12eb77bd9ec1bc::t_18c459e4c8adc7 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0d28257611cf36ab3f29ba1b5d74897f69cda731",
+  "prompts": {},
+  "sessions": {
+    "s_12eb77bd9ec1bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12f19-54fd-7f73-8c69-dc8ce5c94dcc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
