@@ -1,0 +1,19 @@
+deploy/internal/source-lock.json
+  s_cbc5809b78fc64::t_60370ea698a892 620,715,740,750-755,785,800,805,855
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fa11173aac0cd94c46ff26235e68c844c92a0eec",
+  "prompts": {},
+  "sessions": {
+    "s_cbc5809b78fc64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa10-3731-7771-845e-e5778d80741b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
