@@ -1,0 +1,29 @@
+deploy/internal/source-lock.json
+  s_37d3d6814e97b2::t_0d17dea6eaa047 15,135,180,190,310,355,435,445
+deploy/internal/README.md
+  s_37d3d6814e97b2::t_d916178af09b32 101
+deploy/internal/runtime.Dockerfile
+  s_37d3d6814e97b2::t_b2b8d9664f2fd5 7-9
+deploy/internal/upstream.json
+  s_37d3d6814e97b2::t_88fea9e91f1371 4
+.aci.yml
+  s_37d3d6814e97b2::t_b2b8d9664f2fd5 19,33
+deploy/internal/node.Dockerfile
+  s_37d3d6814e97b2::t_b2b8d9664f2fd5 42-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "aa40903cddc58620a550345c68b1ce13658119e7",
+  "prompts": {},
+  "sessions": {
+    "s_37d3d6814e97b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a586-c4a5-7eb1-b281-03c458202041",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
