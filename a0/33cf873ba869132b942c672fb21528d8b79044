@@ -1,0 +1,22 @@
+builder/node.Dockerfile
+  s_7371fa68f936af::t_990a7f5a0379d3 102-135,244-245
+  s_7371fa68f936af::t_e95ccd16987466 152
+builder/patches/kata-4.0.0-block-hotplug-timeout.patch
+  s_7371fa68f936af::t_7a06a444270953 1-112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a033cf873ba869132b942c672fb21528d8b79044",
+  "prompts": {},
+  "sessions": {
+    "s_7371fa68f936af": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bef7-ee79-7d21-ab19-a0b4dcecac08",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yao <zhouyao.zhou@antgroup.com>"
+    }
+  }
+}

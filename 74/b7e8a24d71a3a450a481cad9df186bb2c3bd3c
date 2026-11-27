@@ -1,0 +1,44 @@
+src/control-plane/scaling-controller/README.md
+  s_cbc5809b78fc64::t_7805a383ec8315 48-51,59,63
+src/control-plane/scaling-controller/internal/executor/reconciler.go
+  s_cbc5809b78fc64::t_b0a264e1bb8cfd 71-72,526,584-586,630
+  s_cbc5809b78fc64::t_01986cf402b6ab 70
+src/control-plane/scaling-controller/internal/executor/controller_test.go
+  s_cbc5809b78fc64::t_c8fae95333e4b9 212,226,230
+src/control-plane/scaling-controller/internal/executor/delivery.go
+  s_cbc5809b78fc64::t_d2156a963d78b6 15,75-79
+  s_cbc5809b78fc64::t_b0a264e1bb8cfd 1-11,14,17-35,38-74,81-114,116-129,134,139,142-143,148-149,152-153,155-156,160,166,169,173
+  s_cbc5809b78fc64::t_c0a2252a0d5dd2 12-13,16,36-37,80,115,130-133,135-138,140-141,144-147,150-151,154,157-159,161-165,167-168,170-172
+src/control-plane/scaling-controller/internal/executor/scaleup.go
+  s_cbc5809b78fc64::t_d2156a963d78b6 56,131,204-214,305
+  s_cbc5809b78fc64::t_cf057f1c1e8dfd 53-55,126-130,144,160-165,173,215-216,296-304
+src/control-plane/scaling-controller/internal/sandboxapi/client.go
+  s_cbc5809b78fc64::t_7c1740f3072181 103-108,154-156,347-355,371,392-427
+  s_cbc5809b78fc64::t_675ac784a7a43f 428
+src/control-plane/scaling-controller/internal/executor/state.go
+  s_cbc5809b78fc64::t_d2156a963d78b6 75-76
+  s_cbc5809b78fc64::t_80e5d53ea340fc 23,29-35,200,215-217,253-277
+  s_cbc5809b78fc64::t_c41ed449bba693 278
+src/control-plane/scaling-controller/internal/decider/pool.go
+  s_cbc5809b78fc64::t_b0a264e1bb8cfd 58
+AGENTS.md
+  s_cbc5809b78fc64::t_f5f205b60a298f 1036-1040
+src/control-plane/scaling-controller/internal/executor/auto_reboot.go
+  s_cbc5809b78fc64::t_adaa26decf60b3 161-166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "74b7e8a24d71a3a450a481cad9df186bb2c3bd3c",
+  "prompts": {},
+  "sessions": {
+    "s_cbc5809b78fc64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa10-3731-7771-845e-e5778d80741b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
