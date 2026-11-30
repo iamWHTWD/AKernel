@@ -1,0 +1,19 @@
+.aci.yml
+  s_4bf580e4637899::t_4fba3038d1a279 17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "93a2c1fd9faaffc4da77d41613ac7aeaaed88920",
+  "prompts": {},
+  "sessions": {
+    "s_4bf580e4637899": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20d5b-1c31-7932-8175-62f628930e79",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
