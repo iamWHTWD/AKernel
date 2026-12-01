@@ -1,0 +1,53 @@
+deploy/internal/source-lock.json
+  s_eafca3eb957953::t_5973facfc84de6 620,675,688-697,700,753-757,765,770,775,780,805,825,830,840
+src/control-plane/scaling-controller/README.md
+  s_eafca3eb957953::t_7eb89e9d522750 18,65-68,220-221,223-225,230
+src/control-plane/scaling-controller/internal/executor/prommetrics.go
+  s_eafca3eb957953::t_7eb89e9d522750 5,29-30,73,113
+src/control-plane/scaling-controller/internal/executor/disk_pressure_metrics.go
+  s_eafca3eb957953::t_7eb89e9d522750 5,12-13,18-27,56-57,61-63,68-74,77-81,92-94,97-110,112,133
+src/control-plane/scaling-controller/internal/ackclient/scaletask.go
+  s_d30d7c72c9bd0f::t_4107a33d6cbbe5 1-107
+src/control-plane/scaling-controller/internal/ackclient/scaletask_test.go
+  s_eafca3eb957953::t_d6054952d2ee91 1-17
+src/control-plane/scaling-controller/internal/ackclient/types.go
+  s_d30d7c72c9bd0f::t_d73dde9a245a56 38-54
+src/control-plane/scaling-controller/internal/executor/cloud_delivery.go
+  s_eafca3eb957953::t_75b814fbd55b9a 5,10-99,102-104,107-112
+src/control-plane/scaling-controller/internal/executor/controller_test.go
+  s_eafca3eb957953::t_fb0a1375577507 40,49,55,58-64,96,99-102,122,155-181,243,247,261,273-284,289-375,377-381
+src/control-plane/scaling-controller/internal/executor/delivery.go
+  s_d30d7c72c9bd0f::t_eb9fe7d5ba83de 92,166
+src/control-plane/scaling-controller/internal/executor/disk_pressure.go
+  s_eafca3eb957953::t_48f740952a49b7 5-6,21-24,30-33,40-52,56,61,65,68-79,81,85-88,96-103,157-158,170-171,177-184
+src/control-plane/scaling-controller/internal/executor/scaleup.go
+  s_eafca3eb957953::t_d763103e3a1da3 79-86,97,117,141,164,324,337,427,429,482,532,555-557
+src/control-plane/scaling-controller/internal/executor/state.go
+  s_eafca3eb957953::t_bf71e7267b5f45 58-59,81-83,179,191-197,271,298-301
+src/control-plane/scaling-controller/internal/executor/upgrade.go
+  s_d30d7c72c9bd0f::t_3685296a79c435 306,428
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "10d63082c9b6d1ed971a0ed3a269780aab4877c2",
+  "prompts": {},
+  "sessions": {
+    "s_d30d7c72c9bd0f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a185c4-700d-7943-93ba-7afc7f48005b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    },
+    "s_eafca3eb957953": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c97b-7c73-77c0-a816-e5d95da13a2e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
