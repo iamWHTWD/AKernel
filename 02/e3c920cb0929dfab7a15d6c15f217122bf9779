@@ -1,0 +1,36 @@
+src/control-plane/scaling-controller/internal/decider/pool.go
+  s_d30d7c72c9bd0f::t_b70fd7a4435f7a 45
+src/control-plane/scaling-controller/internal/executor/parent_memory_metrics.go
+  s_d30d7c72c9bd0f::t_b70fd7a4435f7a 13-14,26-29,101-104,106,114-123,126-134,136,138-154,158-160,165-206,209-221,230-238,241-263,265,366,379-380,382-389,391
+  s_d30d7c72c9bd0f::t_993b8a5f783923 5,19-24,33-67,222-227,229
+  s_d30d7c72c9bd0f::t_3290140f0599b7 25,207-208,381,390,392
+src/control-plane/scaling-controller/internal/executor/zero.go
+  s_d30d7c72c9bd0f::t_b70fd7a4435f7a 77
+deploy/internal/source-lock.json
+  s_d30d7c72c9bd0f::t_98ca2c3740ba85 825
+  s_d30d7c72c9bd0f::t_607da792d53080 715,750,785,795,835
+src/control-plane/scaling-controller/internal/executor/controller_test.go
+  s_d30d7c72c9bd0f::t_b70fd7a4435f7a 12,110,148,151,182-190,192,204-208,277-284
+  s_d30d7c72c9bd0f::t_4227e899836969 177,285
+src/control-plane/scaling-controller/internal/executor/reconciler.go
+  s_d30d7c72c9bd0f::t_b70fd7a4435f7a 367,373-377,379-380,388,392,401-403
+  s_d30d7c72c9bd0f::t_230b2d1259f46a 361-362,368,372,378
+src/control-plane/scaling-controller/internal/executor/unavailable_test.go
+  s_d30d7c72c9bd0f::t_54b360fae1e585 84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "02e3c920cb0929dfab7a15d6c15f217122bf9779",
+  "prompts": {},
+  "sessions": {
+    "s_d30d7c72c9bd0f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a185c4-700d-7943-93ba-7afc7f48005b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
