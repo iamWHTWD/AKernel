@@ -1,0 +1,31 @@
+deploy/akernel/charts/monitor/dashboards/sandbox-lifecycle-dashboard.json
+  s_2aae95326d17a6::t_28d544cc1479e1 236
+deploy/tests/observability/dashboard_signal_contract.py
+  s_2aae95326d17a6::t_28d544cc1479e1 160,162,173-174,176
+deploy/akernel/charts/core/tests/test_adx_observability.py
+  s_2aae95326d17a6::t_9d5d579a1cb4ae 297
+deploy/akernel/charts/monitor/dashboards/adx-schedule.json
+  s_2aae95326d17a6::t_28d544cc1479e1 45
+deploy/akernel/charts/monitor/dashboards/adx-environments.json
+  s_2aae95326d17a6::t_28d544cc1479e1 236
+deploy/akernel/charts/monitor/dashboards/adx-data-plane.json
+  s_2aae95326d17a6::t_28d544cc1479e1 944
+deploy/akernel/charts/monitor/dashboards/adx-environment-logs.json
+  s_2aae95326d17a6::t_28d544cc1479e1 45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "aa469c942d6808d9cee2893fe3b047c5626f7e06",
+  "prompts": {},
+  "sessions": {
+    "s_2aae95326d17a6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c02-ca3f-7a93-bd20-d9da1033045d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
