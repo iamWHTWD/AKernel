@@ -1,0 +1,48 @@
+deploy/tests/observability/dashboard_signal_contract.py
+  s_89e9a210a407e3::t_f9ef9f7912dc10 416-419,451,453-456
+  s_89e9a210a407e3::t_d7785109957776 421,460,464-466
+  s_89e9a210a407e3::t_5d29bec651822e 409-415,420,422-450,452,457-458,463,467-477,676-677
+  s_89e9a210a407e3::t_8485958a71aa04 459,461-462
+deploy/tests/observability/dashboard_query_contract.py
+  s_89e9a210a407e3::t_7b14104d588463 201,217,273-277,280-284,286-287,289-294,296-300,302-304,306,312-314,318-323
+  s_89e9a210a407e3::t_0e82d0bfffba0e 205,219-220,247,270-271,278-279,310-311
+deploy/akernel/charts/core/tests/test_adx_observability.py
+  s_89e9a210a407e3::t_e33b2f6c7a1e9d 352,354-359
+deploy/akernel/charts/monitor/dashboards/optional/adx-scaling-operations.json
+  s_89e9a210a407e3::t_72d14c401d6d8a 74,99,132,157,190,219
+  s_89e9a210a407e3::t_33408fa9ed2ca4 81,107,114,139,165,172,197,226
+  s_89e9a210a407e3::t_7e6cb514d5c955 17-18,24
+deploy/README.md
+  s_89e9a210a407e3::t_81f36506728781 590-591
+  s_89e9a210a407e3::t_dd71b183b73785 566-569
+  s_89e9a210a407e3::t_f0e5f07177c193 582-586
+  s_a3812cd013d54e::t_174a68153008d4 592
+deploy/tests/observability/grafana_variable_fixture.py
+  s_89e9a210a407e3::t_5d29bec651822e 46
+  s_89e9a210a407e3::t_d7785109957776 112-113
+  s_89e9a210a407e3::t_c7b82e8837dffd 45,48-51,114-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f5df22736052f95efd00fd338b44969cbab9d915",
+  "prompts": {},
+  "sessions": {
+    "s_89e9a210a407e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a206d8-b4d9-7f00-84f5-7f44f4783b3f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    },
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
