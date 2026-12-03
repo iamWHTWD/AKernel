@@ -1,0 +1,29 @@
+deploy/akernel/charts/monitor/dashboards/optional/adx-scaling-operations.json
+  s_89e9a210a407e3::t_e6452cc2023860 1-323
+deploy/README.md
+  s_89e9a210a407e3::t_cac0315e8a7f6e 554-567
+deploy/akernel/charts/core/tests/test_adx_observability.py
+  s_89e9a210a407e3::t_94920ed1cdc6f8 227-250
+deploy/akernel/charts/monitor/templates/grafana/configmap-dashboards.yaml
+  s_89e9a210a407e3::t_b92d4240a712b6 17-20
+deploy/akernel/charts/monitor/templates/grafana/statefulset.yaml
+  s_89e9a210a407e3::t_cf3bc2d3f43246 33-35
+deploy/akernel/charts/monitor/values.yaml
+  s_89e9a210a407e3::t_e1e65cd63e15df 15-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "794e9cdf8eb25014f3cd74d2f936f7ca6556cba9",
+  "prompts": {},
+  "sessions": {
+    "s_89e9a210a407e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a206d8-b4d9-7f00-84f5-7f44f4783b3f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
