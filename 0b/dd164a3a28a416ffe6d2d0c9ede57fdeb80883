@@ -1,0 +1,66 @@
+deploy/akernel/charts/monitor/templates/_helpers.tpl
+  s_89e9a210a407e3::t_475026bff032f4 69-73
+deploy/akernel/charts/monitor/dashboards/adx-process-resources.json
+  s_89e9a210a407e3::t_a1206fdb6beee9 5,48-49,509-861
+deploy/tests/observability/dashboard_signal_contract.py
+  s_89e9a210a407e3::t_f164b81422fe81 306-308,313-314,334-335,344
+  s_89e9a210a407e3::t_4517a3db20fb0d 208-210,273,298,318-324,332-333,336-343,345-346,541-548
+  s_89e9a210a407e3::t_7a554351efde0a 105-137,444
+deploy/akernel/charts/monitor/templates/grafana/statefulset.yaml
+  s_89e9a210a407e3::t_475026bff032f4 33
+deploy/README.md
+  s_89e9a210a407e3::t_543e5ed781765d 558-560,562-563
+  s_89e9a210a407e3::t_475026bff032f4 554-557,561
+  s_d2f0c29c40665c::t_64ced6f5d3fa51 570-572
+deploy/akernel/charts/monitor/dashboards/adx-data-plane.json
+  s_89e9a210a407e3::t_a1206fdb6beee9 941
+deploy/tests/observability/grafana_variable_fixture.py
+  s_89e9a210a407e3::t_f164b81422fe81 25,29,46-48,96-98
+deploy/akernel/charts/monitor/dashboards/optional/adx-scaling-operations.json
+  s_89e9a210a407e3::t_561b8100910626 253
+  s_89e9a210a407e3::t_017a9de8ace1c1 71,97,104,129,155,162,187,216
+  s_89e9a210a407e3::t_130064fc268aaa 23,48-56
+  s_89e9a210a407e3::t_6d01bcff4b5432 269-274,279-281
+deploy/akernel/charts/monitor/dashboards/sandbox-lifecycle-dashboard.json
+  s_89e9a210a407e3::t_a1206fdb6beee9 233
+deploy/akernel/charts/monitor/values.yaml
+  s_89e9a210a407e3::t_543e5ed781765d 16
+  s_89e9a210a407e3::t_475026bff032f4 17
+deploy/akernel/charts/monitor/templates/grafana/configmap-dashboards.yaml
+  s_89e9a210a407e3::t_475026bff032f4 17
+deploy/akernel/charts/monitor/dashboards/adx-environment-logs.json
+  s_89e9a210a407e3::t_a1206fdb6beee9 42
+deploy/tests/observability/dashboard_query_contract.py
+  s_89e9a210a407e3::t_c09a31fa7e6dca 197-241
+deploy/akernel/charts/monitor/dashboards/adx-schedule.json
+  s_89e9a210a407e3::t_a1206fdb6beee9 42
+deploy/akernel/charts/monitor/dashboards/adx-environments.json
+  s_89e9a210a407e3::t_a1206fdb6beee9 233
+deploy/akernel/charts/core/tests/test_adx_observability.py
+  s_89e9a210a407e3::t_475026bff032f4 231,236-243,253
+  s_89e9a210a407e3::t_2eda3a02e5ba74 217,315,317-318,321-322,324-328,333,347-350
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0bdd164a3a28a416ffe6d2d0c9ede57fdeb80883",
+  "prompts": {},
+  "sessions": {
+    "s_89e9a210a407e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a206d8-b4d9-7f00-84f5-7f44f4783b3f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    },
+    "s_d2f0c29c40665c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21712-15b3-7010-93a1-6f65e1cc0846",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
