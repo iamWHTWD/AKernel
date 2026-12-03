@@ -1,0 +1,43 @@
+deploy/akernel/charts/monitor/dashboards/adx-environments.json
+  s_2aae95326d17a6::t_b2bc69236ad796 211-563,586-587
+deploy/akernel/charts/monitor/dashboards/sandbox-lifecycle-dashboard.json
+  s_2aae95326d17a6::t_b2bc69236ad796 233-234
+deploy/akernel/charts/core/tests/test_adx_multicluster.py
+  s_2aae95326d17a6::t_44afbcc6ab533f 27-28,57-59
+deploy/akernel/charts/monitor/dashboards/adx-schedule.json
+  s_2aae95326d17a6::t_b2bc69236ad796 42-43
+deploy/akernel/charts/core/tests/test_adx_observability.py
+  s_2aae95326d17a6::t_a1386dbd527d5d 179
+  s_2aae95326d17a6::t_44afbcc6ab533f 219-221,288-289,293-307
+  s_2aae95326d17a6::t_61f7f10fbf28d8 308
+deploy/tests/observability/grafana_variable_fixture.py
+  s_2aae95326d17a6::t_0671848de1d2c8 19
+  s_2aae95326d17a6::t_c489b3fe93ec1e 104-106
+  s_2aae95326d17a6::t_71dcc561d05f57 4-5,13-18,20-24,30-32,34-42,65-92,101-103,107-133,135-136
+deploy/akernel/charts/monitor/dashboards/adx-data-plane.json
+  s_2aae95326d17a6::t_b2bc69236ad796 941-942
+deploy/tests/observability/dashboard_signal_contract.py
+  s_2aae95326d17a6::t_aa1e23d58bb1c4 14,20-21,152,155,157-163,177-179,181-185,187,189-196,198-203,205-209
+  s_2aae95326d17a6::t_cc23950ed899c9 369-373,377,383
+  s_2aae95326d17a6::t_26b181e6c9871c 318,321,328,345,353-355,374-376,378-382,384-401
+deploy/akernel/charts/monitor/dashboards/adx-environment-logs.json
+  s_2aae95326d17a6::t_b2bc69236ad796 42-43
+deploy/tests/observability/dashboard_query_contract.py
+  s_2aae95326d17a6::t_44afbcc6ab533f 110-111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "68d097807de9827236286a66e0c259a759c76a0f",
+  "prompts": {},
+  "sessions": {
+    "s_2aae95326d17a6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c02-ca3f-7a93-bd20-d9da1033045d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
