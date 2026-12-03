@@ -1,0 +1,68 @@
+src/control-plane/scaling-controller/internal/executor/cloud_delivery.go
+  s_89e9a210a407e3::t_7090b3e0a9b111 54
+deploy/internal/source-lock.json
+  s_89e9a210a407e3::t_4d399881c36e2b 620,625,755,765,770,790,798-802,815,825,830-835,840,863-867,893-902
+src/control-plane/scaling-controller/internal/executor/scaleup.go
+  s_89e9a210a407e3::t_7090b3e0a9b111 208,591,603,611
+  s_89e9a210a407e3::t_24cb3409a60b3e 516,590
+src/control-plane/scaling-controller/internal/executor/reconciler.go
+  s_89e9a210a407e3::t_16bec518836a38 22,26-38
+  s_89e9a210a407e3::t_24cb3409a60b3e 39,344,350-351
+  s_89e9a210a407e3::t_7090b3e0a9b111 123,205-208
+deploy/scaling-controller/values.yaml
+  s_89e9a210a407e3::t_24cb3409a60b3e 9-12
+src/control-plane/scaling-controller/internal/executor/settlement.go
+  s_89e9a210a407e3::t_da2c44c56553ef 1-143
+src/control-plane/scaling-controller/internal/operationlog/loki.go
+  s_89e9a210a407e3::t_0117a31721ad4d 1-209
+src/control-plane/scaling-controller/internal/executor/delivery.go
+  s_89e9a210a407e3::t_7090b3e0a9b111 430
+src/control-plane/scaling-controller/internal/executor/operation_audit.go
+  s_89e9a210a407e3::t_dc25bae7ef119c 1-130,132-135
+  s_89e9a210a407e3::t_8f5bb069348950 131
+src/control-plane/scaling-controller/internal/operationlog/sink.go
+  s_89e9a210a407e3::t_3b3b59ea0b2a58 1-229
+src/control-plane/scaling-controller/internal/executor/releaser.go
+  s_89e9a210a407e3::t_7090b3e0a9b111 272
+src/control-plane/scaling-controller/internal/executor/controller_test.go
+  s_89e9a210a407e3::t_3f701259251ffc 178
+  s_89e9a210a407e3::t_6830cf34bc59f4 173,332
+src/control-plane/scaling-controller/internal/executor/marker.go
+  s_89e9a210a407e3::t_7090b3e0a9b111 238,574-579
+  s_89e9a210a407e3::t_24cb3409a60b3e 200,237
+src/control-plane/scaling-controller/internal/executor/state.go
+  s_89e9a210a407e3::t_16bec518836a38 37-69,71-77
+  s_89e9a210a407e3::t_24cb3409a60b3e 70
+  s_89e9a210a407e3::t_7090b3e0a9b111 81-83,95-96
+deploy/scaling-controller/templates/deployment.yaml
+  s_89e9a210a407e3::t_24cb3409a60b3e 55-59
+deploy/scaling-controller/README.md
+  s_89e9a210a407e3::t_4565866e0d4e09 99-101
+  s_89e9a210a407e3::t_547d8d6f79f852 102
+  s_89e9a210a407e3::t_7236d3009ec4e7 98,103
+src/control-plane/scaling-controller/README.md
+  s_89e9a210a407e3::t_4565866e0d4e09 7-12
+deploy/akernel/charts/monitor/dashboards/adx-scaling-operations.json
+  s_89e9a210a407e3::t_ec52d837bf039c 1-321
+src/control-plane/scaling-controller/cmd/scaling-controller/main.go
+  s_89e9a210a407e3::t_24cb3409a60b3e 35,63-68,92-94,103-113,157-164
+  s_89e9a210a407e3::t_16bec518836a38 85-91
+src/control-plane/scaling-controller/internal/metrics/settlement.go
+  s_89e9a210a407e3::t_da2c44c56553ef 1-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b9250b91c7878db8924afe828694617c40fb9545",
+  "prompts": {},
+  "sessions": {
+    "s_89e9a210a407e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a206d8-b4d9-7f00-84f5-7f44f4783b3f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
