@@ -1,0 +1,54 @@
+src/control-plane/health-checker/internal/checker/scaling.go
+  s_89e9a210a407e3::t_f6759edf77f7a4 1-74,82-148
+  s_89e9a210a407e3::t_0ede52762726f1 75-81
+src/control-plane/health-checker/internal/checker/scaling_test.go
+  s_89e9a210a407e3::t_e2cceb92f9923e 87-105
+  s_89e9a210a407e3::t_0ede52762726f1 21-24
+  s_89e9a210a407e3::t_fa0eb02accbe16 1-20,25-86
+src/control-plane/health-checker/internal/config/scaling.go
+  s_89e9a210a407e3::t_308133a318e184 1-105
+src/control-plane/health-checker/internal/checker/scaling_metrics_test.go
+  s_89e9a210a407e3::t_11e6a7b80f412d 4,13,87,89,103-104
+  s_89e9a210a407e3::t_cfa2ab454ced46 1-3,5-12,14-86,88,90-102,105-167
+src/control-plane/health-checker/internal/config/config_test.go
+  s_89e9a210a407e3::t_83fbc3c8ecb6b9 3,5-10,15,31-58,60-90,92-94
+  s_89e9a210a407e3::t_09467d27791624 4,59,91
+  s_89e9a210a407e3::t_945346d79be875 95-96
+src/control-plane/health-checker/internal/config/metrics.go
+  s_89e9a210a407e3::t_308133a318e184 25,72-73,104-107
+src/control-plane/health-checker/README.md
+  s_89e9a210a407e3::t_83fbc3c8ecb6b9 19,25,37,118-132,134,198,214,222-223
+  s_89e9a210a407e3::t_7feb73bf51d82b 133
+src/control-plane/health-checker/internal/checker/scaling_metrics.go
+  s_89e9a210a407e3::t_1705595f443f46 41-43,50-52
+  s_89e9a210a407e3::t_ad05f8896a15a9 240-241,244-246,248,251,258
+  s_89e9a210a407e3::t_11e6a7b80f412d 67-72
+  s_89e9a210a407e3::t_939773ca9ef174 1-40,44-49,53-66,73-239,242-243,247,249-250,252-257,259-317
+deploy/akernel/examples/health-checker.yaml
+  s_89e9a210a407e3::t_83fbc3c8ecb6b9 24-27
+deploy/akernel/charts/core/values.yaml
+  s_89e9a210a407e3::t_83fbc3c8ecb6b9 68-69
+src/control-plane/health-checker/cmd/health-checker/main.go
+  s_89e9a210a407e3::t_f6759edf77f7a4 109-111
+deploy/akernel/charts/core/tests/test_health_checker.py
+  s_89e9a210a407e3::t_83fbc3c8ecb6b9 60,88-90
+  s_89e9a210a407e3::t_09467d27791624 164
+src/control-plane/health-checker/hack/adx-config.yaml
+  s_89e9a210a407e3::t_83fbc3c8ecb6b9 100-112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7328ff6ce6b7e6e7a374f60cc20ae01c327d572c",
+  "prompts": {},
+  "sessions": {
+    "s_89e9a210a407e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a206d8-b4d9-7f00-84f5-7f44f4783b3f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
