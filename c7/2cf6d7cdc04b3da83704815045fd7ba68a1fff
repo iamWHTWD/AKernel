@@ -1,0 +1,38 @@
+src/control-plane/node-upgrade/tests/test_dual_pool.py
+  s_a3812cd013d54e::t_a43c9c29b39742 148-151,154-155,157
+  s_a3812cd013d54e::t_40ffb8af645ab3 74-75,110-115,118-124,135-139
+  s_a3812cd013d54e::t_82ccd689e0f4af 70,116-117,132-133,141,146-147,152-153,156,158-159
+  s_a3812cd013d54e::t_c2d9cc3247a0e4 68-69,71-73,76-77,80-109,125-131,134,140,142-145,160
+  s_a3812cd013d54e::t_cfb399766d0560 78-79
+src/control-plane/node-upgrade/akernel_upgrade/dual_pool.py
+  s_a3812cd013d54e::t_4505770da8623e 230,256-257,263-264,266-271
+  s_a3812cd013d54e::t_f492002950f1d7 198-203,221-226,276,285,292,294-295
+src/control-plane/node-upgrade/tests/test_migration_replay.py
+  s_a3812cd013d54e::t_1b961b9e899fd8 190,198-206,210-211,219,264,282-283
+  s_a3812cd013d54e::t_2b1363349f6160 191-193,260-263
+  s_a3812cd013d54e::t_cbf5205aace903 251-256
+src/control-plane/node-upgrade/akernel_upgrade/engine.py
+  s_a3812cd013d54e::t_bc71a0b573deee 1698-1701
+  s_a3812cd013d54e::t_cbf5205aace903 811,818-819,1696-1697
+  s_a3812cd013d54e::t_93ad6798a6b9a4 816,820-821,823-824,826-829,831-838
+  s_a3812cd013d54e::t_a87ebea5fcfb62 825,830,1695
+src/control-plane/node-upgrade/README.md
+  s_a3812cd013d54e::t_9005dd3ca7a4ea 53
+  s_a3812cd013d54e::t_1a41fc2fd1212e 49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c72cf6d7cdc04b3da83704815045fd7ba68a1fff",
+  "prompts": {},
+  "sessions": {
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
