@@ -1,0 +1,24 @@
+deploy/README.md
+  s_89e9a210a407e3::t_697310f8696be8 591-592
+  s_89e9a210a407e3::t_f2da0734044297 593-596
+deploy/akernel/charts/monitor/dashboards/optional/adx-scaling-operations.json
+  s_89e9a210a407e3::t_7d1950887efa27 83,90,108,116,123,141,148,166,174,181,199,206,228,235
+deploy/tests/observability/dashboard_query_contract.py
+  s_89e9a210a407e3::t_e8e0df2cef1472 281,369-396,412-424,436-443
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "40d7dc710e29b73d7fd57979a371d11eb3c539bc",
+  "prompts": {},
+  "sessions": {
+    "s_89e9a210a407e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a206d8-b4d9-7f00-84f5-7f44f4783b3f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
