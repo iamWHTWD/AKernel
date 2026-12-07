@@ -1,0 +1,100 @@
+src/control-plane/node-upgrade/README.md
+  s_a3812cd013d54e::t_2d039c24d89d69 53
+src/control-plane/node-upgrade/akernel_upgrade/engine.py
+  s_a3812cd013d54e::t_5554840c5c1918 47,50-51
+src/control-plane/node-upgrade/tests/test_dual_pool.py
+  s_a3812cd013d54e::t_3d909ed7c48832 221-222,238-239,244-249
+  s_a3812cd013d54e::t_5bb6d18acb39b0 162-207
+  s_a3812cd013d54e::t_1f3ce553d735be 10,19,21-36,287-313
+  s_a3812cd013d54e::t_8a109cf84984ee 240-243,250-252
+  s_a3812cd013d54e::t_62aa46ce824602 314-321,324-330
+  s_a3812cd013d54e::t_8f773e270c4245 20,45-53,55-67,208-215,217,219-220,223-237,253-286
+  s_a3812cd013d54e::t_758837a63f8b5b 54,76,84,216,218
+  s_a3812cd013d54e::t_5554840c5c1918 322-323,814-815
+  s_a3812cd013d54e::t_f65be5cae3dc5e 89-107,120
+  s_a3812cd013d54e::t_1dfd09f00fc684 37-44
+  s_a3812cd013d54e::t_6ce24689a0b71b 68-75,77-83,85-88
+  s_a3812cd013d54e::t_362aec372f4d2c 121-146,161
+  s_a3812cd013d54e::t_72282a838f4e12 147-160
+  s_a3812cd013d54e::t_b4dfd6d993008a 108-119
+src/control-plane/node-upgrade/akernel_upgrade/dual_pool.py
+  s_a3812cd013d54e::t_7d7a96b3877495 700-713
+  s_a3812cd013d54e::t_5554840c5c1918 1,51-52,55-57,67-69,71-76,79,316-320
+  s_a3812cd013d54e::t_4fc513d12bfc5e 326,606-607,675-676
+  s_a3812cd013d54e::t_30cc5fa606fc41 552-555,558-562,593,599,885-890,902-903
+  s_a3812cd013d54e::t_1ecb5ac144fd97 743-744,748
+  s_a3812cd013d54e::t_30bd8bb44c43c4 733,736,745-746
+  s_a3812cd013d54e::t_f50c8072c874f1 48,333,645-646,695-699,714-715,717-721,723-724,726,730-731,797-800,930
+  s_a3812cd013d54e::t_8effb8a13e01fb 556-557,568-570,572-573,609
+  s_a3812cd013d54e::t_e64ff0a8e1865b 530-533,535-538,550-551,563-566,574-586,588-589,592,610-611,615,635-636,638-640,690,725
+  s_a3812cd013d54e::t_613c71b2a00aed 737-741,756,759-760
+  s_a3812cd013d54e::t_1ca2e06afcd644 7-8,47,327-328,330-332,334-336,344-355,490-491,495-517,519-523,527-529,594-598,600-605,608,612-614,616,622-634,637,641-644,647-654,656-658,666-667,669-671,680-685,687-689,691-694,716,727-729,732,734-735,742,747,749-755,757-758,761-791,805-806,983,1019-1021,1034
+  s_a3812cd013d54e::t_7442c3e7885089 518,524-526,534,539-549,567,571,587,590-591,617-621,659-660,662-665,722
+  s_a3812cd013d54e::t_b1b2af9f151162 661
+  s_a3812cd013d54e::t_c99d3366eb4e33 655,668,672-674,677-679,686
+src/control-plane/node-upgrade/akernel_upgrade/protocol.py
+  s_a3812cd013d54e::t_5554840c5c1918 32-34,56
+src/control-plane/node-upgrade/akernel_upgrade/placement.py
+  s_a3812cd013d54e::t_0ce1036d7c65e7 118-119,122-131
+  s_12eb77bd9ec1bc::t_58c0a938d04586 132
+src/control-plane/node-upgrade/OPERATIONS.md
+  s_a3812cd013d54e::t_da8cfd6874018f 27,35,41,57,60
+  s_a3812cd013d54e::t_8dbe054e68b4a4 55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "737d0c52a4b940c9e7d9229b97365dedaffff019",
+  "prompts": {},
+  "sessions": {
+    "s_12eb77bd9ec1bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12f19-54fd-7f73-8c69-dc8ce5c94dcc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    },
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0ce1036d7c65e7": 18,
+    "t_1ca2e06afcd644": 18,
+    "t_1dfd09f00fc684": 18,
+    "t_1ecb5ac144fd97": 18,
+    "t_1f3ce553d735be": 18,
+    "t_2d039c24d89d69": 18,
+    "t_30bd8bb44c43c4": 18,
+    "t_30cc5fa606fc41": 18,
+    "t_362aec372f4d2c": 18,
+    "t_3d909ed7c48832": 18,
+    "t_4fc513d12bfc5e": 18,
+    "t_5554840c5c1918": 18,
+    "t_5bb6d18acb39b0": 18,
+    "t_613c71b2a00aed": 18,
+    "t_62aa46ce824602": 18,
+    "t_6ce24689a0b71b": 18,
+    "t_72282a838f4e12": 18,
+    "t_7442c3e7885089": 18,
+    "t_758837a63f8b5b": 18,
+    "t_7d7a96b3877495": 18,
+    "t_8a109cf84984ee": 18,
+    "t_8dbe054e68b4a4": 18,
+    "t_8effb8a13e01fb": 18,
+    "t_8f773e270c4245": 18,
+    "t_b1b2af9f151162": 18,
+    "t_b4dfd6d993008a": 18,
+    "t_c99d3366eb4e33": 18,
+    "t_da8cfd6874018f": 18,
+    "t_e64ff0a8e1865b": 18,
+    "t_f50c8072c874f1": 18,
+    "t_f65be5cae3dc5e": 18
+  }
+}
