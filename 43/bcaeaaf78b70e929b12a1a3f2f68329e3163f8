@@ -2,8 +2,10 @@ src/control-plane/scaling-controller/internal/executor/pool_identity_test.go
   s_eafca3eb957953::t_2f8a344dc62901 25
 deploy/internal/source-lock.json
   s_eafca3eb957953::t_55fa44a6d8e022 925
+  s_eafca3eb957953::t_bb048259e6cdce 840
 src/control-plane/scaling-controller/internal/executor/ack_receipt_recovery_test.go
   s_eafca3eb957953::t_a5159e29ca0f03 32,34,60
+  s_eafca3eb957953::t_bb048259e6cdce 35
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -23,6 +25,7 @@ src/control-plane/scaling-controller/internal/executor/ack_receipt_recovery_test
   "trace_turns": {
     "t_2f8a344dc62901": 141,
     "t_55fa44a6d8e022": 141,
-    "t_a5159e29ca0f03": 141
+    "t_a5159e29ca0f03": 141,
+    "t_bb048259e6cdce": 184
   }
 }
