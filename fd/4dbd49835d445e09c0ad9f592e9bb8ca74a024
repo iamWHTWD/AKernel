@@ -1,0 +1,52 @@
+src/control-plane/node-upgrade/akernel_upgrade/placement.py
+  s_eafca3eb957953::t_89215d246e2afa 7,15,76-92,293,295,297
+deploy/akernel/charts/core/tests/test_dual_pool_placement.py
+  s_eafca3eb957953::t_b98f64778748e9 66,92
+src/control-plane/node-upgrade/OPERATIONS.md
+  s_eafca3eb957953::t_2fc4d1118c88ee 62
+src/control-plane/node-upgrade/akernel_upgrade/dual_pool.py
+  s_eafca3eb957953::t_b98f64778748e9 1258
+  s_eafca3eb957953::t_89215d246e2afa 1170,1180,1209-1210
+  s_eafca3eb957953::t_6cfd54d709f95e 808-815
+  s_eafca3eb957953::t_cb92af3fe71f09 869,895-897,911-917,919-923,933
+  s_eafca3eb957953::t_f30a6607f5209a 871-872,877,887-888
+  s_eafca3eb957953::t_15ed62cdfb4e17 902,918
+src/control-plane/node-upgrade/tests/test_dual_pool.py
+  s_eafca3eb957953::t_9403ccd8575376 1527,1548,1576,1586-1590,1592-1686
+  s_eafca3eb957953::t_8c374a8bbab46d 1591
+  s_eafca3eb957953::t_6cfd54d709f95e 197-229
+  s_eafca3eb957953::t_2fc4d1118c88ee 1111,1137,1143,1181,1330
+  s_eafca3eb957953::t_b98f64778748e9 1106-1107,1130-1132,1135-1136,1138-1142,1152-1154,1180
+  s_eafca3eb957953::t_1c62d7c4206631 1687
+src/control-plane/node-upgrade/akernel_upgrade/protocol.py
+  s_eafca3eb957953::t_f30a6607f5209a 224-226,355-380,386
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fd4dbd49835d445e09c0ad9f592e9bb8ca74a024",
+  "prompts": {},
+  "sessions": {
+    "s_eafca3eb957953": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c97b-7c73-77c0-a816-e5d95da13a2e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_15ed62cdfb4e17": 185,
+    "t_2fc4d1118c88ee": 185,
+    "t_3875bd74a7761f": 45,
+    "t_6cfd54d709f95e": 45,
+    "t_89215d246e2afa": 185,
+    "t_8c374a8bbab46d": 31,
+    "t_9403ccd8575376": 31,
+    "t_b98f64778748e9": 185,
+    "t_cb92af3fe71f09": 31,
+    "t_f30a6607f5209a": 31,
+    "t_fda113c26289ac": 185
+  }
+}
