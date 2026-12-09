@@ -1,0 +1,53 @@
+deploy/internal/source-lock.json
+  s_eafca3eb957953::t_4f0fc4dfbfa723 860,970
+src/control-plane/node-upgrade/tests/test_dual_pool.py
+  s_eafca3eb957953::t_9812efe9f82a22 9,133,142-196,1470-1547
+  s_eafca3eb957953::t_c47bd31d7c8a12 1073,1099-1100,1108,1111-1115,1174-1178
+  s_eafca3eb957953::t_1dd57eb0a9b69f 1069,1072,1074-1077,1082-1084,1094-1096,1098,1101,1107,1109-1110,1119-1126,1133-1134,1139,1141,1143-1154,1158-1169,1171,1179,1182-1183,1188-1190,1192-1196,1285
+  s_eafca3eb957953::t_a273b30d9a4ee8 1548
+src/control-plane/scaling-controller/internal/executor/controller_test.go
+  s_eafca3eb957953::t_dfe29a16cf9400 405
+  s_eafca3eb957953::t_a0ed1517ff3a9c 407-408,413
+  s_eafca3eb957953::t_08e5b3268766c4 416
+src/control-plane/node-upgrade/akernel_upgrade/placement.py
+  s_eafca3eb957953::t_efc964c23a8366 279-280
+  s_eafca3eb957953::t_1dd57eb0a9b69f 22-25,71-73,75-79,270-271,273-278,281-286
+src/control-plane/node-upgrade/OPERATIONS.md
+  s_eafca3eb957953::t_d1942e77ffc8be 60-62
+deploy/akernel/charts/core/tests/test_dual_pool_placement.py
+  s_eafca3eb957953::t_efc964c23a8366 63,66,92
+src/control-plane/node-upgrade/akernel_upgrade/dual_pool.py
+  s_eafca3eb957953::t_1dd57eb0a9b69f 25,37,362,1147-1156,1161-1162,1164-1165,1171,1173-1174,1177,1180-1188,1191-1196,1198,1200,1207-1215,1224-1228,1232
+  s_eafca3eb957953::t_d1942e77ffc8be 1169,1189-1190,1216-1223,1233-1241
+  s_eafca3eb957953::t_9812efe9f82a22 658-665,862-904,910-914
+src/control-plane/scaling-controller/internal/executor/upgrade.go
+  s_eafca3eb957953::t_dfe29a16cf9400 392-395
+  s_eafca3eb957953::t_59fffc72ddc477 396
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d8daf01df76255417fb28da2bb88edaf660e116b",
+  "prompts": {},
+  "sessions": {
+    "s_eafca3eb957953": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c97b-7c73-77c0-a816-e5d95da13a2e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_08e5b3268766c4": 184,
+    "t_1dd57eb0a9b69f": 184,
+    "t_4f0fc4dfbfa723": 184,
+    "t_9812efe9f82a22": 184,
+    "t_a0ed1517ff3a9c": 184,
+    "t_c47bd31d7c8a12": 184,
+    "t_d1942e77ffc8be": 184,
+    "t_dfe29a16cf9400": 184,
+    "t_efc964c23a8366": 184
+  }
+}
