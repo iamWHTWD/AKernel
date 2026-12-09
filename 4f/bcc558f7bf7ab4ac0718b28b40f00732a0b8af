@@ -1,0 +1,44 @@
+src/control-plane/scaling-controller/internal/executor/disk_pressure_metrics.go
+  s_eafca3eb957953::t_66296bd0282f00 7,19,24-26,29,39-43,51-66,68-69,74,135-144,164-166
+deploy/internal/source-lock.json
+  s_eafca3eb957953::t_5e12be9295406d 870-875,885,925,980
+src/control-plane/scaling-controller/internal/executor/reconciler.go
+  s_eafca3eb957953::t_66296bd0282f00 78
+src/control-plane/scaling-controller/internal/ackclient/scaletask_test.go
+  s_eafca3eb957953::t_7cc80851ddb459 5-6,21-22,28
+src/control-plane/scaling-controller/internal/executor/pool_identity_test.go
+  s_eafca3eb957953::t_7cc80851ddb459 8,13,26
+src/control-plane/scaling-controller/internal/executor/disk_admission_history.go
+  s_eafca3eb957953::t_66296bd0282f00 1-143
+src/control-plane/scaling-controller/internal/executor/disk_pressure.go
+  s_eafca3eb957953::t_66296bd0282f00 8,23-27,35,38-39,53-54,90-158,168-170,173,175,177-180,182-185,189,226,228-229,231-232,235,243,248,250,252,255-261
+src/control-plane/scaling-controller/internal/executor/controller_test.go
+  s_eafca3eb957953::t_7cc80851ddb459 86,116,169,189,233,234,283
+src/control-plane/scaling-controller/internal/executor/worker_availability_test.go
+  s_eafca3eb957953::t_7cc80851ddb459 4,7
+src/control-plane/scaling-controller/internal/executor/delivery.go
+  s_eafca3eb957953::t_66296bd0282f00 183
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4fbcc558f7bf7ab4ac0718b28b40f00732a0b8af",
+  "prompts": {},
+  "sessions": {
+    "s_eafca3eb957953": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c97b-7c73-77c0-a816-e5d95da13a2e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3307d336dc0fe8": 140,
+    "t_5e12be9295406d": 140,
+    "t_66296bd0282f00": 139,
+    "t_7216c27db5c8ed": 140,
+    "t_7cc80851ddb459": 140
+  }
+}
