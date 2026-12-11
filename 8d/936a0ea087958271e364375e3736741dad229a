@@ -1,0 +1,22 @@
+sdk/python/pyproject.toml
+  s_f6c3491c2a5b10::t_44017eeef2d1d4 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8d936a0ea087958271e364375e3736741dad229a",
+  "prompts": {},
+  "sessions": {
+    "s_f6c3491c2a5b10": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1396e-3e7c-72f2-a14a-74e7bcc5cbef",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_44017eeef2d1d4": 117
+  }
+}
