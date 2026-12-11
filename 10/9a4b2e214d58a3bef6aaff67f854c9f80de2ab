@@ -1,0 +1,40 @@
+src/control-plane/health-checker/README.md
+  s_8d737ed233a6d7::t_d90a5dc287c839 3,28-31,212
+AGENTS.md
+  s_8d737ed233a6d7::t_2ac42b2f636db5 1060-1064
+src/control-plane/health-checker/cmd/health-checker/main.go
+  s_8d737ed233a6d7::t_b6d54676d7cd66 68-73
+src/control-plane/health-checker/internal/checker/checker.go
+  s_8d737ed233a6d7::t_b6d54676d7cd66 11,81-84,90-186,221,224-225,240-246,255,260,292,303-309
+src/control-plane/health-checker/internal/config/config.go
+  s_8d737ed233a6d7::t_b6d54676d7cd66 67-69,132-133
+src/control-plane/health-checker/internal/config/config_test.go
+  s_8d737ed233a6d7::t_b6d54676d7cd66 3-6,27-40
+  s_8d737ed233a6d7::t_e2c887cee0bdb6 41
+deploy/akernel/charts/core/templates/health-checker/clusterrole.yaml
+  s_8d737ed233a6d7::t_d90a5dc287c839 13-24
+deploy/internal/source-lock.json
+  s_8d737ed233a6d7::t_da65fd677d13ad 475,480,530,553-557,565,570
+deploy/akernel/charts/core/tests/test_health_checker.py
+  s_8d737ed233a6d7::t_d90a5dc287c839 137-149
+src/control-plane/health-checker/internal/checker/startup_grace_test.go
+  s_8d737ed233a6d7::t_b6d54676d7cd66 1-98
+.aci/health-checker-prod1104.yml
+  s_8d737ed233a6d7::t_6f128f4d39f7e9 1-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "109a4b2e214d58a3bef6aaff67f854c9f80de2ab",
+  "prompts": {},
+  "sessions": {
+    "s_8d737ed233a6d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e32f-a4e0-73f0-a1e2-0b57b29e895b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}

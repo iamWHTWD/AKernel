@@ -1,0 +1,52 @@
+deploy/tests/observability/dashboard_signal_contract.py
+  s_89e9a210a407e3::t_7f958061e0d067 21-22,657-664
+  s_89e9a210a407e3::t_b61c26526c39bd 459
+  s_89e9a210a407e3::t_801cb3b8bfdcf8 614-632
+  s_89e9a210a407e3::t_0a9640b2f4d0fd 86
+  s_89e9a210a407e3::t_ec632fe584cc24 424-428,430-431,433-434,456,458,463-470,476,478,483-486,499
+  s_89e9a210a407e3::t_fc3a5e2fcf51d1 417-422,491-497,508-513,515-523
+  s_89e9a210a407e3::t_211c14e656b29d 457,460-462,514
+  s_89e9a210a407e3::t_e79b81c01bad79 524
+deploy/akernel/charts/monitor/dashboards/optional/adx-scaling-operations.json
+  s_89e9a210a407e3::t_123d3513638512 17,24
+deploy/akernel/charts/core/tests/test_adx_observability.py
+  s_89e9a210a407e3::t_9b105f3c3cf25d 355-356,358,362-371
+deploy/akernel/charts/monitor/dashboards/adx-schedule.json
+  s_89e9a210a407e3::t_123d3513638512 42,2699-2709,2722
+  s_89e9a210a407e3::t_47152ff11fb0ca 50
+  s_a3812cd013d54e::t_f016f970a2d368 2698
+deploy/akernel/charts/core/tests/test_adx_multicluster.py
+  s_89e9a210a407e3::t_801cb3b8bfdcf8 9,48-59
+deploy/tests/observability/grafana_variable_fixture.py
+  s_89e9a210a407e3::t_7c0fe372118b0f 22
+  s_89e9a210a407e3::t_7f958061e0d067 46,48
+deploy/README.md
+  s_89e9a210a407e3::t_b508294e8db916 568-571
+deploy/akernel/charts/monitor/dashboards/adx-process-resources.json
+  s_89e9a210a407e3::t_123d3513638512 83-93,106
+  s_a3812cd013d54e::t_6107428d068333 82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9ed83ca7a5321ccbea62b91b22d0d273fa7ee1e0",
+  "prompts": {},
+  "sessions": {
+    "s_89e9a210a407e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a206d8-b4d9-7f00-84f5-7f44f4783b3f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    },
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
