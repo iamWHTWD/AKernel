@@ -1,0 +1,122 @@
+src/control-plane/scaling-controller/internal/executor/allocation_snapshot_test.go
+  s_d2f0c29c40665c::t_a98cf385239a38 1-25,27-91
+  s_d2f0c29c40665c::t_7460afcf35b094 26
+src/control-plane/scaling-controller/internal/executor/parent_memory_metrics_test.go
+  s_d2f0c29c40665c::t_a44f730328cec6 150
+  s_d2f0c29c40665c::t_bb6e6443bcc2df 118
+src/control-plane/scaling-controller/internal/executor/metricsource.go
+  s_d2f0c29c40665c::t_11fba834a76691 85
+  s_d2f0c29c40665c::t_a44f730328cec6 108
+src/control-plane/scaling-controller/README.md
+  s_d2f0c29c40665c::t_52fbd6f31d5ab5 134-140,142-143
+  s_d2f0c29c40665c::t_bb6e6443bcc2df 73,80-83,98,104-109,114,129-133,141,144-152
+  s_d2f0c29c40665c::t_96dc7388cc3e70 153-155
+src/control-plane/scaling-controller/internal/decider/types.go
+  s_d2f0c29c40665c::t_a44f730328cec6 7,118-124
+  s_d2f0c29c40665c::t_b20d8abc1e1a8d 8
+  s_d2f0c29c40665c::t_a177f8d64f1a5e 68-69
+src/control-plane/scaling-controller/internal/executor/marker.go
+  s_d2f0c29c40665c::t_b20d8abc1e1a8d 295,297-299,301,303-305
+  s_d2f0c29c40665c::t_0cccbf85b1b9c0 200,208,302
+src/control-plane/scaling-controller/internal/executor/fakes_test.go
+  s_d2f0c29c40665c::t_8c83f381a62e0d 102-103,141
+  s_d2f0c29c40665c::t_be08f02f30b371 142-154,164-169,178-180
+src/control-plane/scaling-controller/internal/executor/scale_down_coverage_test.go
+  s_d2f0c29c40665c::t_a44f730328cec6 25,31,51
+  s_d2f0c29c40665c::t_ab59832057b362 103,105
+  s_d2f0c29c40665c::t_b3a987cbb540fd 146
+src/control-plane/scaling-controller/internal/config/parent_memory.go
+  s_d2f0c29c40665c::t_b3a987cbb540fd 23-24
+  s_d2f0c29c40665c::t_a79b1617330eaa 12-19
+src/control-plane/scaling-controller/internal/executor/healthy_capacity_test.go
+  s_d2f0c29c40665c::t_a98cf385239a38 59,68,81,96,183-184,186,189,207,213,216-218,229-307,402-421,423-433
+  s_d2f0c29c40665c::t_d63acfd12610b5 143,309-382
+  s_d2f0c29c40665c::t_ebe8a56d01a591 30,38,48
+  s_d2f0c29c40665c::t_52fbd6f31d5ab5 26,32,34,50,54,64,77,95,106,111,113,117-118,120,128-129,132,134-136,141-142,154,163-165,167,170-171,174,177-180,210,226,388,396,399-401,434-463
+  s_d2f0c29c40665c::t_b354c32b08a104 1-25,27-29,31,33,35-37,39-47,49,51-53,55-58,60-63,65-67,69-76,78-80,82-94,97-105,107-110,112,114-116,119,121-127,130-131,133,137-140,144-153,155-162,166,168-169,172-173,175-176,181-182,185,187-188,190-206,208-209,211-212,214-215,219-225,227-228,308,383-387,389-395,397-398,422
+src/control-plane/scaling-controller/internal/executor/healthy_capacity.go
+  s_d2f0c29c40665c::t_a44f730328cec6 107,151,185-188,251
+  s_d2f0c29c40665c::t_19ea738c185417 1-76,78-102,108-109,112-113,119-120,143-145,147-148,153,244-248,250,253-256,267-275,289-290,299,304-306
+  s_d2f0c29c40665c::t_d1c4d42fdb19ce 103-104,110-111,114,118,121-139,146,159,171,178-179,181,183,189-190,192,288
+  s_d2f0c29c40665c::t_ec6ffd2fa79f2f 115-117,197-239
+  s_d2f0c29c40665c::t_221559bf751cbd 155,164-170,240-242,249,281,291-298
+  s_d2f0c29c40665c::t_ebe8a56d01a591 140,156-158,160-163,172-177,180,182,191,193-196,243,282-287
+  s_d2f0c29c40665c::t_b20d8abc1e1a8d 184
+  s_d2f0c29c40665c::t_bd3ddfdb151c4e 77,105-106,141-142,149-150,152,154,252,257-266,276-280,300-303
+src/control-plane/scaling-controller/internal/executor/node_memory_metrics.go
+  s_d2f0c29c40665c::t_d1c4d42fdb19ce 65
+  s_d2f0c29c40665c::t_bb6e6443bcc2df 61
+  s_d2f0c29c40665c::t_ebe8a56d01a591 25,38-60,62-64,66-82,84-85,91-93,102-106,108,111,122-125,129-131,141,144,147-148,152-153,156,160-161,163-165,169-176,178-192,195
+src/control-plane/scaling-controller/internal/executor/prommetrics.go
+  s_d2f0c29c40665c::t_b20d8abc1e1a8d 583-585,587-588,595,599,607,610,618,627-629,631-633
+  s_d2f0c29c40665c::t_ec6ffd2fa79f2f 559-560
+  s_d2f0c29c40665c::t_b19aef38d3c5b0 561-575,586,590-592,594,596-598,600-606,608-609,611-612,614-617,620-622,624-626,637-638
+  s_d2f0c29c40665c::t_a44f730328cec6 125,153-156,197,221-225,636
+  s_d2f0c29c40665c::t_8ac1ecae7cd9df 762
+src/control-plane/scaling-controller/internal/config/parent_memory_test.go
+  s_d2f0c29c40665c::t_8c83f381a62e0d 37
+  s_d2f0c29c40665c::t_dc3753c344a9ab 47-49
+src/control-plane/scaling-controller/internal/executor/empty_first.go
+  s_d2f0c29c40665c::t_5153b88e785331 20,57
+src/control-plane/scaling-controller/internal/executor/utilization_capacity_test.go
+  s_d2f0c29c40665c::t_ec6ffd2fa79f2f 122
+src/control-plane/scaling-controller/internal/executor/scale_down_coverage.go
+  s_d2f0c29c40665c::t_11fba834a76691 30-31,38-40,42-70,79
+  s_d2f0c29c40665c::t_b3a987cbb540fd 84,123
+  s_d2f0c29c40665c::t_a44f730328cec6 17,92
+  s_d2f0c29c40665c::t_ebe8a56d01a591 13,32-37,71-73,77,164
+  s_d2f0c29c40665c::t_c1d754a4419226 151-159
+  s_d2f0c29c40665c::t_ab59832057b362 76,130-138,162
+  s_d2f0c29c40665c::t_afc0dcc5444566 25,74-75,78,80-81,124,129,150,160-161,163
+src/control-plane/scaling-controller/internal/config/types.go
+  s_d2f0c29c40665c::t_8c83f381a62e0d 263,266,295-298
+  s_d2f0c29c40665c::t_b3a987cbb540fd 261
+  s_d2f0c29c40665c::t_119224527f2dd2 265,299
+src/control-plane/scaling-controller/internal/executor/parent_memory_metrics.go
+  s_d2f0c29c40665c::t_ebe8a56d01a591 177-178
+  s_d2f0c29c40665c::t_11fba834a76691 154,176
+  s_d2f0c29c40665c::t_4e9baacd6d0985 42-47,52
+src/control-plane/scaling-controller/internal/executor/parent_memory_test.go
+  s_d2f0c29c40665c::t_a44f730328cec6 38
+src/control-plane/scaling-controller/internal/executor/cpu_coverage_test.go
+  s_d2f0c29c40665c::t_a44f730328cec6 65,93,98
+  s_d2f0c29c40665c::t_52fbd6f31d5ab5 24,35-36,41
+src/control-plane/scaling-controller/internal/executor/node_memory_metrics_test.go
+  s_d2f0c29c40665c::t_bb6e6443bcc2df 193-259
+src/control-plane/scaling-controller/internal/sandboxapi/client.go
+  s_d2f0c29c40665c::t_8c83f381a62e0d 33-34,145-161,164,168,170-179,181,183-188
+src/control-plane/scaling-controller/internal/executor/reconciler.go
+  s_d2f0c29c40665c::t_221559bf751cbd 1232,1346,1378
+  s_d2f0c29c40665c::t_5153b88e785331 622,1097,1125,1506,1532-1536,1548-1550,1559,1850
+  s_d2f0c29c40665c::t_d1c4d42fdb19ce 1350
+  s_d2f0c29c40665c::t_a44f730328cec6 936
+  s_d2f0c29c40665c::t_ab59832057b362 1095
+  s_d2f0c29c40665c::t_11fba834a76691 611-617,1090,1751,1849
+  s_d2f0c29c40665c::t_ebe8a56d01a591 1227,1233-1238,1242,1347-1349,1351,1379-1381,1383,1391-1393,1854-1859
+  s_d2f0c29c40665c::t_ec6ffd2fa79f2f 126,310-317,388,1120,1171-1172,1191,1415-1417,1433-1434,1498-1500,1504-1505
+  s_d2f0c29c40665c::t_e2d5932013265b 124-125,603-610,618-621,626,1003,1060,1066,1071,1085-1086,1096,1119,1121-1124,1126,1230-1231,1239-1241,1243-1247,1257,1261,1717
+src/control-plane/scaling-controller/internal/decider/scaleup.go
+  s_d2f0c29c40665c::t_2549ee9be3b7a3 48
+src/control-plane/scaling-controller/internal/executor/release_load.go
+  s_d2f0c29c40665c::t_0738a132487be2 55,58,60,62,65,67,70,72-74,78
+src/control-plane/scaling-controller/internal/executor/release_policy.go
+  s_d2f0c29c40665c::t_3285413a648d92 29,55-60,63-67,69
+src/control-plane/scaling-controller/internal/sandboxapi/client_test.go
+  s_d2f0c29c40665c::t_d9c435fbf42947 375-402
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b084198e5c7060c4f45cab08504b7c3d46711402",
+  "prompts": {},
+  "sessions": {
+    "s_d2f0c29c40665c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21712-15b3-7010-93a1-6f65e1cc0846",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}

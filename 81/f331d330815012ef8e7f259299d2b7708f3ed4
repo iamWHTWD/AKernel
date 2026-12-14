@@ -1,0 +1,35 @@
+deploy/internal/source-lock.json
+  s_d30d7c72c9bd0f::t_74eb1effe704ea 620,715,725,750,758-767,795,810
+src/control-plane/scaling-controller/README.md
+  s_d30d7c72c9bd0f::t_6fcc4592184e98 18-19,217
+src/control-plane/scaling-controller/internal/decider/pool.go
+  s_d30d7c72c9bd0f::t_188289f77def1c 59
+src/control-plane/scaling-controller/internal/decider/scaleup.go
+  s_d30d7c72c9bd0f::t_e18aac9771e200 104-109,140,144-147
+src/control-plane/scaling-controller/internal/executor/controller_test.go
+  s_d30d7c72c9bd0f::t_3033fabb6a2aed 38-39,76-80,83-87,107,119-121,123-124,127,140-141,153,156-158,161-162,164,180,186,231-247
+src/control-plane/scaling-controller/internal/executor/disk_pressure.go
+  s_d30d7c72c9bd0f::t_80371591730084 1-138
+src/control-plane/scaling-controller/internal/executor/disk_pressure_metrics.go
+  s_d30d7c72c9bd0f::t_f2c0f0d2cb4251 1-96
+src/control-plane/scaling-controller/internal/executor/reconciler.go
+  s_d30d7c72c9bd0f::t_484e7daf34a0f8 71-73,256,285,300-301,303,461,618,623-629
+src/control-plane/scaling-controller/internal/executor/scaleup.go
+  s_d30d7c72c9bd0f::t_300c3c1779d3eb 9,11,317-318,333-340,419,440,467-484,495-496,506-512,520
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "81f331d330815012ef8e7f259299d2b7708f3ed4",
+  "prompts": {},
+  "sessions": {
+    "s_d30d7c72c9bd0f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a185c4-700d-7943-93ba-7afc7f48005b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}

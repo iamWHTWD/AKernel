@@ -1,0 +1,23 @@
+src/control-plane/node-upgrade/tests/test_dual_pool.py
+  s_a3812cd013d54e::t_1094f3d0dce452 73-77,102-104,108-112,137-143,147-152,165-166,254
+src/control-plane/node-upgrade/akernel_upgrade/dual_pool.py
+  s_a3812cd013d54e::t_f6c98b2acb22e9 263,269-271,273-278,280-284
+src/control-plane/node-upgrade/README.md
+  s_a3812cd013d54e::t_d64ab1ac767e10 53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6172e7576319ad5326fe83006496fd3a0aa638e1",
+  "prompts": {},
+  "sessions": {
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
