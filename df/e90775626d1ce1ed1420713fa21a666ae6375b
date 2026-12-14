@@ -1,0 +1,98 @@
+sdk/python/pyproject.toml
+  s_37d3d6814e97b2::t_551677bae77316 7,31
+deploy/terraform/aliyun/main.tf
+  s_37d3d6814e97b2::t_551677bae77316 104,179-180,218-233
+deploy/docs/control-plane-capacity.md
+  s_37d3d6814e97b2::t_551677bae77316 34-66
+deploy/standalone/README.md
+  s_37d3d6814e97b2::t_551677bae77316 478-491
+builder/config/adx-standalone.yaml
+  s_37d3d6814e97b2::t_551677bae77316 9-10
+builder/scripts/test_adx_service.py
+  s_37d3d6814e97b2::t_551677bae77316 20,44
+deploy/terraform/aliyun/terraform.tfvars.example
+  s_37d3d6814e97b2::t_551677bae77316 44-47
+deploy/akernel/charts/core/tests/test_adx_chart.py
+  s_37d3d6814e97b2::t_551677bae77316 7,9,11,14,24-60,66,72,75-76,85-314
+deploy/akernel/charts/monitor/dashboards/adx-process-resources.json
+  s_37d3d6814e97b2::t_551677bae77316 11,886-1043
+deploy/terraform/huaweicloud/main.tf
+  s_37d3d6814e97b2::t_551677bae77316 90-91,122-136,255,417-420,472-476,521-523
+Makefile
+  s_37d3d6814e97b2::t_551677bae77316 30,59,116,226-230
+builder/scripts/test_runtime_contract.py
+  s_37d3d6814e97b2::t_551677bae77316 82,84-97
+builder/scripts/prepare-adx-config.py
+  s_37d3d6814e97b2::t_551677bae77316 102-108
+deploy/akernel/charts/core/tests/test_adx_observability.py
+  s_37d3d6814e97b2::t_551677bae77316 218-219
+.github/workflows/ci.yml
+  s_37d3d6814e97b2::t_551677bae77316 185-190,212
+deploy/README.md
+  s_37d3d6814e97b2::t_551677bae77316 57-294,323-349
+builder/runtime.Dockerfile
+  s_37d3d6814e97b2::t_551677bae77316 6-8
+deploy/terraform/test_huawei_nodepool_upgrade.py
+  s_37d3d6814e97b2::t_551677bae77316 1-235
+deploy/terraform/aliyun/values-akernel.yaml.tmpl
+  s_37d3d6814e97b2::t_551677bae77316 41-42,47-48,52-53,55-56,68-69
+deploy/terraform/aliyun/README.md
+  s_37d3d6814e97b2::t_551677bae77316 13-17
+deploy/terraform/huaweicloud/README.md
+  s_37d3d6814e97b2::t_551677bae77316 9-43
+deploy/terraform/huaweicloud/terraform.tfvars.example
+  s_37d3d6814e97b2::t_551677bae77316 33-39
+builder/scripts/test_afs_config.py
+  s_37d3d6814e97b2::t_551677bae77316 28-74
+deploy/terraform/aliyun/variables.tf
+  s_37d3d6814e97b2::t_551677bae77316 181,693-703,778-781,785-798,803,805-808,811-814
+deploy/terraform/huaweicloud/values-akernel.yaml.tmpl
+  s_37d3d6814e97b2::t_551677bae77316 29-30,35-36,40-41,43-44,56-57
+deploy/standalone/start.sh
+  s_37d3d6814e97b2::t_551677bae77316 638
+deploy/terraform/test_adx_contract.py
+  s_37d3d6814e97b2::t_551677bae77316 18-20,35,41,59,61-66,91-190,211-246,256-302,324-325,336-381,590,639
+deploy/tests/observability/dashboard_query_contract.py
+  s_37d3d6814e97b2::t_551677bae77316 92-120
+builder/managed-docker/qualification-sources.json
+  s_37d3d6814e97b2::t_551677bae77316 21,35-39,45-50
+deploy/akernel/charts/core/templates/adx/configmap.yaml
+  s_37d3d6814e97b2::t_551677bae77316 2-7,156-159
+deploy/scripts/configure.sh
+  s_37d3d6814e97b2::t_551677bae77316 37,148-151,280,361-371,485,534,561
+deploy/akernel/charts/core/values.yaml
+  s_37d3d6814e97b2::t_551677bae77316 180-183
+builder/node.Dockerfile
+  s_37d3d6814e97b2::t_551677bae77316 41-43
+builder/scripts/test_oversubscription_config.py
+  s_37d3d6814e97b2::t_551677bae77316 84-96,107,117
+deploy/terraform/huaweicloud/variables.tf
+  s_37d3d6814e97b2::t_551677bae77316 210,216-217,222-223,670-680,774-777,781-794,799,801-804,807-810
+deploy/terraform/aliyun/.terraform.lock.hcl
+  s_37d3d6814e97b2::t_551677bae77316 9-20,28,30-41,49,51-62
+AGENTS.md
+  s_37d3d6814e97b2::t_551677bae77316 1097-1116
+builder/scripts/adx-service.sh
+  s_37d3d6814e97b2::t_551677bae77316 69-70
+  s_37d3d6814e97b2::t_37b655d31b8eb0 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "dfe90775626d1ce1ed1420713fa21a666ae6375b",
+  "prompts": {},
+  "sessions": {
+    "s_37d3d6814e97b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a586-c4a5-7eb1-b281-03c458202041",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_37b655d31b8eb0": 35,
+    "t_551677bae77316": 35
+  }
+}
