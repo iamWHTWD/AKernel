@@ -1,0 +1,29 @@
+deploy/internal/build-routing.json
+  s_37d3d6814e97b2::t_b8f8bd4351173e 30-32
+deploy/internal/upstream.json
+  s_37d3d6814e97b2::t_b8f8bd4351173e 4-5
+deploy/internal/source-lock.json
+  s_37d3d6814e97b2::t_59f7e3a92b9f6d 60,400,465
+.aci.yml
+  s_37d3d6814e97b2::t_59f7e3a92b9f6d 33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "21d85e807c5ee24007cb046ddd5d81612da73580",
+  "prompts": {},
+  "sessions": {
+    "s_37d3d6814e97b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a586-c4a5-7eb1-b281-03c458202041",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_59f7e3a92b9f6d": 34,
+    "t_b8f8bd4351173e": 34
+  }
+}
