@@ -1,0 +1,31 @@
+deploy/tests/observability/grafana_variable_fixture.py
+  s_2aae95326d17a6::t_30992d9d4a9f11 25-33,43-46
+  s_2aae95326d17a6::t_04886032595d47 92-95
+deploy/akernel/charts/core/tests/test_adx_observability.py
+  s_2aae95326d17a6::t_e62db4456e5be7 215-218,286,289-290
+deploy/akernel/charts/monitor/dashboards/adx-process-resources.json
+  s_2aae95326d17a6::t_e62db4456e5be7 1-511
+deploy/tests/observability/dashboard_signal_contract.py
+  s_2aae95326d17a6::t_7ba9f4aa658510 27,155-170,172-182,196-202,204-214,220-224,226-233,243,249,260-261,263
+  s_2aae95326d17a6::t_08e06dda3248f9 171,183-194,216-219,225
+  s_2aae95326d17a6::t_e1e494b6c51946 432,465,467-468,470-476,478-480
+  s_2aae95326d17a6::t_c2e418379f2d31 457-462,464,466,469,477,482,484,488,490
+  s_2aae95326d17a6::t_78cc86df52c9ed 20-22,400-401,403-405,407-408
+  s_2aae95326d17a6::t_fa98923d20dda1 195,203,215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "211fd01dce1bde4c9bc09c604ccf36cb37a80538",
+  "prompts": {},
+  "sessions": {
+    "s_2aae95326d17a6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c02-ca3f-7a93-bd20-d9da1033045d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}

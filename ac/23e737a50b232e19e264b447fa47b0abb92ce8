@@ -1,0 +1,37 @@
+deploy/tests/observability/dashboard_query_contract.py
+  s_d30d7c72c9bd0f::t_6aa2b8c595523c 207-208,236-237,239-242,449-519
+deploy/tests/observability/dashboard_signal_contract.py
+  s_d30d7c72c9bd0f::t_7be63df359247e 116-133,139-163,165-166,169,177-181,198-218
+  s_a3812cd013d54e::t_1ad5e98ca0802f 219
+deploy/README.md
+  s_d30d7c72c9bd0f::t_635d177996982e 583-595
+deploy/akernel/charts/monitor/dashboards/optional/adx-scaling-operations.json
+  s_d30d7c72c9bd0f::t_17e96692549dad 59,63,70,72,149-150,214-215,302,304-313,317,323-326,332-401,409-420,427-465,473-482,485-488,490-493,497-574,580-583,585-588,595-601,613-618
+  s_d30d7c72c9bd0f::t_f0c1b428cf5359 5,8,50-58,60-62,64-69,71,78,80,105-106,113,130-131,139,145-148,151-153,170-171,178,195-196,204,210-213,216-218,235-236,243,264-265,272
+deploy/akernel/charts/core/tests/test_adx_observability.py
+  s_d30d7c72c9bd0f::t_d49f6424d501d3 246-250,257-262
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ac23e737a50b232e19e264b447fa47b0abb92ce8",
+  "prompts": {},
+  "sessions": {
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    },
+    "s_d30d7c72c9bd0f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a185c4-700d-7943-93ba-7afc7f48005b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
