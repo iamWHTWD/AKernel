@@ -1,0 +1,43 @@
+src/control-plane/node-upgrade/akernel_upgrade/dual_pool.py
+  s_a3812cd013d54e::t_02663dca5fe2c2 950-956
+  s_a3812cd013d54e::t_18fe2d2496c205 1002-1004
+  s_a3812cd013d54e::t_70c065506d4ae8 922
+  s_a3812cd013d54e::t_5615f8fe3c951e 566-567
+  s_a3812cd013d54e::t_18f68d2aad2f84 615-618,647-658,660,662-664,1005
+src/control-plane/node-upgrade/tests/test_dual_pool.py
+  s_a3812cd013d54e::t_ebd577eccfd753 152-153
+  s_a3812cd013d54e::t_6b5dc57dd0e47d 137,140-141,144-151,154-157,159-167,169,171-175,177
+  s_a3812cd013d54e::t_bb8660afd40b60 138-139,142-143,158,168,170,176
+  s_a3812cd013d54e::t_19f934e6ad1605 46-61
+  s_a3812cd013d54e::t_52650bddf17dcf 184-185,188
+  s_a3812cd013d54e::t_cb489324e036d2 1036-1050
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0a40411d8fa783f53daf3ce7920689cbf330f43e",
+  "prompts": {},
+  "sessions": {
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_02663dca5fe2c2": 18,
+    "t_18f68d2aad2f84": 18,
+    "t_18fe2d2496c205": 18,
+    "t_19f934e6ad1605": 18,
+    "t_52650bddf17dcf": 18,
+    "t_5615f8fe3c951e": 18,
+    "t_6b5dc57dd0e47d": 18,
+    "t_70c065506d4ae8": 18,
+    "t_bb8660afd40b60": 18,
+    "t_cb489324e036d2": 18,
+    "t_ebd577eccfd753": 18
+  }
+}

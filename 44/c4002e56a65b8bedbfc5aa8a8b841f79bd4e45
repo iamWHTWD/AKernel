@@ -1,0 +1,51 @@
+src/control-plane/scaling-controller/internal/executor/releaser.go
+  s_eafca3eb957953::t_f332b5c35772a8 145,188,200-201,220-254
+  s_eafca3eb957953::t_5f3f1a2d09060f 255
+src/control-plane/scaling-controller/internal/executor/reconciler.go
+  s_eafca3eb957953::t_593d9c6479fe19 397
+src/control-plane/node-upgrade/akernel_upgrade/dual_pool.py
+  s_eafca3eb957953::t_79f4129825de4c 1147-1148,1151-1153
+src/control-plane/node-upgrade/akernel_upgrade/protocol.py
+  s_eafca3eb957953::t_79f4129825de4c 288,299-318,426-429
+src/control-plane/scaling-controller/internal/executor/controller_test.go
+  s_eafca3eb957953::t_27bb722263e494 80,361,368,464,468,474,499
+  s_eafca3eb957953::t_180865133971d9 20,81-82
+  s_eafca3eb957953::t_f6d8d5265d32c0 137
+  s_eafca3eb957953::t_6ed021f9fe2ca7 355-356,369-371
+src/control-plane/scaling-controller/internal/executor/scaleup.go
+  s_eafca3eb957953::t_4ddcf7605f31b9 604,684-685,744
+  s_eafca3eb957953::t_593d9c6479fe19 537,599-601,603,608-613
+  s_eafca3eb957953::t_2fdd044c880160 545,627
+src/control-plane/node-upgrade/tests/test_dual_pool.py
+  s_eafca3eb957953::t_ab7405589636f8 1100,1108-1109,1115-1118,1122-1134,1136,1140-1152,1173-1174,1241-1243,1250-1251,1279-1285
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "44c4002e56a65b8bedbfc5aa8a8b841f79bd4e45",
+  "prompts": {},
+  "sessions": {
+    "s_eafca3eb957953": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c97b-7c73-77c0-a816-e5d95da13a2e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_180865133971d9": 187,
+    "t_27bb722263e494": 187,
+    "t_2dbb9bd28d4b1d": 187,
+    "t_2fdd044c880160": 45,
+    "t_4ddcf7605f31b9": 45,
+    "t_526611d40a907a": 187,
+    "t_593d9c6479fe19": 45,
+    "t_6ed021f9fe2ca7": 187,
+    "t_79f4129825de4c": 13,
+    "t_ab7405589636f8": 13,
+    "t_f332b5c35772a8": 187,
+    "t_f6d8d5265d32c0": 187
+  }
+}

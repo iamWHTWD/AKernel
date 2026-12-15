@@ -1,0 +1,73 @@
+src/control-plane/node-upgrade/akernel_upgrade/protocol.py
+  s_eafca3eb957953::t_90ecc3205a5039 421-432,436-442,446
+src/control-plane/scaling-controller/internal/executor/recovery.go
+  s_eafca3eb957953::t_5bf9dd6b429877 130,154-155,158,163,166,171,175-178,180-183,185,188-203,207-233,256
+src/control-plane/scaling-controller/internal/executor/reconciler.go
+  s_eafca3eb957953::t_da7b447aa95276 314,341,360,602,625-627,654,658,660,667-671,796-803,818
+  s_eafca3eb957953::t_5bf9dd6b429877 646-647,651,655-656,661-665
+src/control-plane/scaling-controller/internal/executor/marker.go
+  s_eafca3eb957953::t_da7b447aa95276 33-34
+src/control-plane/scaling-controller/internal/executor/scaleup.go
+  s_eafca3eb957953::t_fd08cf6f3e2637 546,604,700,721-731
+  s_eafca3eb957953::t_bbb4cf031ec855 544-545,785-788,798,835
+src/control-plane/scaling-controller/internal/decider/pool.go
+  s_eafca3eb957953::t_da7b447aa95276 74-75
+src/control-plane/node-upgrade/akernel_upgrade/placement.py
+  s_eafca3eb957953::t_90ecc3205a5039 285
+src/control-plane/scaling-controller/internal/decider/scaleup.go
+  s_eafca3eb957953::t_da7b447aa95276 116,147
+src/control-plane/scaling-controller/README.md
+  s_eafca3eb957953::t_79f93c8dbb0eda 34-35
+src/control-plane/scaling-controller/internal/executor/metricsource.go
+  s_eafca3eb957953::t_da7b447aa95276 70,73-79
+  s_eafca3eb957953::t_17f6ffdf7eb63e 80
+src/control-plane/scaling-controller/internal/executor/releaser.go
+  s_eafca3eb957953::t_6aba5d04b0e4cb 242-243,249-252,255,259
+  s_eafca3eb957953::t_b20fcb7420f9c5 241
+src/control-plane/node-upgrade/akernel_upgrade/dual_pool.py
+  s_eafca3eb957953::t_90ecc3205a5039 1266-1268,1283-1293,1334,1358-1359,1382-1384
+  s_eafca3eb957953::t_67ecd7eec642b3 173-177,1073-1087,1184-1185,1211,1214-1216,1228
+src/control-plane/scaling-controller/internal/executor/controller_test.go
+  s_eafca3eb957953::t_dc6da1b80056a5 368,371
+  s_eafca3eb957953::t_9d790a8776678f 343
+  s_eafca3eb957953::t_37174c06ed079b 356,359,369-370
+src/control-plane/node-upgrade/tests/test_dual_pool.py
+  s_eafca3eb957953::t_acb037515da7b7 1113-1114,1118,1127-1129,1131-1132,1189,1234-1237,1248,1250-1251,1253-1254,1264-1294,1320-1321,1325-1327,1513,1772
+  s_eafca3eb957953::t_6d635af8396347 1938-2023
+src/control-plane/scaling-controller/internal/executor/dual_pool.go
+  s_eafca3eb957953::t_c035809e3c9161 280,391
+src/control-plane/scaling-controller/internal/executor/upgrade.go
+  s_eafca3eb957953::t_d8f7865d31e0f6 554
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2fa55f6eb9d2ffc0f2e480a7d7adfaecd8ba27c0",
+  "prompts": {},
+  "sessions": {
+    "s_eafca3eb957953": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c97b-7c73-77c0-a816-e5d95da13a2e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_37174c06ed079b": 199,
+    "t_568c110048efcf": 199,
+    "t_5bf9dd6b429877": 13,
+    "t_67ecd7eec642b3": 31,
+    "t_6aba5d04b0e4cb": 45,
+    "t_6d635af8396347": 31,
+    "t_79f93c8dbb0eda": 199,
+    "t_90ecc3205a5039": 31,
+    "t_9d790a8776678f": 199,
+    "t_acb037515da7b7": 31,
+    "t_da7b447aa95276": 45,
+    "t_dc6da1b80056a5": 199,
+    "t_fc331e9b33ee36": 199,
+    "t_fd08cf6f3e2637": 13
+  }
+}

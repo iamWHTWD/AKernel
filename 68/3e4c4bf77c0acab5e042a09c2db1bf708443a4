@@ -1,0 +1,59 @@
+src/control-plane/scaling-controller/internal/executor/prommetrics.go
+  s_12eb77bd9ec1bc::t_c55e559e468770 124,129-133,135
+src/control-plane/scaling-controller/internal/executor/parent_memory_test.go
+  s_12eb77bd9ec1bc::t_b2ce1de596957e 194-196
+  s_12eb77bd9ec1bc::t_0029ef30d244a1 11-12,24-25,28-36,38-41,45,48-60,162,166,170,173-175,182-193,197-232,235-237,239-240,247-273,275-277,286-289,291-292
+  s_12eb77bd9ec1bc::t_686a20a278de81 297-316
+  s_12eb77bd9ec1bc::t_067ccd94abe48b 16,278,281-285,293-294,296,317-346
+  s_12eb77bd9ec1bc::t_7b0840d686279e 71-72
+  s_12eb77bd9ec1bc::t_34e9f48c2d91d3 176-181
+  s_12eb77bd9ec1bc::t_dec391f5efda9d 233-234,241-246
+  s_12eb77bd9ec1bc::t_a1bec0ba86f02f 238,274,279-280,290,295
+src/control-plane/scaling-controller/internal/executor/empty_first.go
+  s_12eb77bd9ec1bc::t_d33d2e16d4c4a7 24-26,61
+src/control-plane/scaling-controller/internal/executor/parent_memory_metrics_test.go
+  s_12eb77bd9ec1bc::t_7b0840d686279e 143-149,152
+src/control-plane/scaling-controller/internal/node/keys.go
+  s_12eb77bd9ec1bc::t_101dda0d8ece70 39
+  s_12eb77bd9ec1bc::t_82425da186d9de 37-38,40
+src/control-plane/scaling-controller/internal/executor/reconciler.go
+  s_12eb77bd9ec1bc::t_f38b784bb37e0d 888-889
+  s_12eb77bd9ec1bc::t_d33d2e16d4c4a7 262,655,893,929-935,937,946-952,960-967,969-981,1471-1474,1527
+  s_12eb77bd9ec1bc::t_a979eb99ad8a43 88,106,136,200,541-557,716-722,726-733,743-750,754-759,761-767,769,771,776-801,830-833,842,850,866-868,881,884-885,887,895-896,901-909,916,936,938-945,953-956,1071,1320-1321,1329,1469-1470,1475,1519,1526
+  s_12eb77bd9ec1bc::t_686a20a278de81 289-292,869-872,880,883,886,890-892
+  s_12eb77bd9ec1bc::t_067ccd94abe48b 873-879,882,968,1591-1594
+  s_12eb77bd9ec1bc::t_55d8a7ece81b96 894,982,1518,1523-1525,1530,1547,1559,1576,1588,1619
+src/control-plane/scaling-controller/internal/executor/fakes_test.go
+  s_12eb77bd9ec1bc::t_067ccd94abe48b 248,279-281
+src/control-plane/scaling-controller/internal/executor/marker.go
+  s_12eb77bd9ec1bc::t_f38b784bb37e0d 48,73-75,217
+  s_12eb77bd9ec1bc::t_d33d2e16d4c4a7 155-166,179-181
+src/control-plane/scaling-controller/internal/executor/releaser.go
+  s_12eb77bd9ec1bc::t_067ccd94abe48b 6,43-44,221-231,391,398,400,411,414-448,453-454
+  s_12eb77bd9ec1bc::t_fb64a6c22752b5 8,13,267,274-377,380,382-383,401,536,654-656,677-680,730
+  s_12eb77bd9ec1bc::t_101dda0d8ece70 5,9,14-15,84,95-100,107-108,114-116,126-131,148,157-166,175,201,203,206,210,213,233,236,270,386,392,402,405,413,449,457,466,471,473,475,480,485,487-489,491-492,494-496,537-539,583,731-733,755-757
+  s_12eb77bd9ec1bc::t_6bdebb207217d3 37-42,49-50,52-55,68,73-74
+  s_12eb77bd9ec1bc::t_f00488cb746cc3 75,149-156,167-170,172,174,177,190-193,197-200,202,204-205,207-209,211-212,214-220,232,234-235,237,268-269,271-273,378-379,381,384-385,387-390,393-397,399,403-404,406-410,412,450-452,455-456,458-465,467-470,472,474,476-479,481-484,486,490,493,497,653
+src/control-plane/scaling-controller/internal/executor/metricsource.go
+  s_12eb77bd9ec1bc::t_c55e559e468770 107
+src/control-plane/scaling-controller/cmd/scaling-controller/main.go
+  s_12eb77bd9ec1bc::t_c55e559e468770 217
+src/control-plane/scaling-controller/README.md
+  s_12eb77bd9ec1bc::t_383fac7e8bebb9 93-94,98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "683e4c4bf77c0acab5e042a09c2db1bf708443a4",
+  "prompts": {},
+  "sessions": {
+    "s_12eb77bd9ec1bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12f19-54fd-7f73-8c69-dc8ce5c94dcc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}

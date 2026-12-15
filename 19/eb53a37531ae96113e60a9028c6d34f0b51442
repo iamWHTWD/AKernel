@@ -1,0 +1,19 @@
+deploy/tests/observability/dashboard_signal_contract.py
+  s_2aae95326d17a6::t_a74e0648a5c633 184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "19eb53a37531ae96113e60a9028c6d34f0b51442",
+  "prompts": {},
+  "sessions": {
+    "s_2aae95326d17a6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c02-ca3f-7a93-bd20-d9da1033045d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+deploy/tests/observability/grafana_variable_fixture.py
+  s_2aae95326d17a6::t_c9fdfc9ed80a6f 141-144,146-149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "953a910d687b1d30ce57ee8a813c3e773e030841",
+  "prompts": {},
+  "sessions": {
+    "s_2aae95326d17a6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c02-ca3f-7a93-bd20-d9da1033045d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}

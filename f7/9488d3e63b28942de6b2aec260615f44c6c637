@@ -1,0 +1,45 @@
+deploy/tests/observability/dashboard_query_contract.py
+  s_89e9a210a407e3::t_a36802137eb329 205,281-285,332-335
+  s_89e9a210a407e3::t_e1186b6376ff95 201-204,208-209,223,225,227-228,248-253
+  s_89e9a210a407e3::t_038711b306e06c 226,255-280
+  s_89e9a210a407e3::t_542814872c7219 254
+deploy/README.md
+  s_89e9a210a407e3::t_f1b87a7024eee3 562-574
+deploy/akernel/charts/core/tests/test_adx_observability.py
+  s_89e9a210a407e3::t_c4388f15df41a5 6,235-253,256-264,266,277-281,283
+deploy/akernel/charts/monitor/templates/grafana/statefulset.yaml
+  s_89e9a210a407e3::t_f1b87a7024eee3 34
+deploy/akernel/charts/monitor/templates/_helpers.tpl
+  s_89e9a210a407e3::t_c4388f15df41a5 76
+  s_89e9a210a407e3::t_f1b87a7024eee3 74-75,77-83,93-96
+  s_89e9a210a407e3::t_ca4d131eafe9cf 84-92
+deploy/akernel/charts/monitor/dashboards/optional/adx-scaling-operations.json
+  s_89e9a210a407e3::t_e2fc7092ef8082 262
+  s_89e9a210a407e3::t_3401de941d3de9 32-39
+  s_89e9a210a407e3::t_c48729e237e1b8 45,47,80,106,113,138,164,171,196,225
+  s_89e9a210a407e3::t_08d87f87969f2e 31
+deploy/tests/observability/grafana_variable_fixture.py
+  s_89e9a210a407e3::t_645b73f5e151f4 23,50-52
+deploy/tests/observability/dashboard_signal_contract.py
+  s_89e9a210a407e3::t_849dbeb4548bbb 112-115,117-118,125-132,134-136,145-147,149-156
+  s_89e9a210a407e3::t_45dd56affb105d 116,133,143-144,148
+  s_89e9a210a407e3::t_645b73f5e151f4 21,111,122-124,215-255,562-563
+deploy/akernel/charts/monitor/templates/grafana/configmap-dashboards.yaml
+  s_89e9a210a407e3::t_f1b87a7024eee3 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f79488d3e63b28942de6b2aec260615f44c6c637",
+  "prompts": {},
+  "sessions": {
+    "s_89e9a210a407e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a206d8-b4d9-7f00-84f5-7f44f4783b3f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}

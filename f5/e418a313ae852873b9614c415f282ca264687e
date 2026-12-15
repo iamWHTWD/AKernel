@@ -1,0 +1,43 @@
+deploy/akernel/charts/monitor/templates/grafana/statefulset.yaml
+  s_2aae95326d17a6::t_74f835a771bc30 34,97-99,127-129
+deploy/akernel/charts/monitor/dashboards/adx-schedule.json
+  s_2aae95326d17a6::t_74f835a771bc30 42
+deploy/akernel/charts/monitor/dashboards/adx-environments.json
+  s_2aae95326d17a6::t_74f835a771bc30 233
+deploy/akernel/charts/monitor/dashboards/sandbox-lifecycle-dashboard.json
+  s_2aae95326d17a6::t_74f835a771bc30 233
+deploy/akernel/charts/monitor/templates/grafana/configmap-process-explore.yaml
+  s_2aae95326d17a6::t_74f835a771bc30 1-9
+deploy/akernel/charts/monitor/dashboards/adx-data-plane.json
+  s_2aae95326d17a6::t_74f835a771bc30 941
+deploy/akernel/charts/monitor/dashboards/adx-environment-logs.json
+  s_2aae95326d17a6::t_74f835a771bc30 42
+deploy/akernel/charts/core/tests/test_adx_observability.py
+  s_2aae95326d17a6::t_277b77c6a68337 215,281,287-296
+  s_2aae95326d17a6::t_34c0c0e3b71934 216-222
+  s_2aae95326d17a6::t_0be26a5f7aadaf 297
+deploy/akernel/charts/monitor/files/grafana/process-explore/index.html
+  s_2aae95326d17a6::t_d5e5f9904cc3ab 1-12
+deploy/tests/observability/dashboard_signal_contract.py
+  s_2aae95326d17a6::t_30b13f0bfaf08a 2,99-104,117,121,137-153,155-187,189-190,193-201,326,359-360,375
+  s_2aae95326d17a6::t_91b79c2d66dd2c 154,188,191-192
+  s_2aae95326d17a6::t_9e9cc42f257e9f 358
+deploy/akernel/charts/monitor/files/grafana/process-explore/process-explore.js
+  s_2aae95326d17a6::t_d5e5f9904cc3ab 1-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f5e418a313ae852873b9614c415f282ca264687e",
+  "prompts": {},
+  "sessions": {
+    "s_2aae95326d17a6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c02-ca3f-7a93-bd20-d9da1033045d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
