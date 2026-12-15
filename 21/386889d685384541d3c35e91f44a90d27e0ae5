@@ -1,0 +1,29 @@
+src/control-plane/scaling-controller/internal/executor/utilization_capacity.go
+  s_0f829f675ef87b::t_a44b4da2fa479f 280-299,314
+src/control-plane/scaling-controller/README.md
+  s_0f829f675ef87b::t_a44b4da2fa479f 253-258
+src/control-plane/scaling-controller/internal/executor/utilization_capacity_test.go
+  s_0f829f675ef87b::t_e5d2c233913ae7 270-273,287-292,311,314
+  s_0f829f675ef87b::t_a05d87f5d728fc 212-269,274-286,293-294
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "21386889d685384541d3c35e91f44a90d27e0ae5",
+  "prompts": {},
+  "sessions": {
+    "s_0f829f675ef87b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a274b1-e37d-74b1-ad11-8cafda833d8f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_a05d87f5d728fc": 40,
+    "t_a44b4da2fa479f": 40,
+    "t_e5d2c233913ae7": 40
+  }
+}

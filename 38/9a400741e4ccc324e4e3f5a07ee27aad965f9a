@@ -14,6 +14,12 @@ src/control-plane/scaling-controller/internal/executor/parent_memory_metrics_tes
   s_880b4270876978::t_354cda76d74969 125-145
   s_880b4270876978::t_a00ae4257d0e1b 10-11,15-17,20-22,25-26,28-29,31-36,38-49,54-56,59,61-62,64,66,69,72-76,78,80-97,100-102,104-106,108-118,149
   s_880b4270876978::t_1c44870842f267 37,50-53,57-58,60,77,79,98-99,107,119,123-124,146-148
+src/control-plane/health-checker/internal/loop/loop_test.go
+  s_95500bf9d661cc::t_3bf6945629c908 22,63-67,100-104
+src/control-plane/health-checker/internal/config/config_test.go
+  s_95500bf9d661cc::t_a14cd18c363948 3
+src/control-plane/health-checker/internal/loop/loop.go
+  s_95500bf9d661cc::t_553c5960b2a770 18-25,30-36,52-59
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -25,6 +31,14 @@ src/control-plane/scaling-controller/internal/executor/parent_memory_metrics_tes
       "agent_id": {
         "tool": "codex",
         "id": "01a12e08-acf1-7402-b1a2-8732163df82d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    },
+    "s_95500bf9d661cc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12e39-4e84-7fa2-99b3-81fcb45394a6",
         "model": "gpt-6.1-sol"
       },
       "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
