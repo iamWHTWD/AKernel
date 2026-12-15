@@ -1,0 +1,19 @@
+src/sandboxd
+  s_4bf580e4637899::t_87c16dc096b39e 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "07f199b6a77615699e0409ed2a7a30981f03c8f2",
+  "prompts": {},
+  "sessions": {
+    "s_4bf580e4637899": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20d5b-1c31-7932-8175-62f628930e79",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
