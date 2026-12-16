@@ -1,0 +1,29 @@
+sdk/python/akernel_sdk/_backends/base.py
+  s_f6c3491c2a5b10::t_eca48e1e5b9aeb 95,123
+sdk/python/akernel_sdk/sandbox.py
+  s_f6c3491c2a5b10::t_eca48e1e5b9aeb 127-143
+sdk/python/README.md
+  s_f6c3491c2a5b10::t_c33dd0c31d6e54 202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "11c5cb277cb88032cff6fee0582514e97c373409",
+  "prompts": {},
+  "sessions": {
+    "s_f6c3491c2a5b10": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1396e-3e7c-72f2-a14a-74e7bcc5cbef",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6a69252efb51f5": 155,
+    "t_c33dd0c31d6e54": 155,
+    "t_e841b97055ce3d": 155,
+    "t_eca48e1e5b9aeb": 155
+  }
+}
