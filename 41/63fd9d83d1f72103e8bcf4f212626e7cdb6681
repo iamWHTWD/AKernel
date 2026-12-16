@@ -1,0 +1,24 @@
+builder/managed-docker/qualification-sources.json
+  s_6aa8c93d65fc0e::t_b89ff49e82e2ce 20,25-26
+src/sandboxd
+  s_6aa8c93d65fc0e::t_272d6c8d3b0352 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4163fd9d83d1f72103e8bcf4f212626e7cdb6681",
+  "prompts": {},
+  "sessions": {
+    "s_6aa8c93d65fc0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cc7-9167-7900-a845-357e8c03770d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b89ff49e82e2ce": 15
+  }
+}
