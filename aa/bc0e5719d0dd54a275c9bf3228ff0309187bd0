@@ -1,0 +1,35 @@
+deploy/internal/build-routing.json
+  s_37d3d6814e97b2::t_6e6369dc8e408b 20-22
+deploy/internal/upstream.json
+  s_37d3d6814e97b2::t_6e6369dc8e408b 4-5
+deploy/internal/sandboxd-source.json
+  s_37d3d6814e97b2::t_3a56d71a061cac 3-5
+.aci.yml
+  s_37d3d6814e97b2::t_9658d5591770e0 19,33
+deploy/internal/node.Dockerfile
+  s_37d3d6814e97b2::t_238a5f37595ace 43-44
+deploy/internal/runtime.Dockerfile
+  s_37d3d6814e97b2::t_0623df55b12454 8-9
+deploy/internal/source-lock.json
+  s_37d3d6814e97b2::t_119eddf7c5dbd4 20,160,205,215,335,400,425,465,475,1046,1048,1050,1052-1053
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "aabc0e5719d0dd54a275c9bf3228ff0309187bd0",
+  "prompts": {},
+  "sessions": {
+    "s_37d3d6814e97b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a586-c4a5-7eb1-b281-03c458202041",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3a56d71a061cac": 40,
+    "t_6e6369dc8e408b": 40
+  }
+}
