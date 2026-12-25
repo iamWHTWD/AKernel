@@ -1,0 +1,53 @@
+AGENTS.md
+  s_f6c3491c2a5b10::t_e2f73813b890cb 563-564
+sdk/python/akernel_sdk/_backends/base.py
+  s_f6c3491c2a5b10::t_eca48e1e5b9aeb 288
+sdk/python/tests/unit/test_client.py
+  s_f6c3491c2a5b10::t_e2f73813b890cb 3,11,60-80
+  s_12eb77bd9ec1bc::t_c79ae50697e9d8 81
+sdk/python/akernel_sdk/sandbox.py
+  s_f6c3491c2a5b10::t_eca48e1e5b9aeb 582,591-592,638,647
+sdk/python/tests/unit/test_fork.py
+  s_f6c3491c2a5b10::t_6a69252efb51f5 302
+  s_f6c3491c2a5b10::t_e841b97055ce3d 100,121,208,300-301,303-307,329
+  s_f6c3491c2a5b10::t_c33dd0c31d6e54 113,119,122
+  s_f6c3491c2a5b10::t_e2f73813b890cb 116-118
+  s_12eb77bd9ec1bc::t_c756b7075cca16 120
+sdk/python/examples/named_sandbox.py
+  s_f6c3491c2a5b10::t_c33dd0c31d6e54 15,24-25,31
+  s_f6c3491c2a5b10::t_e2f73813b890cb 26-30
+sdk/python/akernel_sdk/_backends/adx.py
+  s_f6c3491c2a5b10::t_eca48e1e5b9aeb 1365,1400
+sdk/python/tests/unit/test_sandbox.py
+  s_f6c3491c2a5b10::t_e2f73813b890cb 256-265
+sdk/python/README.md
+  s_f6c3491c2a5b10::t_e2f73813b890cb 932-936
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "09d70d1c77f2803ad2039f33261cc8549e3c6ac3",
+  "prompts": {},
+  "sessions": {
+    "s_12eb77bd9ec1bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12f19-54fd-7f73-8c69-dc8ce5c94dcc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    },
+    "s_f6c3491c2a5b10": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1396e-3e7c-72f2-a14a-74e7bcc5cbef",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8449c85c71837a": 155,
+    "t_e2f73813b890cb": 155
+  }
+}

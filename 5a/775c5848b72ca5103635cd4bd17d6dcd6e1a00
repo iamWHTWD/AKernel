@@ -1,0 +1,28 @@
+builder/distill-fs-versions.env
+  s_37d3d6814e97b2::t_43f48ffb3a98cf 6-10
+builder/qualification-sources.json
+  s_37d3d6814e97b2::t_43f48ffb3a98cf 12,20,25-26,29-30
+src/distill-fs
+  s_37d3d6814e97b2::t_e16b39be459135 1
+src/sandboxd
+  s_37d3d6814e97b2::t_22a6f44493c045 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "5a775c5848b72ca5103635cd4bd17d6dcd6e1a00",
+  "prompts": {},
+  "sessions": {
+    "s_37d3d6814e97b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a586-c4a5-7eb1-b281-03c458202041",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_43f48ffb3a98cf": 72
+  }
+}

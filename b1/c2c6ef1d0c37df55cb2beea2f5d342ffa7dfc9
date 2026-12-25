@@ -1,0 +1,50 @@
+src/control-plane/scaling-controller/internal/executor/first_release_policy_test.go
+  s_d2f0c29c40665c::t_94795fd128ed53 14,77-115
+src/control-plane/scaling-controller/internal/executor/healthy_capacity_test.go
+  s_d2f0c29c40665c::t_94795fd128ed53 230,243,285,295-311
+  s_d2f0c29c40665c::t_1223c8e11efbc5 11,481-526
+src/control-plane/scaling-controller/internal/executor/scale_down_coverage.go
+  s_d2f0c29c40665c::t_45be17b7e9c48a 27
+  s_d2f0c29c40665c::t_ac39b4e84e38e0 22-26,28
+src/control-plane/scaling-controller/internal/executor/reconciler.go
+  s_d2f0c29c40665c::t_45be17b7e9c48a 1054
+  s_d2f0c29c40665c::t_600b5f6fe3fe13 1223-1224,1415,1439,1481-1482,1484-1486,1488-1495,1502-1504
+  s_d2f0c29c40665c::t_21fde1685ee97f 1487
+src/control-plane/scaling-controller/internal/sandboxapi/client.go
+  s_d2f0c29c40665c::t_45be17b7e9c48a 174,177,180-181,185-187
+  s_d2f0c29c40665c::t_c1273780c030c9 188
+src/control-plane/scaling-controller/internal/executor/healthy_capacity.go
+  s_d2f0c29c40665c::t_600b5f6fe3fe13 198,221-222
+src/control-plane/scaling-controller/internal/executor/release_policy.go
+  s_d2f0c29c40665c::t_45be17b7e9c48a 45,64,94-103
+src/control-plane/scaling-controller/internal/executor/release_load.go
+  s_d2f0c29c40665c::t_45be17b7e9c48a 73-83
+src/control-plane/scaling-controller/internal/executor/node_memory_metrics.go
+  s_d2f0c29c40665c::t_45be17b7e9c48a 44,93-111
+  s_d2f0c29c40665c::t_8370cec16cacdf 112-113
+src/control-plane/scaling-controller/internal/executor/utilization_capacity.go
+  s_d2f0c29c40665c::t_600b5f6fe3fe13 25-34,37-39,41-42,136-137,139-146,148-151,153-156,158-159,162-163,165-166,168-172,175,178,194-198,206,210-215,218
+  s_d2f0c29c40665c::t_508b04c9edbf84 35-36,40,152,157,160-161,164
+src/control-plane/scaling-controller/internal/executor/node_memory_metrics_test.go
+  s_d2f0c29c40665c::t_94795fd128ed53 260-305
+src/control-plane/scaling-controller/internal/sandboxapi/client_test.go
+  s_d2f0c29c40665c::t_94795fd128ed53 381,397
+src/control-plane/scaling-controller/README.md
+  s_d2f0c29c40665c::t_24ff455f9546e4 137-140,157-160
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b1c2c6ef1d0c37df55cb2beea2f5d342ffa7dfc9",
+  "prompts": {},
+  "sessions": {
+    "s_d2f0c29c40665c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21712-15b3-7010-93a1-6f65e1cc0846",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}

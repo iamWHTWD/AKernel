@@ -1,0 +1,31 @@
+src/control-plane/scaling-controller/internal/executor/pool_identity_test.go
+  s_eafca3eb957953::t_2f8a344dc62901 25
+deploy/internal/source-lock.json
+  s_eafca3eb957953::t_55fa44a6d8e022 925
+  s_eafca3eb957953::t_bb048259e6cdce 840
+src/control-plane/scaling-controller/internal/executor/ack_receipt_recovery_test.go
+  s_eafca3eb957953::t_a5159e29ca0f03 32,34,60
+  s_eafca3eb957953::t_bb048259e6cdce 35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "43bcaeaaf78b70e929b12a1a3f2f68329e3163f8",
+  "prompts": {},
+  "sessions": {
+    "s_eafca3eb957953": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c97b-7c73-77c0-a816-e5d95da13a2e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2f8a344dc62901": 141,
+    "t_55fa44a6d8e022": 141,
+    "t_a5159e29ca0f03": 141,
+    "t_bb048259e6cdce": 184
+  }
+}

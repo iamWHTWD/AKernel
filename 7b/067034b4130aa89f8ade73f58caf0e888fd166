@@ -1,0 +1,80 @@
+src/control-plane/scaling-controller/internal/decider/pool.go
+  s_a31060ab0f7c9b::t_b48abe74d1c3be 86
+src/control-plane/scaling-controller/internal/executor/releaser.go
+  s_a31060ab0f7c9b::t_3a9e06ffaecd85 560,564-571
+  s_a31060ab0f7c9b::t_260e8416d332b8 40,197,315-326,373
+  s_a31060ab0f7c9b::t_31a2608fdb007a 36-39,195-196,554-555,661
+src/control-plane/scaling-controller/internal/executor/metricsource.go
+  s_a31060ab0f7c9b::t_b52daeff26b501 76-78
+src/control-plane/scaling-controller/internal/executor/controller_test.go
+  s_a31060ab0f7c9b::t_3a9e06ffaecd85 349,362,501-502
+  s_a31060ab0f7c9b::t_b8da7ed0914037 491,495-498,500
+  s_a31060ab0f7c9b::t_1654664a255379 198-200,202,204-205,209-211,214,218,260,265,274,469-470
+  s_a31060ab0f7c9b::t_3ecf6682f1cc80 487,503-504
+  s_a31060ab0f7c9b::t_e7f9581fe2f4e1 67,365
+  s_a31060ab0f7c9b::t_d07fd0d89b26cb 234,309,311
+  s_a31060ab0f7c9b::t_7cb2b19566fd44 223,242,255,329,334-336,342,344,348,352-353,355-356
+  s_a31060ab0f7c9b::t_b48abe74d1c3be 364,493,499
+  s_a31060ab0f7c9b::t_eefe5f057d54da 488,490,494
+  s_a31060ab0f7c9b::t_74aec92e87ef0f 489,492
+src/control-plane/scaling-controller/internal/executor/pool_identity.go
+  s_a31060ab0f7c9b::t_b52daeff26b501 23,45-46,119-121,125-134,144,146,387-389,391-392,394,414,421,425-433,436-445,462-468,472-475
+  s_a31060ab0f7c9b::t_1654664a255379 5,16
+  s_a31060ab0f7c9b::t_260e8416d332b8 122-124,454-460,469-471
+src/control-plane/scaling-controller/internal/ackclient/scaletask_test.go
+  s_a31060ab0f7c9b::t_eefe5f057d54da 20-21
+src/control-plane/scaling-controller/internal/executor/scaleup.go
+  s_a31060ab0f7c9b::t_260e8416d332b8 910
+  s_a31060ab0f7c9b::t_2f6d513a6bf5da 46,57,533-536,567-570,573,826,922
+  s_a31060ab0f7c9b::t_51ab4d1d70e003 918-921
+src/control-plane/scaling-controller/internal/executor/state.go
+  s_a31060ab0f7c9b::t_b48abe74d1c3be 406
+  s_a31060ab0f7c9b::t_2f6d513a6bf5da 114,119,400-404,410
+  s_a31060ab0f7c9b::t_9e6a769288cf6c 62-64,112-113,115,118,120-125
+src/control-plane/scaling-controller/internal/executor/reconciler.go
+  s_a31060ab0f7c9b::t_2f6d513a6bf5da 626,675-676,679-681,743-745,864-881
+  s_a31060ab0f7c9b::t_260e8416d332b8 677-678
+  s_a31060ab0f7c9b::t_3a9e06ffaecd85 682-684
+src/control-plane/scaling-controller/README.md
+  s_a31060ab0f7c9b::t_b48abe74d1c3be 99,137-146
+src/control-plane/scaling-controller/internal/executor/marker.go
+  s_a31060ab0f7c9b::t_2f6d513a6bf5da 64-66,398
+  s_a31060ab0f7c9b::t_283ef34f643625 396-397
+AGENTS.md
+  s_a31060ab0f7c9b::t_844a5a44f1b672 1087-1093
+deploy/internal/source-lock.json
+  s_a31060ab0f7c9b::t_83aec1550b2b52 705,785,820,865,900,905,920,935,945,950,965,990
+src/control-plane/scaling-controller/internal/metrics/metrics.go
+  s_a31060ab0f7c9b::t_b6247b8909ab62 40-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "7b067034b4130aa89f8ade73f58caf0e888fd166",
+  "prompts": {},
+  "sessions": {
+    "s_a31060ab0f7c9b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29917-65a4-74a1-82be-5afa7eeaa5d2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1654664a255379": 17,
+    "t_260e8416d332b8": 17,
+    "t_2f6d513a6bf5da": 17,
+    "t_3a9e06ffaecd85": 17,
+    "t_3ecf6682f1cc80": 17,
+    "t_74aec92e87ef0f": 17,
+    "t_7cb2b19566fd44": 17,
+    "t_b48abe74d1c3be": 17,
+    "t_b52daeff26b501": 17,
+    "t_b8da7ed0914037": 17,
+    "t_d07fd0d89b26cb": 17,
+    "t_e7f9581fe2f4e1": 17,
+    "t_eefe5f057d54da": 17
+  }
+}

@@ -1,0 +1,145 @@
+sdk/python/docs/managed-compose.md
+  s_94c55b181c1ea9::t_f6600e344e1734 18,33-34,87-107,112-113,131-139
+deploy/kind/cluster.yaml
+  s_94c55b181c1ea9::t_f6600e344e1734 1-14
+deploy/akernel/charts/core/templates/node/configmap.yaml
+  s_94c55b181c1ea9::t_f6600e344e1734 91,93-98,100,102-103
+builder/managed-docker/README.md
+  s_94c55b181c1ea9::t_f6600e344e1734 5,16,31,35,37,114-120
+deploy/kind/test_chart.py
+  s_94c55b181c1ea9::t_f6600e344e1734 1-103
+sdk/python/akernel_sdk/_compose.py
+  s_94c55b181c1ea9::t_f6600e344e1734 363
+deploy/kind/adx_build_env.py
+  s_94c55b181c1ea9::t_f6600e344e1734 1-99
+sdk/python/akernel_sdk/_docker_network_guest.py
+  s_94c55b181c1ea9::t_f6600e344e1734 18,26-43,46-47,49-50,135,137
+deploy/internal/runtime.Dockerfile
+  s_94c55b181c1ea9::t_3297a17f05a849 11,27-29,37,39,57,69,72,96,99,106,108
+sdk/python/README.md
+  s_94c55b181c1ea9::t_f6600e344e1734 1857-1858,1973,1981-1983,2147-2157
+builder/image-bridge/pull_test.go
+  s_94c55b181c1ea9::t_f6600e344e1734 1-69
+sdk/python/akernel_sdk/_docker_runtime.py
+  s_94c55b181c1ea9::t_f6600e344e1734 326,360
+builder/scripts/build-runtime-erofs.sh
+  s_94c55b181c1ea9::t_f6600e344e1734 1-12
+AGENTS.md
+  s_94c55b181c1ea9::t_f6600e344e1734 56,98-103,144-146,166,183-188,205,207,273-289,1224,1242
+Makefile
+  s_94c55b181c1ea9::t_f6600e344e1734 64,68-74,139,158-164,167
+builder/node.Dockerfile
+  s_94c55b181c1ea9::t_f6600e344e1734 45-48,54,56,78,81,114,117,154,179,182,206,209,231,234,310,313,347,350,378,381,410
+builder/managed-docker/compose.py
+  s_94c55b181c1ea9::t_f6600e344e1734 425-430,433-437,439-440,458,461,464,613,617,649-650,659,677-679
+README.md
+  s_94c55b181c1ea9::t_f6600e344e1734 80-86
+builder/image-bridge/main.go
+  s_94c55b181c1ea9::t_f6600e344e1734 103,115,146-156,252-256,264,362,364-369
+.aci.yml
+  s_94c55b181c1ea9::t_3297a17f05a849 33
+sdk/python/tests/unit/test_compose_network.py
+  s_94c55b181c1ea9::t_f6600e344e1734 1,11,78-79,246-258
+builder/managed-docker/qualification-sources.json
+  s_94c55b181c1ea9::t_f6600e344e1734 20,25-26
+deploy/kind/test_adx_build_env.py
+  s_94c55b181c1ea9::t_f6600e344e1734 1-88
+deploy/internal/sandboxd-source.json
+  s_94c55b181c1ea9::t_3297a17f05a849 3-5
+deploy/internal/source-lock.json
+  s_94c55b181c1ea9::t_a33d872584f238 455
+  s_94c55b181c1ea9::t_3297a17f05a849 15,40,45,53-57,80,105,123-132,140,145,155,170,175,180,200,210,220,230,253-257,310,420,445,485,495,1066,1068,1070,1072-1073
+.github/workflows/ci.yml
+  s_94c55b181c1ea9::t_f6600e344e1734 160-165,167,213
+sdk/python/tests/unit/test_managed_compose.py
+  s_94c55b181c1ea9::t_f6600e344e1734 130
+builder/dind/Dockerfile
+  s_94c55b181c1ea9::t_f6600e344e1734 25-30
+deploy/README.md
+  s_94c55b181c1ea9::t_f6600e344e1734 497-500,886-888
+  s_94c55b181c1ea9::t_e24ece1ad03dd2 889
+builder/dind/README.md
+  s_94c55b181c1ea9::t_f6600e344e1734 25-99
+builder/managed-docker/image_provider.py
+  s_94c55b181c1ea9::t_f6600e344e1734 1,64,99,101,103,116,126,131
+deploy/akernel/charts/core/values.yaml
+  s_94c55b181c1ea9::t_f6600e344e1734 213-215,637-639
+builder/managed-docker/provider_service.py
+  s_94c55b181c1ea9::t_f6600e344e1734 1,6,11,14,92,95-99,101,107,124
+deploy/akernel/charts/core/templates/adx/public-service.yaml
+  s_94c55b181c1ea9::t_f6600e344e1734 2,34-36,40-42
+deploy/kind/test_smoke.py
+  s_94c55b181c1ea9::t_f6600e344e1734 1-99
+builder/image-bridge/pull.go
+  s_94c55b181c1ea9::t_f6600e344e1734 1-186
+deploy/kind/smoke.py
+  s_94c55b181c1ea9::t_f6600e344e1734 1-98
+sdk/python/examples/compose_checkpoint.py
+  s_94c55b181c1ea9::t_f6600e344e1734 56
+deploy/internal/test_aci.py
+  s_94c55b181c1ea9::t_288cd4cfdd7ce2 391-392,399-402,426-427
+  s_94c55b181c1ea9::t_616f9a7bd2a887 403
+deploy/internal/build-routing.json
+  s_94c55b181c1ea9::t_3297a17f05a849 20-22
+deploy/scripts/build-image.sh
+  s_94c55b181c1ea9::t_888e3c2dae1fa9 74
+  s_94c55b181c1ea9::t_f6600e344e1734 19,79-83,143,248-253,280-287,412,457,511
+builder/managed-docker/test_provider_service.py
+  s_94c55b181c1ea9::t_f6600e344e1734 4,10,57-58,64,67,69,82-83,87,112,115
+builder/runtime.Dockerfile
+  s_94c55b181c1ea9::t_f6600e344e1734 10-13,21,23,41,53,56,80,83,90,92
+deploy/kind/test_manage.py
+  s_94c55b181c1ea9::t_f6600e344e1734 1-640
+builder/managed-docker/test_image_provider.py
+  s_94c55b181c1ea9::t_f6600e344e1734 26,37-38,75,77,79
+deploy/kind/README.md
+  s_94c55b181c1ea9::t_f6600e344e1734 1-194
+sdk/python/pyproject.toml
+  s_94c55b181c1ea9::t_f6600e344e1734 7
+builder/image-bridge/README.md
+  s_94c55b181c1ea9::t_f6600e344e1734 39-73
+deploy/internal/upstream.json
+  s_94c55b181c1ea9::t_3297a17f05a849 4-5
+builder/managed-docker/test_compose.py
+  s_94c55b181c1ea9::t_f6600e344e1734 18-53
+builder/README.md
+  s_94c55b181c1ea9::t_f6600e344e1734 3-28,237
+deploy/kind/values.yaml
+  s_94c55b181c1ea9::t_f6600e344e1734 1-34
+builder/dind/start-docker
+  s_94c55b181c1ea9::t_f6600e344e1734 1-9
+builder/scripts/test-build-image.py
+  s_94c55b181c1ea9::t_f6600e344e1734 4,76-107,212-213,221,433-467,797
+sdk/python/akernel_sdk/_image_bridge_guest.py
+  s_94c55b181c1ea9::t_f6600e344e1734 97-102,168,200-226
+deploy/internal/node.Dockerfile
+  s_94c55b181c1ea9::t_3297a17f05a849 46,62-64,70,72,94,97,130,133,176,201,204,229,232,254,257,333,336,370,373,401,404,433
+deploy/kind/manage.py
+  s_94c55b181c1ea9::t_f6600e344e1734 1-597
+src/sandboxd
+  s_94c55b181c1ea9::t_998d15dd4335f7 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "8065c4d057190b7de9d959492bacca74de0a919a",
+  "prompts": {},
+  "sessions": {
+    "s_94c55b181c1ea9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15842-9ad7-7de0-bf67-7d585b6f46c7",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "jumu <chenyingwei.cyw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_288cd4cfdd7ce2": 5,
+    "t_3297a17f05a849": 5,
+    "t_616f9a7bd2a887": 5,
+    "t_888e3c2dae1fa9": 5,
+    "t_a33d872584f238": 5,
+    "t_f6600e344e1734": 5
+  }
+}

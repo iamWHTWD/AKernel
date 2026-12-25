@@ -1,0 +1,75 @@
+src/control-plane/health-checker/internal/config/metrics_test.go
+  s_12eb77bd9ec1bc::t_87667954aeff80 6-7,10-28
+  s_7a892d162654dd::t_25f336a425d019 29
+src/control-plane/health-checker/internal/config/metrics.go
+  s_12eb77bd9ec1bc::t_f4eff9ef3ed229 7,20,34,43,45-46,52-63,89-97,110-111,113-118,141-142
+  s_12eb77bd9ec1bc::t_1366998c342587 33,35-42,47-51,112
+  s_12eb77bd9ec1bc::t_111625c71ef6f3 64-65,132,140
+  s_12eb77bd9ec1bc::t_ab7840723ad78e 44
+src/control-plane/health-checker/README.md
+  s_12eb77bd9ec1bc::t_111625c71ef6f3 36-50
+src/control-plane/health-checker/internal/checker/resources.go
+  s_12eb77bd9ec1bc::t_eede3454d7f88a 220-224,226-227,411,421-423,434-436,446,453
+  s_12eb77bd9ec1bc::t_d6bf0c64366f41 38,194-199,201-203,205-218,228-229
+  s_12eb77bd9ec1bc::t_1366998c342587 200,204,219,225,437-438
+deploy/akernel/charts/monitor/values-0912-malai-etcd-alerts.yaml
+  s_12eb77bd9ec1bc::t_c858a67487399a 4-9
+deploy/akernel/charts/core/values-0912-malai-etcd-alerts.yaml
+  s_12eb77bd9ec1bc::t_1366998c342587 1,32,42
+  s_12eb77bd9ec1bc::t_4f6832ece75fbf 9-14,23,26,28-31,34-37,40-41
+deploy/akernel/charts/monitor/templates/prometheus/configmap.yaml
+  s_12eb77bd9ec1bc::t_c858a67487399a 39-41,59,65-72,78,88,90,94-95,98,101-102,160,162,164
+  s_12eb77bd9ec1bc::t_9e78f1d968ea0f 79-87,89,91-93,161,163
+src/control-plane/health-checker/internal/checker/resources_test.go
+  s_12eb77bd9ec1bc::t_b9baecfe21c5ce 6,20,23,80-88,90-113,158-163,202-204,268
+  s_12eb77bd9ec1bc::t_491ac60c2cf860 4-5,7-12,16,22,24-25,79,114-157,164-171,176-178,180-182,188-201,205-209,211-216,219-224,226-239,241,245-249,251-252,254,256,262,264,266-267
+  s_12eb77bd9ec1bc::t_e5eb9533eac746 210
+  s_12eb77bd9ec1bc::t_a12fba2ff18c9d 89
+  s_12eb77bd9ec1bc::t_882e861a89a6c4 172-175,179,183-187,217-218,225,240,242-244,250,253,255,257-261,263,265
+src/control-plane/health-checker/internal/config/monitoring_test.go
+  s_12eb77bd9ec1bc::t_a12fba2ff18c9d 31,34
+  s_12eb77bd9ec1bc::t_215f8faa583653 5,13-30,32-33,35-65
+  s_12eb77bd9ec1bc::t_21296017bcb28c 66
+src/control-plane/health-checker/internal/checker/window.go
+  s_12eb77bd9ec1bc::t_eede3454d7f88a 23-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2dc074105d16f11016789558a9260b0775ef268d",
+  "prompts": {},
+  "sessions": {
+    "s_12eb77bd9ec1bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12f19-54fd-7f73-8c69-dc8ce5c94dcc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    },
+    "s_7a892d162654dd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25aaa-2612-7e10-a128-b66da51259bf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_111625c71ef6f3": 739,
+    "t_1366998c342587": 738,
+    "t_215f8faa583653": 740,
+    "t_491ac60c2cf860": 738,
+    "t_4f6832ece75fbf": 738,
+    "t_87667954aeff80": 738,
+    "t_882e861a89a6c4": 738,
+    "t_9e78f1d968ea0f": 740,
+    "t_a12fba2ff18c9d": 740,
+    "t_b9baecfe21c5ce": 740,
+    "t_d6bf0c64366f41": 738,
+    "t_e5eb9533eac746": 738,
+    "t_eede3454d7f88a": 740,
+    "t_f4eff9ef3ed229": 738
+  }
+}

@@ -1,0 +1,30 @@
+deploy/akernel/charts/monitor/values-adx-resource-alerts.yaml
+  s_12eb77bd9ec1bc::t_c0c66a0dc0eb12 1-6
+deploy/README.md
+  s_12eb77bd9ec1bc::t_6827fdeacda017 904-913
+deploy/akernel/charts/monitor/templates/prometheus/configmap.yaml
+  s_12eb77bd9ec1bc::t_c0c66a0dc0eb12 85-86,110-117,123-140,143,146-147,200-205,211-215
+deploy/akernel/charts/core/tests/test_adx_observability.py
+  s_12eb77bd9ec1bc::t_88dae1dce842ce 160-207
+deploy/akernel/charts/monitor/values.yaml
+  s_12eb77bd9ec1bc::t_31da8c1c333187 217-218
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "30775dc1ca0a23065283c8677ef4a5110ac862d8",
+  "prompts": {},
+  "sessions": {
+    "s_12eb77bd9ec1bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12f19-54fd-7f73-8c69-dc8ce5c94dcc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6827fdeacda017": 756
+  }
+}

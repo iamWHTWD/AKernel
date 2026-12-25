@@ -1,0 +1,24 @@
+src/control-plane/scaling-controller/internal/executor/parent_memory_metrics.go
+  s_d30d7c72c9bd0f::t_746577ca71ea9c 16-17,67-68,70-72,83-101
+  s_d30d7c72c9bd0f::t_06585a753ca70d 102-103
+deploy/internal/source-lock.json
+  s_d30d7c72c9bd0f::t_e87cbc3a75b218 775,795
+src/control-plane/scaling-controller/internal/executor/releaser.go
+  s_d30d7c72c9bd0f::t_746577ca71ea9c 44-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ca1c18d38b64f9257557e614c963dfa92be78011",
+  "prompts": {},
+  "sessions": {
+    "s_d30d7c72c9bd0f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a185c4-700d-7943-93ba-7afc7f48005b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}

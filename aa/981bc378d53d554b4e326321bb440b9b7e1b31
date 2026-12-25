@@ -1,0 +1,30 @@
+AGENTS.md
+  s_7901da36b2975d::t_9c321a2d294dad 1045-1046
+src/control-plane/scaling-controller/internal/sandboxapi/client.go
+  s_7901da36b2975d::t_9f938e366f84c3 260
+src/control-plane/scaling-controller/README.md
+  s_7901da36b2975d::t_9f938e366f84c3 19
+  s_7901da36b2975d::t_9c321a2d294dad 245
+deploy/internal/source-lock.json
+  s_7901da36b2975d::t_951b0915ceed3d 705,1050
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "aa981bc378d53d554b4e326321bb440b9b7e1b31",
+  "prompts": {},
+  "sessions": {
+    "s_7901da36b2975d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29d0d-c81b-73f2-9903-670576a67582",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_9c321a2d294dad": 10,
+    "t_9f938e366f84c3": 10
+  }
+}

@@ -1,0 +1,30 @@
+AGENTS.md
+  s_37d3d6814e97b2::t_e5d7a41e0abe3d 198-199,201
+deploy/akernel/charts/core/values.yaml
+  s_37d3d6814e97b2::t_e5d7a41e0abe3d 108-109
+deploy/akernel/charts/core/tests/test_shared_checkpoint_storage.py
+  s_37d3d6814e97b2::t_e5d7a41e0abe3d 332-333,343,345
+deploy/README.md
+  s_37d3d6814e97b2::t_e5d7a41e0abe3d 793-798,811
+deploy/akernel/charts/core/tests/test_adx_chart.py
+  s_37d3d6814e97b2::t_e5d7a41e0abe3d 375,377-378,381-382,406,412,443-455,459-460
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "be300b47d33fa97c619bf68687f2472c2a218a89",
+  "prompts": {},
+  "sessions": {
+    "s_37d3d6814e97b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a586-c4a5-7eb1-b281-03c458202041",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_e5d7a41e0abe3d": 59
+  }
+}

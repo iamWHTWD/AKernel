@@ -1,0 +1,49 @@
+.aci.yml
+  s_94c55b181c1ea9::t_fc97486759bf0c 33
+.github/workflows/ci.yml
+  s_94c55b181c1ea9::t_97325be9529448 31-32
+builder/dind/README.md
+  s_94c55b181c1ea9::t_0a162b94a78b74 130-132
+builder/dind/buildx/Dockerfile
+  s_94c55b181c1ea9::t_37d2938028f0cf 1-2
+builder/dind/buildx/README.md
+  s_94c55b181c1ea9::t_f7906cdbf6827a 1-183
+builder/dind/buildx/dind_buildx.py
+  s_94c55b181c1ea9::t_611a30a4245b82 1-519
+builder/dind/buildx/test_dind_buildx.py
+  s_94c55b181c1ea9::t_0b901a70039ac6 1-1022
+builder/distill-fs-versions.env
+  s_94c55b181c1ea9::t_305e7af36c5132 6-10
+builder/managed-docker/qualification-sources.json
+  s_94c55b181c1ea9::t_523119ffca4e4b 12,20,29-30
+deploy/README.md
+  s_94c55b181c1ea9::t_98fd45d90d4f91 1350
+deploy/internal/build-routing.json
+  s_94c55b181c1ea9::t_cfe247c7e90927 30-32
+deploy/internal/sandboxd-source.json
+  s_94c55b181c1ea9::t_6e488b4b41ec41 3-5
+deploy/internal/source-lock.json
+  s_94c55b181c1ea9::t_6d12ab8ed5d547 45-65,95,205,450,475,515,1096,1102-1103
+deploy/internal/upstream.json
+  s_94c55b181c1ea9::t_66ff904f6b8c47 4
+src/distill-fs
+  s_94c55b181c1ea9::t_a7c16accff5cf2 1
+src/sandboxd
+  s_94c55b181c1ea9::t_c6c67ff673add4 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "3042dc5d4ed48d0b6234279e8d9ee843ea2102a8",
+  "prompts": {},
+  "sessions": {
+    "s_94c55b181c1ea9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15842-9ad7-7de0-bf67-7d585b6f46c7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "jumu <chenyingwei.cyw@antgroup.com>"
+    }
+  }
+}

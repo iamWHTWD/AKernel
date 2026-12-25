@@ -1,0 +1,107 @@
+src/control-plane/scaling-controller/internal/executor/controller_test.go
+  s_08b92c9d155549::t_ff601260243e79 37,41,236-237,327,340,342,348,391,446,466-467,470
+  s_08b92c9d155549::t_81fe462ebeaa23 4,8,13,21,58,65-70,72,81-83,92-95,97,99,114-118,131,133-134,138,143-145,147,154,169,176,178-180,182-187,189-191,193,195-224,226-231,238,244,249,256,264-281,284-319,324,328-333,337,339,341,344,346,349-354,356-357,363-364,370,375-381,384,387-390,392-445,447-465,468-469,471-501
+  s_08b92c9d155549::t_6364b8b6d16197 386
+src/control-plane/scaling-controller/internal/sandboxapi/client.go
+  s_08b92c9d155549::t_0ee5a0ec3c34e9 536-537
+  s_08b92c9d155549::t_cb74b900fa38f4 11,449-455,468-473,487-492,502-535
+.aci.yml
+  s_08b92c9d155549::t_ff601260243e79 33
+deploy/internal/source-lock.json
+  s_08b92c9d155549::t_f406420043399c 705,865,935,940
+  s_08b92c9d155549::t_81fe462ebeaa23 400,425,785,820,830,870-875,880,885,890,900,905,910,915,923-927,930,945,950,955,970,975,1035,1040,1046,1048,1050,1052-1053
+src/control-plane/scaling-controller/README.md
+  s_08b92c9d155549::t_81fe462ebeaa23 26,28,30-34,68,76,237,245-246,248-250,252
+  s_08b92c9d155549::t_0ee5a0ec3c34e9 29
+src/control-plane/scaling-controller/internal/executor/releaser.go
+  s_08b92c9d155549::t_0ee5a0ec3c34e9 260-261,265,274,276-277,280-282,288-290
+  s_08b92c9d155549::t_9f37e62a681a8a 6,109,145,177,188,200-201,220-259,291-366
+src/control-plane/scaling-controller/internal/executor/reconciler.go
+  s_08b92c9d155549::t_81fe462ebeaa23 43,76-82,223,289-291,298-303,306,315,325,329-332,340,342,361,363,400,433-434,456,458-473,475-476,489,501-502,515,518,544-549,554-559,561,603-604,626-628,657-658,662,665-667,669,671-676,678-682,731-732,739,746-748,768,774,776-778,792,812-819,824,830-834,842
+  s_08b92c9d155549::t_0ee5a0ec3c34e9 550-552
+src/control-plane/scaling-controller/internal/executor/recovery.go
+  s_08b92c9d155549::t_81fe462ebeaa23 168,202-203,206,217,220,225,229-232,234-237,239,242-257,261-305,328
+src/control-plane/scaling-controller/internal/decider/scaleup.go
+  s_08b92c9d155549::t_0ee5a0ec3c34e9 233-234
+  s_08b92c9d155549::t_c157d2bce843e7 6,45-47,108-110,114-116,147-149,217-232
+deploy/akernel/charts/core/tests/test_dual_pool_placement.py
+  s_08b92c9d155549::t_525ded0c0022f9 63,66,92
+deploy/internal/build-routing.json
+  s_08b92c9d155549::t_d76a09dc85dbdd 20-22
+deploy/internal/sandboxd-source.json
+  s_08b92c9d155549::t_d90127337b59b6 3-5
+src/control-plane/node-upgrade/OPERATIONS.md
+  s_08b92c9d155549::t_f0634bee3e053c 60-64,68-69
+src/control-plane/node-upgrade/akernel_upgrade/clients.py
+  s_08b92c9d155549::t_b2f1acf6a652a9 18-19,66,68,101-116,121,131,135-136,146-153
+src/control-plane/node-upgrade/akernel_upgrade/dual_pool.py
+  s_08b92c9d155549::t_a5cb6a5c7913b6 6,10-15,31,43,178-183,372-484,486,495,500-503,536-542,580,594-597,600-601,605,608-609,614-616,620-624,802-809,952-959,1013-1067,1073-1077,1141-1196,1246-1247,1266-1268,1278,1293-1308,1320-1325,1334-1335,1337-1338,1341,1361-1362,1365-1367,1375-1393,1396-1397,1399,1401,1403-1413,1415-1416,1420,1422,1424-1425,1428-1448,1450,1452,1459-1481,1485-1494,1499-1501
+src/control-plane/node-upgrade/akernel_upgrade/errors.py
+  s_08b92c9d155549::t_e87ddc59a09fe0 12-15
+src/control-plane/node-upgrade/akernel_upgrade/placement.py
+  s_08b92c9d155549::t_ab534477a2c32a 7,15,24-27,73-92,94-98,285,290-291,293-307
+src/control-plane/node-upgrade/akernel_upgrade/protocol.py
+  s_08b92c9d155549::t_2014745512f650 224-226,288,299-318,370-395,401,421-432,436-445
+src/control-plane/node-upgrade/tests/test_dual_pool.py
+  s_08b92c9d155549::t_43ce23a0564caf 9-11,134,143-230,495-496,773-928,1258,1260-1261,1264-1273,1275-1278,1280-1304,1308-1320,1327-1332,1334-1344,1350-1359,1363-1379,1386-1387,1389-1390,1393,1395,1397-1412,1416-1475,1478-1483,1486-1487,1492-1494,1496-1501,1503-1513,1600,1695,1785-1957,1983-2067,2080-2188,2205-2365
+src/control-plane/scaling-controller/internal/ackclient/scaletask_test.go
+  s_08b92c9d155549::t_93bab0a96faf40 5-6,21-22,25,27
+src/control-plane/scaling-controller/internal/decider/pool.go
+  s_08b92c9d155549::t_556013e2faf76b 52-53,63-83
+src/control-plane/scaling-controller/internal/executor/delivery.go
+  s_08b92c9d155549::t_ba3ea2ca5aa2bb 132,145,151,155,162,173,181,183
+src/control-plane/scaling-controller/internal/executor/disk_admission_history.go
+  s_08b92c9d155549::t_55c4c969865f5c 1-143
+src/control-plane/scaling-controller/internal/executor/disk_pressure.go
+  s_08b92c9d155549::t_8f2edfa1738ee5 7,20-24,32-37,39,42-55,57,64-65,76-80,82-129,135-170,185-190,192-202,205-209,212-213,215,217-218,220-221,223-229,231-244,246-249,251-303,305-317,319
+src/control-plane/scaling-controller/internal/executor/disk_pressure_metrics.go
+  s_08b92c9d155549::t_0e17b666e2f3af 7,13-14,21,26-28,31,41-45,53-62,64-71,76,137-146,148-149,165-167
+src/control-plane/scaling-controller/internal/executor/dual_pool.go
+  s_08b92c9d155549::t_bdf8d31f5cef58 280,391
+src/control-plane/scaling-controller/internal/executor/marker.go
+  s_08b92c9d155549::t_910467d4d223f6 29-31,33-34,43,68-70,371
+src/control-plane/scaling-controller/internal/executor/metricsource.go
+  s_08b92c9d155549::t_9dd80066c68f03 52-79
+src/control-plane/scaling-controller/internal/executor/operation_audit.go
+  s_08b92c9d155549::t_8644ae607e8a98 22-23,55-57
+src/control-plane/scaling-controller/internal/executor/parent_memory_metrics.go
+  s_08b92c9d155549::t_52c503e7d69bfb 356
+src/control-plane/scaling-controller/internal/executor/pressure_reservations.go
+  s_08b92c9d155549::t_807c3d8091aeea 1-67
+src/control-plane/scaling-controller/internal/executor/prommetrics.go
+  s_08b92c9d155549::t_6907a35091b1b1 202-203,245-252,255-257
+src/control-plane/scaling-controller/internal/executor/scaleup.go
+  s_08b92c9d155549::t_7667c4ca7a8325 266-268,277,334,343,398,418,436,523,537,544-550,602-605,608,612,624-625,627,643-650,688-865,869,875,881,907-920,923-924
+src/control-plane/scaling-controller/internal/executor/scoped_delivery.go
+  s_08b92c9d155549::t_a9ac3eee619401 134-179
+src/control-plane/scaling-controller/internal/executor/unavailable.go
+  s_08b92c9d155549::t_61b3b670e185a8 13,16-17,19,24-25,32-34,36-37,39-41,44,53-69,80-81,86-224
+src/control-plane/scaling-controller/internal/executor/upgrade.go
+  s_08b92c9d155549::t_9aa7b2aa010d31 46,66-70,211,394-398,444-447,452-460,465,467,469,552-557
+src/control-plane/scaling-controller/internal/sandboxapi/types.go
+  s_08b92c9d155549::t_23b89e64defdcf 46-49,51-61,63-68
+src/sandboxd
+  s_08b92c9d155549::t_0bea7d088b8f1f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "ebf535b51c771881889092a5657cd0e61b5607a5",
+  "prompts": {},
+  "sessions": {
+    "s_08b92c9d155549": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29723-9bdb-7450-aff4-136176fc870d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0ee5a0ec3c34e9": 3,
+    "t_81fe462ebeaa23": 3,
+    "t_f406420043399c": 3,
+    "t_ff601260243e79": 3
+  }
+}

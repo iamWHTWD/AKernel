@@ -1,0 +1,148 @@
+sdk/python/tests/integration/test_docker_images.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 214-223
+.aci.yml
+  s_37d3d6814e97b2::t_f87f7316a06c09 19,33
+builder/dind/start-docker
+  s_37d3d6814e97b2::t_335f0f396a1aa7 7-13,59-68,70,72
+.github/workflows/ci.yml
+  s_37d3d6814e97b2::t_335f0f396a1aa7 31-32,215,308-313
+sdk/python/akernel_sdk/_backends/adx.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 29,54,318,2268-2290,2358,2405-2406,2588-2638
+deploy/internal/sandboxd-source.json
+  s_37d3d6814e97b2::t_3410714c4074d9 3-5
+deploy/README.md
+  s_37d3d6814e97b2::t_335f0f396a1aa7 815-817,1350
+deploy/akernel/charts/core/templates/node/daemonset.yaml
+  s_37d3d6814e97b2::t_335f0f396a1aa7 413-416,500-504
+  s_37d3d6814e97b2::t_2ffbe8870717c0 505
+deploy/internal/node.Dockerfile
+  s_37d3d6814e97b2::t_f87f7316a06c09 42-44,198-215,540
+builder/managed-docker/qualification-sources.json
+  s_37d3d6814e97b2::t_335f0f396a1aa7 8,12,16,20-21,29-30,35-39,45-52
+deploy/kind/test_manage.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 419-426
+deploy/internal/image_policy.py
+  s_37d3d6814e97b2::t_f87f7316a06c09 69-70,91-93,101
+deploy/internal/source-lock.json
+  s_37d3d6814e97b2::t_f87f7316a06c09 15,45-65,75,85,95,110,205,250,260,340,390,450,455,475,485,515,525,1096,1102-1103
+sdk/python/tests/unit/test_snapshots.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 411-519
+deploy/akernel/charts/core/scripts/prepare-application-logs.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 4-5,12,34,42-51,53,60-62
+sdk/python/pyproject.toml
+  s_37d3d6814e97b2::t_335f0f396a1aa7 7,31
+deploy/akernel/charts/core/templates/_helpers.tpl
+  s_37d3d6814e97b2::t_335f0f396a1aa7 8-15
+deploy/akernel/charts/core/templates/node/configmap.yaml
+  s_37d3d6814e97b2::t_335f0f396a1aa7 106-138,148
+deploy/akernel/charts/core/tests/test_application_logs.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 65-72
+deploy/akernel/charts/core/tests/test_dual_sdk_logs.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 7,21-22,30-152,163-165,174-183
+  s_37d3d6814e97b2::t_f636e2f0231e1f 184
+builder/README.md
+  s_37d3d6814e97b2::t_335f0f396a1aa7 128-133,138-139,141,272-279
+builder/dind/buildx/dind_buildx.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 1-519
+builder/dind/README.md
+  s_37d3d6814e97b2::t_335f0f396a1aa7 54,58,64,67,77,95-96,99-102,110,114,116,130-132
+builder/distill-fs-versions.env
+  s_37d3d6814e97b2::t_335f0f396a1aa7 6-10
+sdk/python/akernel_sdk/_docker_runtime.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 54-57,177,255-279,296-301
+  s_37d3d6814e97b2::t_7578e0fcb4e11e 302
+deploy/docs/node-local-directories.md
+  s_37d3d6814e97b2::t_335f0f396a1aa7 5-8
+deploy/akernel/charts/core/templates/adx/configmap.yaml
+  s_37d3d6814e97b2::t_335f0f396a1aa7 11,247-256
+deploy/kind/manage.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 32,35,37
+builder/scripts/test_runtime_contract.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 113
+deploy/kind/README.md
+  s_37d3d6814e97b2::t_335f0f396a1aa7 110
+sdk/python/tests/integration/test_dind_storage.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 1-80
+builder/dind/buildx/Dockerfile
+  s_37d3d6814e97b2::t_335f0f396a1aa7 1-2
+deploy/docs/runtime-rootfs-pinning.md
+  s_37d3d6814e97b2::t_335f0f396a1aa7 10-16
+deploy/standalone/README.md
+  s_37d3d6814e97b2::t_335f0f396a1aa7 7-9
+deploy/internal/upstream.json
+  s_37d3d6814e97b2::t_3410714c4074d9 4
+deploy/docs/hostpath-roots.md
+  s_37d3d6814e97b2::t_335f0f396a1aa7 1-214
+sdk/python/README.md
+  s_37d3d6814e97b2::t_335f0f396a1aa7 284-286,915-920,1367-1394,1617,1848-1868
+builder/node.Dockerfile
+  s_37d3d6814e97b2::t_335f0f396a1aa7 41-43,176-193,517
+sdk/python/akernel_sdk/types.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 609-610
+deploy/internal/runtime.Dockerfile
+  s_37d3d6814e97b2::t_f87f7316a06c09 7-9
+deploy/akernel/tests/test_hostpath_roots_live.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 1-117
+builder/dind/daemon.json
+  s_37d3d6814e97b2::t_335f0f396a1aa7 10-15
+sdk/python/akernel_sdk/_compose.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 311-315
+sdk/python/tests/unit/test_adx_backend.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 991,1011-1061
+  s_37d3d6814e97b2::t_50d415d059e2d4 1062
+sdk/python/tests/unit/test_docker_runtime.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 163-214,217,227
+builder/scripts/test-build-image.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 148-157
+builder/dind/buildx/test_dind_buildx.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 1-1022
+deploy/docs/dual-sdk-and-application-logs.md
+  s_37d3d6814e97b2::t_335f0f396a1aa7 27-33
+sdk/python/tests/unit/test_compose.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 236-238
+deploy/internal/test_aci.py
+  s_37d3d6814e97b2::t_f87f7316a06c09 512-526
+builder/dind/buildx/README.md
+  s_37d3d6814e97b2::t_335f0f396a1aa7 1-183
+sdk/python/akernel_sdk/sandbox.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 338-340,715-717,793-795
+deploy/akernel/charts/core/values.yaml
+  s_37d3d6814e97b2::t_335f0f396a1aa7 104-106,109,303-305
+AGENTS.md
+  s_37d3d6814e97b2::t_335f0f396a1aa7 202,582-587,1250-1251,1253-1255
+builder/runtime.Dockerfile
+  s_37d3d6814e97b2::t_335f0f396a1aa7 6-8
+deploy/internal/build-routing.json
+  s_37d3d6814e97b2::t_3410714c4074d9 30-32
+sdk/python/akernel_sdk/_backends/base.py
+  s_37d3d6814e97b2::t_335f0f396a1aa7 352-354
+builder/image-bridge/README.md
+  s_37d3d6814e97b2::t_335f0f396a1aa7 66,75
+src/agent-dx
+  s_37d3d6814e97b2::t_a12a646df84310 1
+src/distill-fs
+  s_37d3d6814e97b2::t_f0fe6a67ec3c16 1
+src/sandboxd
+  s_37d3d6814e97b2::t_731898483aef7d 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "3764eabda224471d0b87374ab75cbad6ceaca13c",
+  "prompts": {},
+  "sessions": {
+    "s_37d3d6814e97b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a586-c4a5-7eb1-b281-03c458202041",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_335f0f396a1aa7": 60,
+    "t_3410714c4074d9": 60,
+    "t_f87f7316a06c09": 60
+  }
+}

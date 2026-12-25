@@ -1,0 +1,37 @@
+src/control-plane/scaling-controller/README.md
+  s_eafca3eb957953::t_e69fbe6eb82950 242
+  s_eafca3eb957953::t_fda113c26289ac 241,245
+src/control-plane/scaling-controller/internal/executor/upgrade.go
+  s_eafca3eb957953::t_3875bd74a7761f 446-454,459,461,463
+src/control-plane/scaling-controller/internal/executor/controller_test.go
+  s_eafca3eb957953::t_6ec893b0c7ff22 218-219
+  s_eafca3eb957953::t_867aa159166413 394-399,401-428
+  s_eafca3eb957953::t_3de0406f48de9b 379,382,452-454,457,492-501
+  s_eafca3eb957953::t_cdb2381bf9c981 385
+  s_eafca3eb957953::t_b5e58dc5b776ed 39-40,257-258,277-278,294,297-298,300,303,307,311,314,321,324,331,353
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4f33c441b745ba67e3d72dcc27ae6ed6667b491a",
+  "prompts": {},
+  "sessions": {
+    "s_eafca3eb957953": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c97b-7c73-77c0-a816-e5d95da13a2e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3de0406f48de9b": 45,
+    "t_6ec893b0c7ff22": 185,
+    "t_867aa159166413": 185,
+    "t_b5e58dc5b776ed": 185,
+    "t_cdb2381bf9c981": 185,
+    "t_e69fbe6eb82950": 185,
+    "t_f6de50b7cf4087": 45
+  }
+}

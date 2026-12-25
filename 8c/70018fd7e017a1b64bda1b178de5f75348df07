@@ -1,0 +1,55 @@
+src/control-plane/scaling-controller/README.md
+  s_12eb77bd9ec1bc::t_4cf9453fdb0751 111-119
+src/control-plane/scaling-controller/internal/config/parent_memory.go
+  s_12eb77bd9ec1bc::t_821551f2fc257c 21,25
+src/control-plane/scaling-controller/internal/config/parent_memory_test.go
+  s_12eb77bd9ec1bc::t_5bfcb0e140c3f9 86-122
+src/control-plane/scaling-controller/internal/config/types.go
+  s_12eb77bd9ec1bc::t_904807c4393a91 268-270
+src/control-plane/scaling-controller/internal/executor/fakes_test.go
+  s_12eb77bd9ec1bc::t_bd03c2b765e487 99-106,139-142
+src/control-plane/scaling-controller/internal/executor/marker.go
+  s_12eb77bd9ec1bc::t_0f4d4e157ac8d3 7,11,15,34-35,42-51,55-57,75-79,95-213,218,228,278-286,295-297,378
+src/control-plane/scaling-controller/internal/executor/marker_test.go
+  s_12eb77bd9ec1bc::t_e102269cddbe33 101,149,181
+src/control-plane/scaling-controller/internal/executor/parent_memory_test.go
+  s_12eb77bd9ec1bc::t_55d9d9d98b7acc 305
+src/control-plane/scaling-controller/internal/executor/reconciler.go
+  s_12eb77bd9ec1bc::t_9f4703928c98c7 26,39-40,58-65,68,72,77-81,83,88-95,130,161,307-315,956,963-969,984-996,1003-1013,1019-1030,1152-1162,1224-1226,1244-1249,1251-1259,1261,1288-1290,1293-1295,1318,1475-1478,1519,1522-1527,1558-1568,1576-1581,1692-1715,1718-1725,1729-1735,1794,1802,1832-1837,1840-1842,1844-1846,1899,1911-1931
+src/control-plane/scaling-controller/internal/executor/reconciler_test.go
+  s_12eb77bd9ec1bc::t_34723a034b6f1c 7,135-220,666-724
+src/control-plane/scaling-controller/internal/executor/release_load.go
+  s_12eb77bd9ec1bc::t_99ac77dbb642e9 6,78-81,86,95,98,102,104-105,108-113,116
+src/control-plane/scaling-controller/internal/executor/release_load_test.go
+  s_12eb77bd9ec1bc::t_839d57d3bb18de 50
+src/control-plane/scaling-controller/internal/executor/releaser.go
+  s_12eb77bd9ec1bc::t_ca084d5e3acb8f 22,82-95,121-128,130-133,225-235,243-244,247-260,276,386-387,504-513,525
+src/control-plane/scaling-controller/internal/executor/scale_down_coverage.go
+  s_12eb77bd9ec1bc::t_835b6507b71d6a 21-25,51-53,61-64,93
+src/control-plane/scaling-controller/internal/executor/warmup_mark_test.go
+  s_12eb77bd9ec1bc::t_f0f60ad704ffdd 1-355
+src/control-plane/scaling-controller/internal/node/keys.go
+  s_12eb77bd9ec1bc::t_b36dbd26d6e5f6 42,57,70
+src/control-plane/scaling-controller/internal/node/pods.go
+  s_12eb77bd9ec1bc::t_3d5d65aecaf519 135
+src/control-plane/scaling-controller/internal/sandboxapi/client.go
+  s_12eb77bd9ec1bc::t_11ac872ebb8271 7,33-35,108-112,128-131,136-160,163-166,186-189,196-200,204-211,312-314,351-364,367-369
+src/control-plane/scaling-controller/internal/sandboxapi/client_test.go
+  s_12eb77bd9ec1bc::t_065ab540d9b771 6-7,17-39,97-109,178-213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8c70018fd7e017a1b64bda1b178de5f75348df07",
+  "prompts": {},
+  "sessions": {
+    "s_12eb77bd9ec1bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12f19-54fd-7f73-8c69-dc8ce5c94dcc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}

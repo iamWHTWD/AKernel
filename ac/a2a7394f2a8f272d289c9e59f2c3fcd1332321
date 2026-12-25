@@ -1,0 +1,104 @@
+src/control-plane/scaling-controller/internal/ackclient/types.go
+  s_a31060ab0f7c9b::t_fcfd6c4e0624eb 59,61-65
+  s_a31060ab0f7c9b::t_5faf3c24aa5f89 60
+  s_a31060ab0f7c9b::t_8cd53c7da875f9 56-58
+src/control-plane/scaling-controller/internal/executor/pool_identity.go
+  s_a31060ab0f7c9b::t_fcfd6c4e0624eb 414
+src/control-plane/scaling-controller/internal/executor/reconciler.go
+  s_a31060ab0f7c9b::t_a1141f3616367c 50,107,308,311,329,454,461-464,466,469
+  s_a31060ab0f7c9b::t_2ea4d38e2a7ce2 309-310,312,455-460
+src/control-plane/scaling-controller/internal/executor/removal_batch.go
+  s_a31060ab0f7c9b::t_8e17e64f9a99d5 83-94
+  s_a31060ab0f7c9b::t_91517d242c2ba9 1-3,8,11-15,19-21,41-43,71-73,81-82,95-96,153-156,175
+  s_a31060ab0f7c9b::t_fcfd6c4e0624eb 4-7,9-10,16-18,22-40,44-70,74-80,97-152,157-174
+src/control-plane/scaling-controller/internal/executor/controller_test.go
+  s_a31060ab0f7c9b::t_8e1bc7fbd65d90 472,475,481-483
+  s_a31060ab0f7c9b::t_731c6c2e954a25 181-182,270,289,292,322,476-477,484-485,488,498
+  s_a31060ab0f7c9b::t_481026f5d291ab 395,487,492,501
+  s_a31060ab0f7c9b::t_ec7ccffa3cdf6e 160,471,473-474,479,490-491,493-495,497,499-500,502
+  s_a31060ab0f7c9b::t_0f1720d2cb3e3c 195,218-220,263-266,382,414,435,478
+  s_a31060ab0f7c9b::t_05493964819a42 196,436
+  s_a31060ab0f7c9b::t_9a52d1c7d4572b 319,480,486,489,496
+  s_a31060ab0f7c9b::t_a5b12eb5e275b2 183-184,283-286,314,503
+  s_a31060ab0f7c9b::t_3dc892d256dd6e 504
+src/control-plane/scaling-controller/internal/executor/usage_window.go
+  s_a31060ab0f7c9b::t_a1141f3616367c 1-96,98-113
+  s_a31060ab0f7c9b::t_8e17e64f9a99d5 97
+src/control-plane/scaling-controller/internal/executor/marker.go
+  s_a31060ab0f7c9b::t_8cd53c7da875f9 411-413
+  s_a31060ab0f7c9b::t_8e17e64f9a99d5 419,422-427
+  s_a31060ab0f7c9b::t_fcfd6c4e0624eb 367-368,375-383,407-410,420-421,431
+deploy/scaling-controller/README.md
+  s_a31060ab0f7c9b::t_9280e88008ed26 5
+  s_a31060ab0f7c9b::t_5eb864026baa4c 6-8
+src/control-plane/scaling-controller/internal/ackclient/scaletask.go
+  s_a31060ab0f7c9b::t_5faf3c24aa5f89 41-47,96
+  s_a31060ab0f7c9b::t_8cd53c7da875f9 48-53,130-138,140,147,149-151,153-154,156,160,164
+  s_a31060ab0f7c9b::t_fcfd6c4e0624eb 97
+src/control-plane/scaling-controller/internal/executor/releaser.go
+  s_a31060ab0f7c9b::t_f9f6b31fbf2468 275-276,280,579-580,588,604,612,615,645,653-662,666-670,701
+  s_a31060ab0f7c9b::t_fcfd6c4e0624eb 101-104,110-112,180-190,194,203-208,238-240,243,245-274,277-279,281-282,295,298,303,305,319,330,332,342,368-370,372,374-396,398-403,405,411,430-434
+  s_a31060ab0f7c9b::t_8cd53c7da875f9 22,45,241-242,244,292,320-322,324
+  s_a31060ab0f7c9b::t_8e17e64f9a99d5 105-109,663
+deploy/internal/source-lock.json
+  s_a31060ab0f7c9b::t_df61da491ee835 705,760,780,795,845,900,920,935,945-950,970,988-990
+  s_a31060ab0f7c9b::t_01e055fc080a15 865,991-992
+src/control-plane/scaling-controller/internal/executor/ack_receipts.go
+  s_a31060ab0f7c9b::t_f9f6b31fbf2468 36-37,39,43-45,47-48,107,129,138-143
+  s_a31060ab0f7c9b::t_8cd53c7da875f9 40-42,46,53-54
+  s_a31060ab0f7c9b::t_5d61eca74b7968 144
+src/control-plane/scaling-controller/internal/ackclient/client.go
+  s_a31060ab0f7c9b::t_5faf3c24aa5f89 226-228
+src/control-plane/scaling-controller/internal/executor/state.go
+  s_a31060ab0f7c9b::t_5faf3c24aa5f89 212,300-302,385-388
+  s_a31060ab0f7c9b::t_fcfd6c4e0624eb 38,140
+AGENTS.md
+  s_a31060ab0f7c9b::t_3c9a7416c8902f 1070-1073,1095-1101
+  s_a31060ab0f7c9b::t_257e67f1134bec 1102
+src/control-plane/scaling-controller/README.md
+  s_a31060ab0f7c9b::t_5eb864026baa4c 103,137-142,171,180,192,294-295,298
+  s_a31060ab0f7c9b::t_53406f7f082943 299
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "aca2a7394f2a8f272d289c9e59f2c3fcd1332321",
+  "prompts": {},
+  "sessions": {
+    "s_a31060ab0f7c9b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29917-65a4-74a1-82be-5afa7eeaa5d2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_05493964819a42": 27,
+    "t_078205eb51fab2": 27,
+    "t_0f1720d2cb3e3c": 27,
+    "t_2cafc10ffa0cba": 27,
+    "t_2ea4d38e2a7ce2": 27,
+    "t_3c9a7416c8902f": 27,
+    "t_481026f5d291ab": 27,
+    "t_54d60875d32ffd": 27,
+    "t_55a7cd0f3522e2": 27,
+    "t_5eb864026baa4c": 27,
+    "t_5faf3c24aa5f89": 27,
+    "t_731c6c2e954a25": 27,
+    "t_8cd53c7da875f9": 27,
+    "t_8e17e64f9a99d5": 27,
+    "t_8e1bc7fbd65d90": 27,
+    "t_91517d242c2ba9": 27,
+    "t_9280e88008ed26": 27,
+    "t_9a52d1c7d4572b": 27,
+    "t_a1141f3616367c": 27,
+    "t_a5b12eb5e275b2": 27,
+    "t_d22a7d66b7c761": 27,
+    "t_df61da491ee835": 27,
+    "t_ec7ccffa3cdf6e": 27,
+    "t_f9f6b31fbf2468": 27,
+    "t_fcfd6c4e0624eb": 27
+  }
+}
