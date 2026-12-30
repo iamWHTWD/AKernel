@@ -1,0 +1,45 @@
+src/control-plane/node-upgrade/tests/test_dual_pool.py
+  s_eafca3eb957953::t_71844aced9c626 1826-1877,1887-1910
+  s_eafca3eb957953::t_ea7f8bf578153d 1878-1886
+  s_eafca3eb957953::t_39b4509658869b 2172-2208
+src/control-plane/scaling-controller/internal/executor/recovery.go
+  s_eafca3eb957953::t_1e34218fd6135a 219,221
+src/control-plane/scaling-controller/internal/executor/scaleup.go
+  s_eafca3eb957953::t_840e91e915581d 731,733-736,738,748-749,751,766
+src/control-plane/node-upgrade/akernel_upgrade/dual_pool.py
+  s_eafca3eb957953::t_111c5998244a87 10-11,1095-1096,1325
+src/control-plane/node-upgrade/akernel_upgrade/clients.py
+  s_eafca3eb957953::t_111c5998244a87 18-19,101-115
+  s_eafca3eb957953::t_e9a4afea460165 66,68,121,131,135-136,146-153
+  s_eafca3eb957953::t_78d7b3897e4443 116
+src/control-plane/node-upgrade/akernel_upgrade/errors.py
+  s_eafca3eb957953::t_111c5998244a87 12-15
+deploy/internal/source-lock.json
+  s_eafca3eb957953::t_051d33c9592e6e 935,945
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "414d848988f70edc51b76797b0cb949b81c71023",
+  "prompts": {},
+  "sessions": {
+    "s_eafca3eb957953": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c97b-7c73-77c0-a816-e5d95da13a2e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_111c5998244a87": 31,
+    "t_1e34218fd6135a": 202,
+    "t_39b4509658869b": 31,
+    "t_71844aced9c626": 31,
+    "t_840e91e915581d": 45,
+    "t_e9a4afea460165": 202,
+    "t_ea7f8bf578153d": 202,
+    "t_f35158faafe02e": 31
+  }
+}

@@ -1,0 +1,89 @@
+src/control-plane/scaling-controller/README.md
+  s_12eb77bd9ec1bc::t_5a71adeaee54ae 491-497
+  s_12eb77bd9ec1bc::t_82e10f77810446 169
+  s_12eb77bd9ec1bc::t_cc5bcfdebd17ae 251-255
+src/control-plane/scaling-controller/internal/ackclient/client_test.go
+  s_12eb77bd9ec1bc::t_82e10f77810446 1-44,46,48-55,67
+  s_12eb77bd9ec1bc::t_40d66a30bd6b72 45,47,56-66
+src/control-plane/scaling-controller/internal/executor/utilization_capacity.go
+  s_12eb77bd9ec1bc::t_d27be83cc2eb07 218-222
+  s_12eb77bd9ec1bc::t_e2b5a70d7ed4e7 32,272-274,276-291,293-294,311-343,353-354,357-370,372-374,377-383,392-403,420,435,452-453,456,464,485-489,497,506-512,518-537
+  s_12eb77bd9ec1bc::t_648967623a82b6 275
+  s_12eb77bd9ec1bc::t_40d66a30bd6b72 292,295-310
+  s_12eb77bd9ec1bc::t_43013df754c287 538
+src/control-plane/scaling-controller/internal/executor/release_load.go
+  s_12eb77bd9ec1bc::t_5a71adeaee54ae 114-115,117,119
+src/control-plane/scaling-controller/internal/executor/allocation_snapshot_test.go
+  s_12eb77bd9ec1bc::t_e396b33e52fec1 26-29,32,35,37-40,48-59,74-75,91-92,94,105
+src/control-plane/scaling-controller/internal/ackclient/client.go
+  s_12eb77bd9ec1bc::t_40d66a30bd6b72 6,8,215-223,231-236,240-242,256,262-263,265-290,292
+  s_12eb77bd9ec1bc::t_1a3867d14d5686 15,35-38,193,195,206-207,209-214,224-230,237-239,243-246,257-261,264
+  s_12eb77bd9ec1bc::t_82e10f77810446 247-255
+  s_12eb77bd9ec1bc::t_9212b4fef5736f 95-96
+src/control-plane/scaling-controller/internal/sandboxapi/types.go
+  s_12eb77bd9ec1bc::t_c334b0f245a3fb 13-18,73-78,81-84
+  s_12eb77bd9ec1bc::t_53f107512923ab 66-67,79-80
+  s_12eb77bd9ec1bc::t_d11fd31ca61f79 85-86
+src/control-plane/scaling-controller/internal/sandboxapi/client_test.go
+  s_12eb77bd9ec1bc::t_c6da6d79ccd5af 376-463
+src/control-plane/scaling-controller/internal/executor/reconciler_test.go
+  s_12eb77bd9ec1bc::t_9b7bcb13520c91 694-696,700-702
+src/control-plane/scaling-controller/internal/executor/fakes_test.go
+  s_12eb77bd9ec1bc::t_1a3867d14d5686 198-200,245,249-252
+src/control-plane/scaling-controller/internal/executor/healthy_capacity_test.go
+  s_12eb77bd9ec1bc::t_648967623a82b6 642,790
+src/control-plane/scaling-controller/internal/executor/reconciler.go
+  s_12eb77bd9ec1bc::t_d27be83cc2eb07 1241-1247,1249-1254,1256-1259,1285,1291
+  s_12eb77bd9ec1bc::t_53f107512923ab 1248,1255
+  s_12eb77bd9ec1bc::t_e2b5a70d7ed4e7 1507-1510,1523,1529-1530,1533-1537,1545-1549
+  s_12eb77bd9ec1bc::t_5a71adeaee54ae 1214-1222,1327-1328,1330-1334,1336-1340,1374
+src/control-plane/scaling-controller/internal/sandboxapi/client.go
+  s_12eb77bd9ec1bc::t_c334b0f245a3fb 77-81,100-104,267-283,306,309-313,327
+src/control-plane/scaling-controller/internal/executor/pending_observation_test.go
+  s_12eb77bd9ec1bc::t_5d782c37037535 17-18,52-55,62,69-70
+  s_12eb77bd9ec1bc::t_9b7bcb13520c91 1-16,19-51,56-61,63-68,71-85
+src/control-plane/scaling-controller/internal/executor/warmup_mark_test.go
+  s_12eb77bd9ec1bc::t_65031c8e085833 310-389
+src/control-plane/scaling-controller/internal/config/types.go
+  s_12eb77bd9ec1bc::t_5a71adeaee54ae 115-118
+src/control-plane/scaling-controller/internal/executor/prommetrics.go
+  s_12eb77bd9ec1bc::t_f511a8cfa056c7 560-561
+  s_12eb77bd9ec1bc::t_8f5e8cdabe506d 559,562,617,619-621,623-627,629-630
+src/control-plane/scaling-controller/internal/executor/utilization_capacity_test.go
+  s_12eb77bd9ec1bc::t_efcd5ca27629f1 5,19,128-238
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4d098f82e6a1b4cb6176cb92e9f77d95daf872bf",
+  "prompts": {},
+  "sessions": {
+    "s_12eb77bd9ec1bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12f19-54fd-7f73-8c69-dc8ce5c94dcc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1a3867d14d5686": 690,
+    "t_40d66a30bd6b72": 690,
+    "t_53f107512923ab": 23,
+    "t_5a71adeaee54ae": 3,
+    "t_5d782c37037535": 23,
+    "t_648967623a82b6": 690,
+    "t_65031c8e085833": 3,
+    "t_82e10f77810446": 690,
+    "t_8f5e8cdabe506d": 15,
+    "t_9212b4fef5736f": 690,
+    "t_9b7bcb13520c91": 23,
+    "t_c334b0f245a3fb": 23,
+    "t_c6da6d79ccd5af": 23,
+    "t_d27be83cc2eb07": 23,
+    "t_e2b5a70d7ed4e7": 690,
+    "t_e396b33e52fec1": 15,
+    "t_f511a8cfa056c7": 15
+  }
+}

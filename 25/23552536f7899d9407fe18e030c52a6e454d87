@@ -1,0 +1,153 @@
+.aci.yml
+  s_94c55b181c1ea9::t_d45ec2a4921c20 19,33
+.github/actions/python-distributions/action.yml
+  s_94c55b181c1ea9::t_be0e45b7d46ee1 84-85
+.github/workflows/ci.yml
+  s_94c55b181c1ea9::t_20079b3807d1de 213
+AGENTS.md
+  s_94c55b181c1ea9::t_428d407230be01 188-204,582-587
+builder/README.md
+  s_94c55b181c1ea9::t_9979106dce98d0 90-96,103-112,128-133,137-141,272-279
+builder/config/adx-standalone.yaml
+  s_94c55b181c1ea9::t_218e63a6a96890 51-54
+builder/managed-docker/README.md
+  s_94c55b181c1ea9::t_89f3647e738e54 104-108
+builder/managed-docker/profile.example.toml
+  s_94c55b181c1ea9::t_bd5674cc03db7d 8
+builder/managed-docker/qualification-sources.json
+  s_94c55b181c1ea9::t_d55a08178449aa 8,12,16,20-21,25-26,35-39,45-52
+builder/node.Dockerfile
+  s_94c55b181c1ea9::t_fdef0bc34c7e68 41-43,67,167,393,468-472,479-490,520
+builder/runtime.Dockerfile
+  s_94c55b181c1ea9::t_b535cc4311b93f 6-8,93
+builder/scripts/adx-service.sh
+  s_94c55b181c1ea9::t_c64a1f36e66e84 16,46-60,83-84,89,91,94,99-101
+builder/scripts/install-control-release.py
+  s_94c55b181c1ea9::t_9d0ed28a946703 30,33-36,38
+builder/scripts/prepare-adx-config.py
+  s_94c55b181c1ea9::t_b228ba377efcb5 90-98
+builder/scripts/prepare-e2b-runtime.py
+  s_94c55b181c1ea9::t_de9f774f87618f 24,29-32,45-49,64-65,72-74
+builder/scripts/sandboxd_network_prepare.sh
+  s_94c55b181c1ea9::t_43ae1683afa857 74-87
+builder/scripts/test_adx_service.py
+  s_94c55b181c1ea9::t_ae788d177c8a81 14,16,39,42-43
+builder/scripts/test_control_release.py
+  s_94c55b181c1ea9::t_6270e9c94ba1bb 32,59-70
+builder/scripts/test_e2b_runtime.py
+  s_94c55b181c1ea9::t_65ee08e73c0de4 26,50-75,83-84,88-92,146,156-159,166-170
+builder/scripts/test_oversubscription_config.py
+  s_94c55b181c1ea9::t_e18aa89ac72e5a 31-44
+builder/scripts/test_runtime_contract.py
+  s_94c55b181c1ea9::t_c80618511c8042 9,55-82,111,113,338-341
+builder/scripts/verify-e2b-release.py
+  s_94c55b181c1ea9::t_b34b0b105987c7 21-25
+builder/systemd_services/adx.service
+  s_94c55b181c1ea9::t_9716959392330a 9
+deploy/README.md
+  s_94c55b181c1ea9::t_b7cdab11ee0d09 761-825
+deploy/akernel/charts/core/scripts/prepare-application-logs.py
+  s_94c55b181c1ea9::t_014cd59491af08 4-5,12,34,42-51,53,60-62
+deploy/akernel/charts/core/templates/_helpers.tpl
+  s_94c55b181c1ea9::t_7f2b0327fd6427 8-15,194-207
+deploy/akernel/charts/core/templates/adx/configmap.yaml
+  s_94c55b181c1ea9::t_39fc3fb8388059 1-30,50-62,247-256,321,344-347,350-351,405
+deploy/akernel/charts/core/templates/node/configmap.yaml
+  s_94c55b181c1ea9::t_5d9bc1c0454355 106-138,148
+deploy/akernel/charts/core/templates/node/daemonset.yaml
+  s_94c55b181c1ea9::t_eb693901e67015 5,249-303,338-341,413-416,462-463,492-495,500-505
+deploy/akernel/charts/core/tests/test_adx_chart.py
+  s_94c55b181c1ea9::t_3c98eedca31b60 16,360-361,377-472,604-605
+deploy/akernel/charts/core/tests/test_application_logs.py
+  s_94c55b181c1ea9::t_5fb49fa572e8e5 65-72
+deploy/akernel/charts/core/tests/test_dual_sdk_logs.py
+  s_94c55b181c1ea9::t_27ac3b8cd284ad 7,21-22,30-152,162-166,174-184
+deploy/akernel/charts/core/tests/test_node_directories.py
+  s_94c55b181c1ea9::t_a6e59a76ee0e92 203-204,253-254
+deploy/akernel/charts/core/tests/test_shared_checkpoint_storage.py
+  s_94c55b181c1ea9::t_34f1b6ba33e9ba 332-333,343,345,454
+deploy/akernel/charts/core/values.yaml
+  s_94c55b181c1ea9::t_7613c9f7bb39e5 104-106,109-115,303-305
+deploy/akernel/tests/test_hostpath_roots_live.py
+  s_94c55b181c1ea9::t_bc2a348726b712 1-117
+deploy/docs/dual-sdk-and-application-logs.md
+  s_94c55b181c1ea9::t_0863697cfef48c 27-33
+deploy/docs/hostpath-roots.md
+  s_94c55b181c1ea9::t_c1c05516ccf6ef 1-214
+deploy/docs/node-local-directories.md
+  s_94c55b181c1ea9::t_8bb61825a0eb9e 5-8
+deploy/docs/runtime-rootfs-pinning.md
+  s_94c55b181c1ea9::t_c7c0a2dbc56cf3 3-30,34,36,57-59
+deploy/internal/node.Dockerfile
+  s_94c55b181c1ea9::t_f1ea79d0d01759 42-44,83,189,416,491-495,502-513,543
+deploy/internal/runtime.Dockerfile
+  s_94c55b181c1ea9::t_7e265d903b8f3f 7-9,109
+deploy/internal/sandboxd-source.json
+  s_94c55b181c1ea9::t_fb9321e4064905 3-5
+deploy/internal/source-lock.json
+  s_94c55b181c1ea9::t_2e49976f62786f 15,20,150,170,185,230,240,250,275,295,300,305,335,345,350,360,370,375,390,455,495,505,1076,1082-1083
+deploy/internal/upstream.json
+  s_94c55b181c1ea9::t_c2abd2a001dafd 4-5
+deploy/kind/README.md
+  s_94c55b181c1ea9::t_ed6c32ba6f922d 110-111
+deploy/kind/manage.py
+  s_94c55b181c1ea9::t_9f745ce2afeab9 31-32,35,37
+deploy/kind/test_chart.py
+  s_94c55b181c1ea9::t_93af394e4020c4 76,79
+deploy/kind/test_manage.py
+  s_94c55b181c1ea9::t_b3fe29dd375158 419-426
+deploy/standalone/README.md
+  s_94c55b181c1ea9::t_c7e861c9847823 7-9,145-148,162-174
+deploy/standalone/start.sh
+  s_94c55b181c1ea9::t_6bfa7d06e73580 20-21,340-346,450-460,656-657
+deploy/standalone/test_start.py
+  s_94c55b181c1ea9::t_29676a55062711 18-35
+deploy/standalone/test_start_config.py
+  s_94c55b181c1ea9::t_f26d4ac625476d 57,88-106
+sdk/python/README.md
+  s_94c55b181c1ea9::t_08f1a81f76a7e5 16,208,280-311,1363-1390,1561,1613,1620-1621
+sdk/python/akernel_sdk/__init__.py
+  s_94c55b181c1ea9::t_c7a0952daf48a5 52,64,79-80
+sdk/python/akernel_sdk/_backends/adx.py
+  s_94c55b181c1ea9::t_56c2523358ce53 56,311-331,2331,2399-2400,2459,2466
+sdk/python/akernel_sdk/_backends/base.py
+  s_94c55b181c1ea9::t_16e6b4ffecc12b 30,97,126
+sdk/python/akernel_sdk/sandbox.py
+  s_94c55b181c1ea9::t_2eb1ffb1472b0b 55,260,323-325,370-371,497,597-598,893,909,941,984,1007,1018-1019,1052-1053,1101
+sdk/python/akernel_sdk/types.py
+  s_94c55b181c1ea9::t_f53dde6be53227 21,23,127-180,609-610
+sdk/python/examples/selective_egress.py
+  s_94c55b181c1ea9::t_27f68d8e1d6016 1-53
+sdk/python/pyproject.toml
+  s_94c55b181c1ea9::t_b624f7faa2fab3 7,31
+sdk/python/tests/unit/test_adx_backend.py
+  s_94c55b181c1ea9::t_52aa92ae194d46 31,974-1010,1052
+sdk/python/tests/unit/test_restore_failures.py
+  s_94c55b181c1ea9::t_401bff372d0f5b 23-30,382-393
+sdk/python/tests/unit/test_sandbox.py
+  s_94c55b181c1ea9::t_bf28705245f312 21,30,524-546
+sdk/python/tests/unit/test_snapshots.py
+  s_94c55b181c1ea9::t_55fea573b7c537 24,47-58
+sdk/python/tests/unit/test_types.py
+  s_94c55b181c1ea9::t_288ccb1330a2d5 87-88
+src/agent-dx
+  s_94c55b181c1ea9::t_be807314a7f496 1
+src/sandboxd
+  s_94c55b181c1ea9::t_ed391b95805c2d 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "2523552536f7899d9407fe18e030c52a6e454d87",
+  "prompts": {},
+  "sessions": {
+    "s_94c55b181c1ea9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15842-9ad7-7de0-bf67-7d585b6f46c7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "jumu <chenyingwei.cyw@antgroup.com>"
+    }
+  }
+}

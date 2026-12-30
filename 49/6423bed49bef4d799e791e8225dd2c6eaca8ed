@@ -1,0 +1,19 @@
+src/sandboxd
+  s_e8c6cd5d1a853c::t_18da7d200656d1 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "496423bed49bef4d799e791e8225dd2c6eaca8ed",
+  "prompts": {},
+  "sessions": {
+    "s_e8c6cd5d1a853c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a06a5e-ac79-7700-a545-6a1ca2908c32",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "yao <zhouyao.zhou@antgroup.com>"
+    }
+  }
+}
