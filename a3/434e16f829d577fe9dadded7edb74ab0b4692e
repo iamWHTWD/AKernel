@@ -1,0 +1,39 @@
+deploy/internal/aci.yml.in
+  s_37d3d6814e97b2::t_c46b445ff27334 6-14,32,46,60,74,90,106,125-144
+deploy/internal/source-lock.json
+  s_37d3d6814e97b2::t_e332959cae4cf5 375,380,385,430
+deploy/internal/test_build_routing.py
+  s_37d3d6814e97b2::t_49b8e1c135fae2 477,484,492,499,511,513-521,524
+  s_37d3d6814e97b2::t_c46b445ff27334 522-523
+.aci.yml
+  s_37d3d6814e97b2::t_e332959cae4cf5 6-14,32,46,60,74,90,106,122,138,154,170,186,202,218,234,250,266,282,298,315-334
+deploy/internal/aci.py
+  s_37d3d6814e97b2::t_c46b445ff27334 423,425
+deploy/internal/README.md
+  s_37d3d6814e97b2::t_e332959cae4cf5 136-140,142
+  s_37d3d6814e97b2::t_34767834baeef6 134-135,141,143-144
+AGENTS.md
+  s_37d3d6814e97b2::t_34767834baeef6 1073
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "a3434e16f829d577fe9dadded7edb74ab0b4692e",
+  "prompts": {},
+  "sessions": {
+    "s_37d3d6814e97b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a586-c4a5-7eb1-b281-03c458202041",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_34767834baeef6": 80,
+    "t_49b8e1c135fae2": 80,
+    "t_c46b445ff27334": 80,
+    "t_e332959cae4cf5": 81
+  }
+}
