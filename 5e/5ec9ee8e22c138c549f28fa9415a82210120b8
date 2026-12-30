@@ -1,0 +1,24 @@
+builder/qualification-sources.json
+  s_f6c3491c2a5b10::t_469176dc7a0a47 12,20
+src/sandboxd
+  s_f6c3491c2a5b10::t_dcc39aa3cab27b 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "5e5ec9ee8e22c138c549f28fa9415a82210120b8",
+  "prompts": {},
+  "sessions": {
+    "s_f6c3491c2a5b10": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1396e-3e7c-72f2-a14a-74e7bcc5cbef",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_469176dc7a0a47": 228
+  }
+}
