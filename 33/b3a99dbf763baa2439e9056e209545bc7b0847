@@ -1,0 +1,73 @@
+src/control-plane/scaling-controller/internal/sandboxapi/client_test.go
+  s_12eb77bd9ec1bc::t_451ba6d5a3aabe 391
+  s_12eb77bd9ec1bc::t_21c20e0ae6c65e 392,408,412-413
+src/control-plane/scaling-controller/internal/executor/scale_down_coverage.go
+  s_12eb77bd9ec1bc::t_677be516bc0d21 195
+  s_12eb77bd9ec1bc::t_40d99a6a976300 26,57,61,74-76,80,85-89
+  s_12eb77bd9ec1bc::t_29c3a2c2713fd5 90
+src/control-plane/scaling-controller/internal/executor/healthy_capacity.go
+  s_12eb77bd9ec1bc::t_a5dc00dced1a8f 26-31
+  s_12eb77bd9ec1bc::t_40d99a6a976300 58-64,80,91-95,112
+src/control-plane/scaling-controller/internal/sandboxapi/client.go
+  s_12eb77bd9ec1bc::t_dee5c5f5eb28c7 176,184-186,196-198
+  s_12eb77bd9ec1bc::t_451ba6d5a3aabe 193
+src/control-plane/scaling-controller/internal/executor/reconciler.go
+  s_12eb77bd9ec1bc::t_40d99a6a976300 312,314,1636
+  s_12eb77bd9ec1bc::t_a3c4bf3c2259ce 247-249,845,1237,1242
+  s_12eb77bd9ec1bc::t_0640a091920855 1102-1103
+  s_12eb77bd9ec1bc::t_677be516bc0d21 881,899-903,1236,1240-1241,1281,1410
+src/control-plane/scaling-controller/internal/executor/utilization_capacity.go
+  s_12eb77bd9ec1bc::t_4db23d35afe5a0 9,237,239-241
+  s_12eb77bd9ec1bc::t_f42430d5b9d3de 195-202,204,213,216,219-220,226-232,238,246-264
+  s_12eb77bd9ec1bc::t_6d527bf8c09c44 189-194,203,205-212,214-215,217-218,221-225,233-236,242-245,265-266
+src/control-plane/scaling-controller/internal/executor/node_memory_metrics_test.go
+  s_12eb77bd9ec1bc::t_f86d90371ee5e0 14,18,196-284
+  s_12eb77bd9ec1bc::t_32b624172a3f78 285
+src/control-plane/scaling-controller/internal/executor/parent_memory_test.go
+  s_12eb77bd9ec1bc::t_6e7852c07d6340 164,168,172
+src/control-plane/scaling-controller/internal/executor/healthy_capacity_test.go
+  s_12eb77bd9ec1bc::t_da84c627a0f324 230,262,266-268,276,293-302
+  s_12eb77bd9ec1bc::t_fa274a35ea9e4d 243-246,336-355
+  s_12eb77bd9ec1bc::t_b4668abc2a8ac0 221-229,231-242,247-261,263-265,269-275,277-292,303-304
+src/control-plane/scaling-controller/internal/executor/node_memory_metrics.go
+  s_12eb77bd9ec1bc::t_833ae7cffbbb0d 25,73-76
+  s_12eb77bd9ec1bc::t_f4348a8732656e 62,70
+  s_12eb77bd9ec1bc::t_8c9cf825a0a4b3 63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "33b3a99dbf763baa2439e9056e209545bc7b0847",
+  "prompts": {},
+  "sessions": {
+    "s_12eb77bd9ec1bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12f19-54fd-7f73-8c69-dc8ce5c94dcc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0640a091920855": 678,
+    "t_21c20e0ae6c65e": 678,
+    "t_40d99a6a976300": 678,
+    "t_451ba6d5a3aabe": 678,
+    "t_4db23d35afe5a0": 23,
+    "t_677be516bc0d21": 23,
+    "t_6d527bf8c09c44": 23,
+    "t_6e7852c07d6340": 23,
+    "t_833ae7cffbbb0d": 23,
+    "t_8c9cf825a0a4b3": 23,
+    "t_a3c4bf3c2259ce": 23,
+    "t_a5dc00dced1a8f": 23,
+    "t_b4668abc2a8ac0": 3,
+    "t_da84c627a0f324": 3,
+    "t_dee5c5f5eb28c7": 678,
+    "t_f42430d5b9d3de": 23,
+    "t_f4348a8732656e": 23,
+    "t_f86d90371ee5e0": 23,
+    "t_fa274a35ea9e4d": 3
+  }
+}

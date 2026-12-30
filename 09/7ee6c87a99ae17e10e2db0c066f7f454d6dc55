@@ -1,0 +1,53 @@
+src/control-plane/node-upgrade/akernel_upgrade/dual_pool.py
+  s_eafca3eb957953::t_35a1a41c3d2d4d 400-408,430-434
+  s_eafca3eb957953::t_07484f12238a03 374-379,393-399,409-429,435-443,495,500-503,536,539-542,622-624
+  s_eafca3eb957953::t_df138c949b2c15 380-392
+  s_eafca3eb957953::t_6eaca0d4dd48ba 537-538,614-616
+src/control-plane/node-upgrade/tests/test_dual_pool.py
+  s_eafca3eb957953::t_31e1498043f82a 775,781-782,819,830,832-833,837,865,867,873-874
+  s_eafca3eb957953::t_837572d2ef6f57 10-11,773-774,776-780,783-818,820-829,831,834-836,838-864,866,868-872,875-927
+  s_7a892d162654dd::t_dad669db1dd8c9 928
+deploy/internal/source-lock.json
+  s_eafca3eb957953::t_417ca7c7e6feaa 945
+src/control-plane/scaling-controller/internal/executor/scaleup.go
+  s_eafca3eb957953::t_cb2d6f1a33c753 734,736,769-772,777-779,781-790,793-800,802-805,808-815,817-819,911-914,924
+  s_eafca3eb957953::t_c64783184ee59f 801,816
+  s_eafca3eb957953::t_38151a86868e2d 643-644,747-761,765,907-909,915-920,923
+  s_eafca3eb957953::t_df61d18dc2dcad 910
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "097ee6c87a99ae17e10e2db0c066f7f454d6dc55",
+  "prompts": {},
+  "sessions": {
+    "s_7a892d162654dd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25aaa-2612-7e10-a128-b66da51259bf",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    },
+    "s_eafca3eb957953": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c97b-7c73-77c0-a816-e5d95da13a2e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_07484f12238a03": 3,
+    "t_31e1498043f82a": 3,
+    "t_35a1a41c3d2d4d": 3,
+    "t_38151a86868e2d": 3,
+    "t_417ca7c7e6feaa": 205,
+    "t_6eaca0d4dd48ba": 3,
+    "t_837572d2ef6f57": 3,
+    "t_c64783184ee59f": 3,
+    "t_cb2d6f1a33c753": 3,
+    "t_df138c949b2c15": 3
+  }
+}

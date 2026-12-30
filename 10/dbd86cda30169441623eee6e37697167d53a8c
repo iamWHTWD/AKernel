@@ -1,0 +1,23 @@
+src/control-plane/scaling-controller/internal/executor/healthy_capacity_test.go
+  s_12eb77bd9ec1bc::t_96536337e1c43a 189-220
+src/control-plane/scaling-controller/internal/sandboxapi/client_test.go
+  s_12eb77bd9ec1bc::t_96536337e1c43a 381-390,406-413
+src/control-plane/scaling-controller/internal/sandboxapi/client.go
+  s_12eb77bd9ec1bc::t_ab803beb4c69b9 159-171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "10dbd86cda30169441623eee6e37697167d53a8c",
+  "prompts": {},
+  "sessions": {
+    "s_12eb77bd9ec1bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12f19-54fd-7f73-8c69-dc8ce5c94dcc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}

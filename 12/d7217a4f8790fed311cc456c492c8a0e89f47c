@@ -1,0 +1,75 @@
+.aci.yml
+  s_94c55b181c1ea9::t_6f20013cf399f0 33
+.github/workflows/ci.yml
+  s_94c55b181c1ea9::t_a76d6e20024b93 306-311
+AGENTS.md
+  s_94c55b181c1ea9::t_d607701dd674a9 1250-1251,1253-1255
+builder/dind/README.md
+  s_94c55b181c1ea9::t_a365c2562a8bd6 54,58,64,67,77,95-96,99-102,110,114,116
+builder/dind/daemon.json
+  s_94c55b181c1ea9::t_4ca57ca0a7e2c4 10-15
+builder/dind/start-docker
+  s_94c55b181c1ea9::t_aa245000274376 7-13,59-68,70,72
+builder/image-bridge/README.md
+  s_94c55b181c1ea9::t_6ea9302fb81823 66,75
+builder/node.Dockerfile
+  s_94c55b181c1ea9::t_ce80b28b89e8d4 176-193,517
+builder/scripts/test-build-image.py
+  s_94c55b181c1ea9::t_243e59e6a0946f 148-157
+deploy/internal/image_policy.py
+  s_94c55b181c1ea9::t_26ed3e315f8c0b 69-71,87-89
+deploy/internal/node.Dockerfile
+  s_94c55b181c1ea9::t_e734f3c827da6e 198-215,540
+deploy/internal/sandboxd-source.json
+  s_94c55b181c1ea9::t_7fe3273e00d061 3-5
+deploy/internal/source-lock.json
+  s_94c55b181c1ea9::t_a61c324da55a49 45,55,65,90,230,320,435,455,465,495,505,1076,1082-1083
+deploy/internal/test_aci.py
+  s_94c55b181c1ea9::t_f00e78818b59ff 478,513-528
+deploy/internal/upstream.json
+  s_94c55b181c1ea9::t_5dfb115475155e 4-5
+sdk/python/README.md
+  s_94c55b181c1ea9::t_73a2e3440eca74 915-920,1848-1868
+sdk/python/akernel_sdk/_backends/adx.py
+  s_94c55b181c1ea9::t_3c5ce3054f78e9 29,54,2268-2290,2358,2405-2406,2588-2638
+sdk/python/akernel_sdk/_backends/base.py
+  s_94c55b181c1ea9::t_e0a6b8f9161778 352-354
+sdk/python/akernel_sdk/_compose.py
+  s_94c55b181c1ea9::t_2db9fd537cfc0a 311-315
+sdk/python/akernel_sdk/_docker_runtime.py
+  s_94c55b181c1ea9::t_b9e2a4fc331426 54-57,177,255-279,296-302
+sdk/python/akernel_sdk/sandbox.py
+  s_94c55b181c1ea9::t_4979bbd1108324 338-340,715-717,793-795
+sdk/python/pyproject.toml
+  s_94c55b181c1ea9::t_987f7176eb54fa 7
+sdk/python/tests/integration/test_dind_storage.py
+  s_94c55b181c1ea9::t_8a311d479b09d5 1-80
+sdk/python/tests/integration/test_docker_images.py
+  s_94c55b181c1ea9::t_f5096407612996 214-223
+sdk/python/tests/unit/test_adx_backend.py
+  s_94c55b181c1ea9::t_b11e78f47bed35 1011-1062
+sdk/python/tests/unit/test_compose.py
+  s_94c55b181c1ea9::t_3aa7293885b9c6 236-238
+sdk/python/tests/unit/test_docker_runtime.py
+  s_94c55b181c1ea9::t_1036019edef5b6 163-214,217,227
+sdk/python/tests/unit/test_snapshots.py
+  s_94c55b181c1ea9::t_17740f0c1be0df 411-519
+src/sandboxd
+  s_94c55b181c1ea9::t_18b451654da3c6 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "12d7217a4f8790fed311cc456c492c8a0e89f47c",
+  "prompts": {},
+  "sessions": {
+    "s_94c55b181c1ea9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15842-9ad7-7de0-bf67-7d585b6f46c7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "jumu <chenyingwei.cyw@antgroup.com>"
+    }
+  }
+}

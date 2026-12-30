@@ -1,0 +1,150 @@
+deploy/internal/runtime.Dockerfile
+  s_37d3d6814e97b2::t_fa02f201698d4b 7-9
+deploy/internal/upstream.json
+  s_37d3d6814e97b2::t_fa02f201698d4b 4
+.aci.yml
+  s_37d3d6814e97b2::t_fa02f201698d4b 19,33
+deploy/akernel/charts/core/templates/node/daemonset.yaml
+  s_37d3d6814e97b2::t_4482ac93ff9ba6 5,8,196-199,201-202,207-215,220-222,225,367-373,494-496,548-551
+deploy/internal/build-routing.json
+  s_37d3d6814e97b2::t_fa02f201698d4b 21-23
+builder/systemd_services/adx.service
+  s_37d3d6814e97b2::t_4482ac93ff9ba6 9
+deploy/internal/sandboxd-source.json
+  s_37d3d6814e97b2::t_fa02f201698d4b 3-5
+deploy/internal/source-lock.json
+  s_37d3d6814e97b2::t_d64b51dd68fa8c 135,190,195,205,215,300,335,355,390,415,455,1051,1053,1055,1057-1058
+builder/scripts/adx-service.sh
+  s_37d3d6814e97b2::t_4482ac93ff9ba6 16
+deploy/internal/node.Dockerfile
+  s_37d3d6814e97b2::t_fa02f201698d4b 42-44
+builder/scripts/test_adx_service.py
+  s_37d3d6814e97b2::t_4482ac93ff9ba6 21-22,48-49
+.github/workflows/ci.yml
+  s_37d3d6814e97b2::t_de5f77d4402b85 222-223
+AGENTS.md
+  s_37d3d6814e97b2::t_3d5d832c1c2725 98,302-309,757,763,941-956,1191-1194
+Makefile
+  s_37d3d6814e97b2::t_db3e17043c610a 74,159,163-165
+builder/image-bridge/README.md
+  s_37d3d6814e97b2::t_1dacb7264e0f68 74
+builder/node.Dockerfile
+  s_37d3d6814e97b2::t_3d04455a2dba18 41-43
+builder/qualification-sources.json
+  s_37d3d6814e97b2::t_48ebba0451afb9 12,16,20-21,25-26,38,45-50,52
+builder/runtime.Dockerfile
+  s_37d3d6814e97b2::t_d90105516f9061 6-8
+builder/scripts/test_runtime_contract.py
+  s_37d3d6814e97b2::t_5475108a455e2e 96,101
+deploy/README.md
+  s_37d3d6814e97b2::t_65e0aa9c2b0346 11-13,676-678,1262-1326
+deploy/akernel/charts/core/scripts/prepare_checkpoint_storage.py
+  s_37d3d6814e97b2::t_b3941195ddf55e 3,8-9,14-15,17-19,31,35,41-44,52,54-62,65-69,71-84,89,91-98,103,111-165,171-177,179-209,211-222
+deploy/akernel/charts/core/scripts/runsc-flags.tpl
+  s_37d3d6814e97b2::t_4631ac267c1871 1-18
+deploy/akernel/charts/core/templates/_helpers.tpl
+  s_37d3d6814e97b2::t_39ac8d0f1bd7ef 66-72,178-228
+deploy/akernel/charts/core/templates/adx/configmap.yaml
+  s_37d3d6814e97b2::t_979718f2a8e5c6 31-34,132-135,140-141,143-149,153-166,172,214-216,274,338-341,374-377,395-397,448-454
+deploy/akernel/charts/core/templates/adx/ingress-api.yaml
+  s_37d3d6814e97b2::t_d20ecb992029f2 2,84-90,132-137
+deploy/akernel/charts/core/templates/node/configmap.yaml
+  s_37d3d6814e97b2::t_b3ca23ebf15105 42-47,49-51,53-54,56-74,130-135,147-150
+deploy/akernel/charts/core/tests/test_adx_chart.py
+  s_37d3d6814e97b2::t_b1a9e71afc1f83 252-274,715,723,1231-1635
+deploy/akernel/charts/core/tests/test_juicefs_readiness.py
+  s_37d3d6814e97b2::t_1941329ee7768a 180,195,201,206-293,295
+deploy/akernel/charts/core/tests/test_node_directories.py
+  s_37d3d6814e97b2::t_7057958b792e40 204,253
+deploy/akernel/charts/core/tests/test_prepare_checkpoint_storage.py
+  s_37d3d6814e97b2::t_b0f006300bcd5a 6-7,23-24,39,41-222,233-234,243,248
+deploy/akernel/charts/core/tests/test_s3_checkpoint_storage.py
+  s_37d3d6814e97b2::t_953fdaca042f13 61-62,67-69
+deploy/akernel/charts/core/tests/test_shared_checkpoint_storage.py
+  s_37d3d6814e97b2::t_c1fcc31cfb2f4e 7,382-482
+deploy/akernel/charts/core/values.yaml
+  s_37d3d6814e97b2::t_bc2793df275fce 133-134,167-176,202-203,660-661
+deploy/kind/README.md
+  s_37d3d6814e97b2::t_7216d59e0a0623 42-43,111,170-172,174-178,180-200,205-210,214-225,229
+deploy/kind/manage.py
+  s_37d3d6814e97b2::t_3832a402d5fdcf 32,35,37,151-153,163-166,173-175,177-178,181-182,188,191,194,197-198,208-221,229,231-239,567-575,579,583-587,594,600,609,611,613-614,633-640
+deploy/kind/test_chart.py
+  s_37d3d6814e97b2::t_b2106a0254dc85 75,80
+deploy/kind/test_manage.py
+  s_37d3d6814e97b2::t_6c270d5ad34c50 121-122,230-292,319-333,384-398,668-677,681-684,686-690,747,754-759
+deploy/shared-storage/README.md
+  s_37d3d6814e97b2::t_f0c9367df83287 3-9,32-34,41-44,51-135,278-280,297-335,358-359
+deploy/shared-storage/charts/juicefs/templates/clients.yaml
+  s_37d3d6814e97b2::t_6f2efd35405ec0 5-26,51-54,64-65,84-86,89,100,102-112,115,131,133-135,137,139,142-148
+deploy/shared-storage/charts/juicefs/templates/format.yaml
+  s_37d3d6814e97b2::t_29b3f0f302010b 34
+deploy/shared-storage/charts/juicefs/values.schema.json
+  s_37d3d6814e97b2::t_f59808fd83cb24 15-31
+deploy/shared-storage/charts/juicefs/values.yaml
+  s_37d3d6814e97b2::t_320d7553f5942a 11-18
+deploy/shared-storage/examples/core-s3.yaml
+  s_37d3d6814e97b2::t_b1cf482d1672e7 55
+deploy/shared-storage/production.md
+  s_37d3d6814e97b2::t_5ac5c39ed37f51 1,3-5,9-12,32,47,133,147
+deploy/standalone/README.md
+  s_37d3d6814e97b2::t_6f62603d318da9 12,185-205
+deploy/standalone/config/sandboxd_config.toml
+  s_37d3d6814e97b2::t_82f398e82f6d4e 45,59
+deploy/standalone/prepare-runsc.py
+  s_37d3d6814e97b2::t_5e9cde0f3516f6 1-78
+deploy/standalone/start.sh
+  s_37d3d6814e97b2::t_2d90a762460710 416-438,458-459
+deploy/standalone/test_start_config.py
+  s_37d3d6814e97b2::t_5c823049229f81 7,70-71,91-177
+deploy/terraform/aliyun/main.tf
+  s_37d3d6814e97b2::t_a727f402efa20b 911-918
+deploy/terraform/aliyun/values-akernel.yaml.tmpl
+  s_37d3d6814e97b2::t_c454807c8a59d6 155
+deploy/terraform/aliyun/variables.tf
+  s_37d3d6814e97b2::t_15ce6d0efee8f9 933,1034,1038-1039
+deploy/terraform/huaweicloud/main.tf
+  s_37d3d6814e97b2::t_dcce3ffe3ae2d8 790-797
+deploy/terraform/huaweicloud/values-akernel.yaml.tmpl
+  s_37d3d6814e97b2::t_ffa2bede073df4 128
+deploy/terraform/huaweicloud/variables.tf
+  s_37d3d6814e97b2::t_bd6bde2c96ffb0 954,1055,1059-1060
+deploy/terraform/shared-storage/main.tf
+  s_37d3d6814e97b2::t_ec342a563312d5 22-24,28,36,122
+deploy/terraform/shared-storage/outputs.tf
+  s_37d3d6814e97b2::t_7f14561953a91d 25-45,54
+deploy/terraform/shared-storage/variables.tf
+  s_37d3d6814e97b2::t_27c8d917c87a36 14-31
+deploy/terraform/test_adx_contract.py
+  s_37d3d6814e97b2::t_10cd397dc8389b 455-456,464-498,502-503,507-510
+deploy/tests/native_restore/README.md
+  s_37d3d6814e97b2::t_e46829dadca04e 16-19
+sdk/python/README.md
+  s_37d3d6814e97b2::t_344b8bf134606b 929-930,1790,1947
+sdk/python/tests/integration/test_compose_network.py
+  s_37d3d6814e97b2::t_6d76617c5fddf2 3-4
+src/agent-dx
+  s_37d3d6814e97b2::t_6440df7a4836ac 1
+src/sandboxd
+  s_37d3d6814e97b2::t_c23cff3df95f60 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "eec15d797357b5d178d2357fcecd9d3a3bf0600b",
+  "prompts": {},
+  "sessions": {
+    "s_37d3d6814e97b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a586-c4a5-7eb1-b281-03c458202041",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4482ac93ff9ba6": 77,
+    "t_d64b51dd68fa8c": 77,
+    "t_fa02f201698d4b": 77
+  }
+}

@@ -1,0 +1,25 @@
+deploy/akernel/README.md
+  s_eef790feaa0988::t_00d1282efb1c52 208-211,226-228
+deploy/akernel/charts/core/templates/node/daemonset.yaml
+  s_eef790feaa0988::t_d6e38772be7170 174-179,188,262-274
+deploy/akernel/charts/core/values.yaml
+  s_eef790feaa0988::t_db0476b67de79e 110-111,585-587
+deploy/cluster/sa127-sqa-mainsite/akernel-core-test.yaml
+  s_eef790feaa0988::t_5d8a11fdcfe7e9 197
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.4",
+  "base_commit_sha": "c2b3164fd3f60f94a1830dfaf6b7fc78963a3b8a",
+  "prompts": {},
+  "sessions": {
+    "s_eef790feaa0988": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21ac9-f8af-7ce1-b852-5a60222995b6",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yao <zhouyao.zhou@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+deploy/internal/upstream.json
+  s_37d3d6814e97b2::t_4f8f321f124f0d 4
+.aci.yml
+  s_37d3d6814e97b2::t_1c11bf284a1f8c 33
+deploy/internal/source-lock.json
+  s_37d3d6814e97b2::t_1c11bf284a1f8c 205,425,465,1061,1067-1068
+deploy/internal/sandboxd-source.json
+  s_37d3d6814e97b2::t_4f8f321f124f0d 3-5
+builder/qualification-sources.json
+  s_37d3d6814e97b2::t_383b454a20af4e 12,20
+src/sandboxd
+  s_37d3d6814e97b2::t_600f5572d8eea9 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "2a26d361b6fdbd86117e7c5575fe12b712caf751",
+  "prompts": {},
+  "sessions": {
+    "s_37d3d6814e97b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a586-c4a5-7eb1-b281-03c458202041",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1c11bf284a1f8c": 75,
+    "t_4f8f321f124f0d": 75
+  }
+}

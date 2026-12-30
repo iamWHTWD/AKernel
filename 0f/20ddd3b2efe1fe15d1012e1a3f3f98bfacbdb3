@@ -1,0 +1,30 @@
+src/control-plane/scaling-controller/internal/executor/scaleup.go
+  s_eafca3eb957953::t_74a93d0b323da0 626,650,654-655,658
+  s_eafca3eb957953::t_f7779b2cd13d1b 578,614,645-649,651-653,656-657
+deploy/internal/source-lock.json
+  s_eafca3eb957953::t_e8dbd1ee47ed68 945
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0f20ddd3b2efe1fe15d1012e1a3f3f98bfacbdb3",
+  "prompts": {},
+  "sessions": {
+    "s_eafca3eb957953": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c97b-7c73-77c0-a816-e5d95da13a2e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_52d594d771b458": 2,
+    "t_73c759518acae8": 2,
+    "t_74a93d0b323da0": 2,
+    "t_e8dbd1ee47ed68": 204,
+    "t_f7779b2cd13d1b": 2,
+    "t_fac54a32f83ba7": 2
+  }
+}

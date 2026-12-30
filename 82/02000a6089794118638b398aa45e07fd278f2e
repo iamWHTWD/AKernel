@@ -1,0 +1,41 @@
+src/control-plane/health-checker/internal/checker/resources_test.go
+  s_12eb77bd9ec1bc::t_3048f1b7a43c55 159,167,174-175,183-192,194-201,203,206-208,224,226,231,243-255,259-278,281-282
+deploy/akernel/charts/core/values-0912-malai-etcd-alerts.yaml
+  s_12eb77bd9ec1bc::t_df54bc1a8280ab 1,24-29,32-39,42-43,46-47,49-50
+src/control-plane/health-checker/internal/config/metrics_test.go
+  s_12eb77bd9ec1bc::t_df54bc1a8280ab 17-18
+src/control-plane/health-checker/internal/config/metrics.go
+  s_12eb77bd9ec1bc::t_3e481ddf926ad2 45,50-51,62-63,144-145,148-149
+  s_7a892d162654dd::t_373e1314656589 150
+src/control-plane/health-checker/README.md
+  s_12eb77bd9ec1bc::t_3e481ddf926ad2 41-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8202000a6089794118638b398aa45e07fd278f2e",
+  "prompts": {},
+  "sessions": {
+    "s_12eb77bd9ec1bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12f19-54fd-7f73-8c69-dc8ce5c94dcc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    },
+    "s_7a892d162654dd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25aaa-2612-7e10-a128-b66da51259bf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3048f1b7a43c55": 746,
+    "t_3e481ddf926ad2": 746,
+    "t_df54bc1a8280ab": 746
+  }
+}

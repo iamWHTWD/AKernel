@@ -1,0 +1,58 @@
+src/control-plane/health-checker/internal/config/metrics.go
+  s_052f436c3351bc::t_7f424add75e769 48-52,54-57,64,67-68,219-220
+  s_052f436c3351bc::t_906281df753ff4 16,32-47,53,58-63,65-66,69-75,144-146,163-164,221
+deploy/akernel/charts/core/templates/health-checker/scaling-events.yaml
+  s_052f436c3351bc::t_7a073c9e888fe5 4-10,14-16,34,47,52
+src/control-plane/health-checker/FUNCTIONAL_OVERVIEW.md
+  s_052f436c3351bc::t_7f424add75e769 182
+src/control-plane/health-checker/internal/checker/prometheus.go
+  s_052f436c3351bc::t_906281df753ff4 72,82
+deploy/akernel/charts/core/tests/test_health_checker.py
+  s_052f436c3351bc::t_8c8c80579569ff 105,107-111,113-114,118-119
+  s_052f436c3351bc::t_7a073c9e888fe5 106,112,115-117
+deploy/akernel/charts/core/templates/health-checker/clusterrole.yaml
+  s_052f436c3351bc::t_8c8c80579569ff 2-3,14-22
+src/control-plane/health-checker/internal/checker/resources.go
+  s_052f436c3351bc::t_906281df753ff4 103,107
+deploy/akernel/charts/core/values.yaml
+  s_052f436c3351bc::t_8c8c80579569ff 68-72
+src/control-plane/health-checker/cmd/health-checker/main.go
+  s_052f436c3351bc::t_906281df753ff4 110-112
+src/control-plane/health-checker/README.md
+  s_052f436c3351bc::t_8c8c80579569ff 129-135,137
+  s_052f436c3351bc::t_7f424add75e769 136
+src/control-plane/health-checker/internal/checker/worker_test.go
+  s_052f436c3351bc::t_da2d8efa9bd8aa 66-73,75-77,89-90
+  s_052f436c3351bc::t_d33847571c2a3f 1-65,74,78-88,91-143
+src/control-plane/health-checker/internal/checker/worker.go
+  s_052f436c3351bc::t_7f424add75e769 55,124-125
+  s_052f436c3351bc::t_da2d8efa9bd8aa 101-105,109,206-207
+  s_052f436c3351bc::t_f323fa8ffa2a40 1-54,56-100,106-108,110-123,126-205,208-211
+deploy/internal/source-lock.json
+  s_052f436c3351bc::t_d3c028f17b266a 475,485,490,550,555,593-602,615
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "edaac649da903d42df22609e704f0be3a04c6493",
+  "prompts": {},
+  "sessions": {
+    "s_052f436c3351bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29cb5-fd2c-7790-889a-a7969f1b6d8e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7a073c9e888fe5": 11,
+    "t_7f424add75e769": 11,
+    "t_8c8c80579569ff": 11,
+    "t_906281df753ff4": 11,
+    "t_d33847571c2a3f": 11,
+    "t_da2d8efa9bd8aa": 11,
+    "t_f323fa8ffa2a40": 11
+  }
+}

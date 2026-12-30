@@ -1,0 +1,19 @@
+builder/node.Dockerfile
+  s_eef790feaa0988::t_e3e5c540d1bf32 184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.4",
+  "base_commit_sha": "b25a937122928ce93e93d3efb684e00226ffc38a",
+  "prompts": {},
+  "sessions": {
+    "s_eef790feaa0988": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21ac9-f8af-7ce1-b852-5a60222995b6",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yao <zhouyao.zhou@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+src/control-plane/scaling-controller/internal/executor/controller_test.go
+  s_eafca3eb957953::t_35302e5f91be10 369,371
+src/control-plane/node-upgrade/akernel_upgrade/dual_pool.py
+  s_eafca3eb957953::t_fa14e59987ab81 13-16,181-182,1078-1081,1088-1097,1301-1303,1325
+  s_eafca3eb957953::t_9f24330477013c 1082,1084-1087,1098,1100,1103-1110,1213,1216,1219-1220,1223-1225,1240,1320-1324,1326-1328,1346,1387
+src/control-plane/scaling-controller/internal/executor/scaleup.go
+  s_eafca3eb957953::t_97e486a905ecd7 605-607,611-612,681-683,686,695,699,709,713,722,727,736,739-745,750-751,753,756-763,767-769,792,795
+  s_eafca3eb957953::t_31ae91bafed77b 729-733,735,737-738,749,754-755,764,770
+src/control-plane/node-upgrade/tests/test_dual_pool.py
+  s_eafca3eb957953::t_0834c3bf6e215e 1124,1967-1969,2022,2044,2049-2050
+  s_eafca3eb957953::t_343c4eafbf67a4 1103,1113-1115,1123,1125-1126,1130-1133,1206,1208-1213,1220,1309-1317,1343,1349,1355-1356
+  s_eafca3eb957953::t_a56a7dfb5a339b 1985-1987,2004,2025-2026,2028-2043,2054-2057,2063-2085
+  s_eafca3eb957953::t_801b6401a09fb2 1207
+deploy/internal/source-lock.json
+  s_eafca3eb957953::t_2089666e5e7fc8 860,935,945
+src/control-plane/scaling-controller/internal/executor/recovery.go
+  s_eafca3eb957953::t_36d5608f93a9e3 200,215-216,218-236,247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "89a603efcd4811eea6ac13344138d4e9b0aff532",
+  "prompts": {},
+  "sessions": {
+    "s_eafca3eb957953": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c97b-7c73-77c0-a816-e5d95da13a2e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0834c3bf6e215e": 31,
+    "t_31ae91bafed77b": 45,
+    "t_343c4eafbf67a4": 31,
+    "t_35302e5f91be10": 200,
+    "t_801b6401a09fb2": 31,
+    "t_97e486a905ecd7": 45,
+    "t_9f24330477013c": 31,
+    "t_a56a7dfb5a339b": 31,
+    "t_fa14e59987ab81": 31
+  }
+}

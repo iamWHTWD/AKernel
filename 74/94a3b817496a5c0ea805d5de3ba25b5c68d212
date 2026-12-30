@@ -1,0 +1,82 @@
+deploy/akernel/charts/core/tests/test_dual_pool_placement.py
+  s_37d3d6814e97b2::t_1ffeff8c823272 66,92-113
+src/control-plane/node-upgrade/akernel_upgrade/placement.py
+  s_37d3d6814e97b2::t_1ffeff8c823272 16,78-90,92-93,99-100
+.aci.yml
+  s_37d3d6814e97b2::t_276d66094e3ee2 33
+.github/workflows/ci.yml
+  s_37d3d6814e97b2::t_24b3587ca87e13 214,306,327-329,339-364
+AGENTS.md
+  s_37d3d6814e97b2::t_3beb9db26976a0 16-17,157,226,324-330,381-384,441-443,471-474,864-867,875-876
+Makefile
+  s_37d3d6814e97b2::t_870c8bdd89ba0b 78
+builder/node.Dockerfile
+  s_37d3d6814e97b2::t_2037f126ceaf1e 9
+builder/scripts/test-build-image.py
+  s_37d3d6814e97b2::t_152f511c3ba2a6 496,504,515
+builder/scripts/test_adx_service.py
+  s_37d3d6814e97b2::t_633fafe090ff72 23,51
+builder/scripts/test_runtime_contract.py
+  s_37d3d6814e97b2::t_4943160770f7ed 97,104-110
+deploy/README.md
+  s_37d3d6814e97b2::t_d06cca2e514512 500-507,531-536,1156-1167,1215-1240,1246,1311-1315,1317-1320,1344-1345
+deploy/akernel/charts/core/templates/_helpers.tpl
+  s_37d3d6814e97b2::t_433f5acf65f725 241
+deploy/akernel/charts/core/templates/adx/configmap.yaml
+  s_37d3d6814e97b2::t_c033dc26f457aa 31,361,413,438-453
+deploy/akernel/charts/core/templates/adx/ingress-api.yaml
+  s_37d3d6814e97b2::t_73ae092bf81582 46,130,138-140,189-191
+deploy/akernel/charts/core/templates/adx/oversubscription.yaml
+  s_37d3d6814e97b2::t_eb670bbeaf0b0c 1-23
+deploy/akernel/charts/core/templates/node/configmap.yaml
+  s_37d3d6814e97b2::t_ecbe32bc79b340 16-20,91-102,156,158-160
+deploy/akernel/charts/core/templates/node/daemonset.yaml
+  s_37d3d6814e97b2::t_059d689cf4eb27 482-490,512-514,579-584,607-608
+deploy/akernel/charts/core/tests/test_adx_chart.py
+  s_37d3d6814e97b2::t_22f041c2455b4b 86-98,812-834
+deploy/akernel/charts/core/tests/test_adx_oversubscription.py
+  s_37d3d6814e97b2::t_8be43e75121c57 3-4,8-9,15-28,30-31,33-47,49-68,70-93
+deploy/akernel/charts/core/tests/test_reboot_fence.py
+  s_37d3d6814e97b2::t_7576eb44451e09 1-55
+deploy/akernel/charts/core/values.yaml
+  s_37d3d6814e97b2::t_de9c9369577c54 667-670,741-742
+deploy/docs/node-local-directories.md
+  s_37d3d6814e97b2::t_13d2a44c701a18 50-56
+deploy/internal/node.Dockerfile
+  s_37d3d6814e97b2::t_413c76156c73eb 10
+deploy/internal/upstream.json
+  s_37d3d6814e97b2::t_75adb725e0d5f9 4
+deploy/scripts/build-image.sh
+  s_37d3d6814e97b2::t_b994fb0e0ce782 173
+deploy/standalone/config/sandboxd_config.toml
+  s_37d3d6814e97b2::t_60d87ca05eb5e4 69-70
+deploy/standalone/start.sh
+  s_37d3d6814e97b2::t_2cfe47f3954bd8 182-188,346-354,365
+deploy/standalone/test_start_config.py
+  s_37d3d6814e97b2::t_483489a95bbdcb 66-67,93-101
+deploy/terraform/aliyun/values-akernel.yaml.tmpl
+  s_37d3d6814e97b2::t_fd6f9003cdd53f 221-222
+deploy/terraform/huaweicloud/values-akernel.yaml.tmpl
+  s_37d3d6814e97b2::t_b627a166bd9e84 192-193
+sdk/python/README.md
+  s_37d3d6814e97b2::t_9f841ce1e1e138 452-454,465-467
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "7494a3b817496a5c0ea805d5de3ba25b5c68d212",
+  "prompts": {},
+  "sessions": {
+    "s_37d3d6814e97b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a586-c4a5-7eb1-b281-03c458202041",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1ffeff8c823272": 78
+  }
+}
